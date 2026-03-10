@@ -1,0 +1,8 @@
+{
+    "machine_url": "mfrrpc://172.31.254.38:2211",
+    "machine_name": "mff_rte_machine",
+    "machine_param_yaml": "mff_rte_machine.yaml",
+    "rte_node_name": "mff_rte_node",
+    "rte_node_type": "mff_rte_node_type",
+    "rte_node_config_yaml": "mff_rte_node.yaml"
+}

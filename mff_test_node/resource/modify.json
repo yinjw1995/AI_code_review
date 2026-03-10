@@ -1,0 +1,31 @@
+{
+    "req_type" : "overwrite", 
+    "event_name" : "6A01Request", 
+    "cm_array": [
+        {
+            "cm_name": "IsFunctionSuppressed",
+            "cm_ret": false
+        },{
+            "cm_name": "IsDoorClosed",
+            "cm_ret": true
+        },{
+            "cm_name": "IsDriverPresent",
+            "cm_ret": true
+        },{
+            "cm_name": "IsAEBActive",
+            "cm_ret": false
+        },{
+            "cm_name": "IsSurrCameraOK",
+            "cm_ret": true
+        },{
+            "cm_name": "IsUSSOK",
+            "cm_ret": true
+        },{
+            "cm_name": "IsFTPEgoposeErrorTriggered",
+            "cm_ret": false
+        },{
+            "cm_name": "IsDCFunctionalSafetyTriggered",
+            "cm_ret": false
+        }
+    ]
+}

@@ -1,0 +1,10 @@
+log:
+    level: info
+    file:
+        file_name: '/opt/m/logs/mff_rte_machine.log'
+        file_type: write
+        max_file_size: 0
+        max_file_num: 1
+    enable_stderr: false
+    export_frequence: 0
+

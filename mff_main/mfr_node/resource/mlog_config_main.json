@@ -1,0 +1,15 @@
+{
+    "logger": {
+        "level": "info",
+        "file": "${LOG_CONFIG_DIR}/mff_main_node.log",
+        "file_type": "write",
+        "max_buffer_size_KB": 0,
+        "enable_stderr": true,
+        "export_frequence": 0,
+        "enable_background_dump": true,
+        "enable_callback": false,
+        "tag": "MFF_MAIN",
+        "mfrtopic_name": "/mlog/logs/mff",
+        "topic_type": "mfr"
+    }
+}

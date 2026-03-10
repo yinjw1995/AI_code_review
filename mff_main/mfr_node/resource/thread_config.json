@@ -1,0 +1,23 @@
+{
+    "MFF": {
+        "default": {
+            "thread_priority": 20,
+            "cpu_cores": [1]
+        },
+        "mff_rte_main": {
+            "thread_name": "mff_rte_main",
+            "thread_priority": 20,
+            "cpu_cores": [1, 6]
+        },
+        "mff_rte_10hz_worker": {
+            "thread_name": "mff_rte_10hz_worker",
+            "thread_priority": 20,
+            "cpu_cores": [1, 6]
+        },
+        "mff_rte_100hz_worker": {
+            "thread_name": "mff_rte_100hz_worker",
+            "thread_priority": 20,
+            "cpu_cores": [1, 6]
+        }
+    }
+}

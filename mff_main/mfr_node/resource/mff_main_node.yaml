@@ -1,0 +1,232 @@
+node_config:
+  memory:
+    total_virtual_memory_size_MB: 0
+    total_shared_memory_size_MB: 0
+mlog_config_file: ${MFF_RESOURCE_PATH}/mlog_config_main.json
+mff_config_file: ${MFF_RESOURCE_PATH}/mff_config.json
+sub_queue_size: 50
+pub_queue_size: 10
+sub_rte_system_manager: /mff_rte/mff_main/system_manager_request
+sub_rte_diagnostic_manager: /mff_rte/mff_main/diagnostic_report
+sub_rte_vin: /vin
+sub_rte_low_frequency_can: /mff_rte/mff_main/low_frequency_can_pdu
+sub_rte_high_frequency_can: /mff_rte/mff_main/high_frequency_can_pdu
+sub_rte_icm_pdu52: /mff_rte/mff_main/rte_icm_pdu52
+sub_rte_dircn_ind_pdu: /mff_rte/mff_main/rte_dircn_ind_pdu
+sub_rte_plac_5a01: /mff_rte/mff_main/5a01_request
+sub_rte_plac_5a02: /mff_rte/mff_main/5a02_request
+sub_rte_plac_5a03: /mff_rte/mff_main/5a03_request
+sub_rte_plac_5a04: /mff_rte/mff_main/5a04_request
+sub_rte_aftersales_ac_6a01: /mff_rte/mff_main/6a01_request
+sub_rte_aftersales_ac_6a02: /mff_rte/mff_main/6a02_request
+sub_soa_input: /mff_soa/mff_main/soa_input
+sub_soa_camera_status: /mff_soa/mff_main/camera_status
+sub_rte_camera_status: /mff_rte/mff_main/camera_status
+#new for lidar
+pub_rte_lidarplac_6A03: /mff_main/mff_rte/6a03_response
+pub_lidar_mode_req: /mff/lidar_service/lidar_mode_request
+pub_lidar_calibresult_req: /mff/lidar_service/lidar_calibration_result_request
+pub_rte_did_message_lidar: /mff_main/mff_rte/did_message_lidar
+sub_rte_lidarplac_6a03: /mff_rte/mff_main/6a03_request
+sub_lidar_mode_response: /mff/lidar_service/lidar_mode_response
+sub_lidar_calibresult_response: /mff/lidar_service/lidar_calibration_result_response
+sub_lidar_status_report: /mff/lidar_service/lidar_status_report
+
+sub_body_report: /vehicle/body_report
+sub_chassis_report: /vehicle/chassis_report
+sub_wheel_report: /vehicle/wheel_report
+
+sub_ca_info: /ca/info
+sub_cp_planning_info: /planning/info
+sub_hnp_planning_info: /hnp_planning/info
+sub_pnp_planning_info: /pnp_planning/info
+sub_hnp_hdmap_available_info: /hnp_planning/hdmap_available
+sub_hnp_ddld_available_info: /hnp_planning/ddld_available
+sub_unp_hdmap_available_info: /unp_planning/hdmap_available
+sub_unp_ddld_available_info: /unp_planning/ddld_available
+sub_vehicleservice_info: /vehicle_service/info
+sub_worldmodel_info: /worldmodel/info
+sub_sensorservice_info: /sensor_service/info
+sub_controller_info: /controller/info
+sub_localization_result: /mla/localization_result
+sub_egopose: /mla/egopose
+sub_fusion_object: /perception/fusion/object
+sub_fusion_smooth_object: /perception/fusion/smooth_object
+sub_object_perception: /perception/vision/object
+sub_adas_perception: /perception/vision/ihc
+sub_perception_mloc: /perception/vision/localization/sign_pole_lane
+sub_perception_roadline: /perception/vision/lane
+sub_parking_slot: /worldmodel/parking_slot_info
+sub_map_matched_info: /worldmodel/map_matched_info
+sub_processed_map: /worldmodel/processed_map
+sub_odd: /map_manager/odd_info
+sub_ssrla_status: /ssrla/mff/status
+sub_plac_camera_result: /plac/mff/camera_result
+sub_plac_imu_result: /plac/mff/imu_result
+sub_routing_delegate_request_input: /m_navigation/mff/map_routing_request
+sub_hmi_node_request: /mff/hmi_request_hack
+sub_hmi_node_route_info: /hmi/route_info
+sub_hmi_app_request: /hmi_app/request
+sub_routing_request_input: /msd/map_routing_request
+sub_routing_response: /system_manager/routing/response
+sub_wlc_report: /vehicle/wireless_charger_report
+sub_hdmap_landmark_navi: /hdmap/landmark_navi
+sub_ddld_landmark_navi: /ddld/landmark_navi
+sub_hmi_tbt_info: /hmi/mff/navigation/tbt_info
+
+sub_prediction_cmd_response: /system_manager/prediction/control_cmd_response
+sub_planning_cmd_response: /system_manager/planning/control_cmd_response
+sub_worldmodel_cmd_response: /system_manager/worldmodel/control_cmd_response/highway
+sub_visionperception_cmd_response: /system_manager/vision_perception/control_cmd_response
+sub_camera_service_cmd_response: /system_manager/camera_service/control_cmd_response
+sub_localization_cmd_response: /mff/localization/control_cmd_response
+sub_mapmanager_cmd_response: /system_manager/map_manager/control_cmd_response
+sub_parking_fusion_cmd_response: /system_manager/parking_environment_fusion/control_cmd_response
+sub_parking_worldmodel_cmd_response: /system_manager/worldmodel/control_cmd_response/parking
+sub_ace_cmd_response: /mff/ace/control_cmd_response
+sub_ddpf_cmd_response: /mff/ddpf/control_cmd_response
+
+sub_controller_response: /system_manager/controller/response
+sub_localization_response: /mff/localization/response
+sub_mapmanager_response: /system_manager/map_manager/response
+sub_planning_response: /system_manager/planning/response
+sub_hnp_hdmap_ddld_switch_cmd_response: /mff/hnp_planning/hdmap_ddld_switch/response
+sub_unp_hdmap_ddld_switch_cmd_response: /mff/unp_planning/hdmap_ddld_switch/response
+sub_prediction_response: /system_manager/prediction/response
+sub_mpa_response: /system_manager/perception/response
+sub_vehicleservice_response: /system_manager/vehicle_service/response
+sub_worldmodel_response: /system_manager/worldmodel/response/highway
+sub_cameraservice_response: /mff/camera_service/response
+sub_plac_response: /mff/plac/response
+sub_parking_mapping_response: /parking/system_manager/mapping/response
+sub_parking_worldmodel_response: /parking/system_manager/worldmodel/response
+sub_aftersales_ac_response: /mff/ace/calibration_response
+
+sub_planning_arbitrator_response: /mff/planning_arbitrator/response
+sub_planning_arbitrator_info: /planning_arbitrator/info
+sub_msd_planning_arbitrator_info: /msd/planning_arbitrator/switch_info
+
+sub_aftersales_ac_result: /mff/ace/calibration_result
+
+sub_module_status: /msd/function_module_status
+sub_control_module_status: /control/function_module_status
+sub_prediction_node_status: /node_status/prediction
+sub_cp_planning_node_status: /node_status/cp_planning
+sub_unp_planning_node_status: /node_status/unp_planning
+sub_apa_planning_node_status: /node_status/apa_planning
+sub_pnp_planning_node_status: /node_status/pnp_planning
+sub_controller_node_status: /node_status/controller
+sub_vehicleservice_node_status: /node_status/vehicle_service
+sub_worldmodel_node_status: /node_status/worldmodel/highway
+sub_visionperception_node_status: /node_status/vision_perception
+sub_fusion_node_status: /node_status/object_fusion
+sub_localization_node_status: /node_status/localization/highway
+sub_sensorservice_node_status: /node_status/sensor_service
+sub_cameraservice_node_status: /node_status/camera_service
+sub_posemanager_node_status: /node_status/egopose_manager
+sub_egomotion_node_status: /node_status/egomotion
+sub_mapmanager_node_status: /node_status/map_manager
+sub_parking_fusion_node_status: /node_status/parking_environment_fusion
+sub_dd_parking_fusion_node_status: /node_status/dd_parking_fusion
+sub_parking_worldmodel_node_status: /node_status/worldmodel/parking
+sub_ace_node_status: /node_status/ace
+sub_plac_node_status: /node_status/plac
+sub_planning_switch_node_status: /node_status/planning_switch
+
+sub_planning_mff_request: /planning/mff/request
+sub_mff_planning_response: /mff/planning/response
+sub_mff_ldp_response: /mff/ldp_planning/response
+sub_mff_controller_response: /mff/controller/response
+sub_parking_fusion_save_env_info_response: /mff/parking_fusion/save_env_info/response
+sub_parking_fusion_reset_response: /mff/parking_fusion/reset/response
+sub_parking_fusion_response: /mff/parking_fusion/response
+sub_perception_fusion_manual_apa_parking_in: /perception/fusion/manual_apa_parking_in
+
+sub_recorder_event: /cfdi/recorder/event_v2
+sub_cameraservice_status: /sensor/camera_service_status
+sub_mapver: /hdmap/version
+sub_camera_failsafe_status: /node_status/perception_camera_failsafe
+
+sub_mff_debugger: /mff/debugger
+sub_maf_adas_response: /system_manager/maf_adas/response
+sub_ssm_state: /ssm/current_state
+sub_adas_sentry_status: /sentry/status
+
+pub_maf_adas_request: /system_manager/maf_adas/request
+pub_cameraservice_request: /system_manager/camera_service/request
+
+pub_navigation_tbt_info: /navigation/tbt_info
+pub_rte_system_manager: /mff_main/mff_rte/system_manager_response
+pub_rte_uss: /mff_main/mff_rte/uss_searching
+pub_rte_diagnostic_manager: /mff_main/mff_rte/diagnostic_status
+pub_rte_dlp: /mff_main/mff_rte/dlp_result
+pub_rte_function: /mff_main/mff_rte/function_result
+pub_rte_plac_5a01: /mff_main/mff_rte/5a01_response
+pub_rte_plac_5a02: /mff_main/mff_rte/5a02_response
+pub_rte_plac_5a03: /mff_main/mff_rte/5a03_response
+pub_rte_plac_5a04: /mff_main/mff_rte/5a04_response
+pub_rte_aftersales_ac_6a01: /mff_main/mff_rte/6a01_response
+pub_rte_aftersales_ac_6a02: /mff_main/mff_rte/6a02_response
+pub_rte_did_message: /mff_main/mff_rte/did_message
+pub_rte_degrade_control: /mff_main/mff_rte/degrade_control
+pub_soa_output: /mff_main/mff_soa/soa_output
+pub_mff_to_soa_output: /mff_main/mff_soa/mff_to_soa
+pub_soa_dataupload_output: /mff_main/mff_soa/soa_dataupload_output
+
+pub_auto_drive: /msd/function_module_control
+pub_control_request: /system_manager/controller/request
+pub_localization_request: /mff/localization/request
+pub_mapmanager_request: /system_manager/map_manager/request
+pub_cameraservice_request: /mff/camera_service/request
+pub_plac_request: /mff/plac/request
+pub_planning_request: /system_manager/planning/request
+pub_prediction_request: /system_manager/prediction/request
+pub_mpa_request: /system_manager/perception/request
+pub_vehicleservice_request: /system_manager/vehicle_service/request
+pub_worldmodel_request: /system_manager/worldmodel/request/highway
+pub_parking_worldmodel_request: /parking/system_manager/worldmodel/request
+
+pub_planning_arbitrator_request: /mff/planning_arbitrator/request
+
+pub_prediction_cmd_request: /system_manager/prediction/control_cmd_request
+pub_planning_cmd_request: /system_manager/planning/control_cmd_request
+pub_worldmodel_cmd_request: /system_manager/worldmodel/control_cmd_request/highway
+pub_visionperception_cmd_request: /system_manager/vision_perception/control_cmd_request
+pub_camera_service_cmd_request: /system_manager/camera_service/control_cmd_request
+pub_localization_cmd_request: /mff/localization/control_cmd_request
+pub_mapmanager_cmd_request: /system_manager/map_manager/control_cmd_request
+pub_parking_mapping_cmd_request: /parking/system_manager/mapping/request
+pub_parking_worldmodel_cmd_request: /system_manager/worldmodel/control_cmd_request/parking
+pub_parking_fusion_cmd_request: /system_manager/parking_environment_fusion/control_cmd_request
+pub_ace_cmd_request: /mff/ace/control_cmd_request
+pub_ddpf_cmd_requset: /mff/ddpf/control_cmd_request
+
+pub_routing_request_output: /system_manager/routing/request
+pub_mff_ldp_planning_request: /mff/ldp_planning/request
+pub_mff_ssrla_request: /mff/ssrla/request
+pub_hnp_hdmap_ddld_switch_cmd_request: /mff/hnp_planning/hdmap_ddld_switch/request
+pub_unp_hdmap_ddld_switch_cmd_request: /mff/unp_planning/hdmap_ddld_switch/request
+pub_mff_planning_request: /mff/planning/request
+pub_mff_controller_request: /mff/controller/request
+pub_planning_mff_response: /planning/mff/response
+pub_mff_vehicleservice_request: /mff/vehicle_service/request
+
+pub_highway_systemmanager_info: /system_manager/info/highway
+pub_parking_systemmanager_info: /system_manager/info/parking
+pub_mff_info: /mff/info
+pub_mff_info_v2: /mff/info/v2
+pub_optional_slot: /mff/parking_fusion/self_selected_parking_slot
+pub_navigation_info: /navigation/info/json
+pub_navigation_tbt_info: /navigation/tbt_info
+pub_cfdi_info: /mff/cfdi/info
+
+pub_aftersales_ac_request: /mff/ace/calibration_request
+pub_cameraservice_status_request: /sensor/camera_service_status_request
+
+pub_parking_fusion_save_env_info_request: /mff/parking_fusion/save_env_info/request
+pub_parking_fusion_reset_request: /mff/parking_fusion/reset/request
+pub_parking_fusion_request: /mff/parking_fusion/request
+pub_pnp_routing_request_500: /mff/map_provider_pnp/routing_request
+pub_pnp_routing_request: /mff/map_provider/pnp_parking_routing_request
+
+pub_hmi_app_info: /hmi_app/info

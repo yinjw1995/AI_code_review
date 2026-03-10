@@ -1,0 +1,15 @@
+variable:
+  mff_resource_path: ${MFF_RESOURCE_PATH}
+
+libraries:
+  - ${MFF_CE_LIBRARY}
+
+machine:
+  name: mff_machine_ce
+  param: $(mff_resource_path)/mff_machine_ce.yaml
+
+nodes:
+  - 
+    node_type: mff_ce_node_type
+    node_name: mff_ce_node
+    node_param: $(mff_resource_path)/mff_ce_node.yaml

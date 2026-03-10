@@ -1,0 +1,8 @@
+node_config:
+  memory:
+    total_virtual_memory_size_MB: 0
+    total_shared_memory_size_MB: 0
+queue_size: 20
+freq_hz: 10
+
+pub_debug_request: /mff/debugger

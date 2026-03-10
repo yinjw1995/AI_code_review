@@ -1,0 +1,15 @@
+node_config:
+  memory:
+    total_virtual_memory_size_MB: 0
+    total_shared_memory_size_MB: 0
+mlog_config_file: ${MFF_RESOURCE_PATH}/mlog_config_ce.json
+ce_config: ${MFF_RESOURCE_PATH}/config_ce.json
+sub_queue_size: 50
+pub_queue_size: 10
+
+sub_planning_info : /hnp_planning/info
+sub_egopose: /mla/egopose
+sub_fusion_object : /perception/fusion/object
+sub_msd_planning_plan : /msd/planning/plan
+pub_ce_result: /ce/info
+

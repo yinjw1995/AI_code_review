@@ -1,0 +1,54 @@
+node_config:
+  memory:
+    total_virtual_memory_size_MB: 0
+    total_shared_memory_size_MB: 0
+mlog_config_file: ${MFF_MD_RESOURCE_PATH}/mlog_config.json
+mff_config_file: ${MFF_MD_RESOURCE_PATH}/mff_md_config.json
+queue_size: 100
+ace: /node_status/ace
+apa_planning: /node_status/apa_planning
+avm: /node_status/avm
+bem: /node_status/bem
+calib_service: /node_status/calib_service
+camera: /node_status/camera_service
+camera_detection_failsafe: /node_status/perception_camera_failsafe
+config_service: /node_status/config_service
+controller: /node_status/controller
+dd_parking_fusion: /node_status/dd_parking_fusion
+dms: /node_status/dms
+dsc: /node_status/dsc
+dssad_service: /node_status/dssad_service
+egomotion: /node_status/egomotion
+fleet: /node_status/fleet_service
+ftp: /node_status/object_fusion
+hmiservice: /node_status/hmi_service
+hnp_planning: /node_status/hnp_planning
+lidar_perception: /node_status/lidar_perception
+lidar_service: /node_status/lidar_service
+localization: /node_status/localization/highway
+localization_parking: /node_status/localization/parking
+maf_adas: /node_status/maf_adas
+map_provider: /node_status/map_provider
+mff_aeb: /node_status/mff_aeb
+mff_hmi: /node_status/mff_hmi
+mff_main: /node_status/mff_main
+parking_fusion: /node_status/parking_environment_fusion
+perception_ddld_failsafe: /node_status/perception_ddld_failsafe
+planning: /node_status/planning
+planning_switch: /node_status/planning_switch
+pnp_planning_mdiag: /node_status/pnp_planning_mdiag
+prediction: /node_status/prediction
+radar_perception: /node_status/radar_perception
+sensor: /node_status/sensor_service
+shm_client: /node_status/shm_client
+state_service: /node_status/state_service
+tos: /node_status/tos
+traffic_light: /node_status/traffic_light
+unp_planning: /node_status/unp_planning
+vehicle: /node_status/vehicle_service
+visionperception: /node_status/vision_perception
+vvp_runtime: /node_status/vvp_runtime
+
+signal_cmd_puber: /mff_md/enable_signal_cmd
+status_report_puber: /node_status/mff_md/status_report
+md_to_shm_nss_puber: /node_status/md_to_shm

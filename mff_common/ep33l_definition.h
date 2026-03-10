@@ -1,0 +1,2798 @@
+#pragma once
+
+#define DATA(T) T##_DATA_TYPE
+#define MFR(T) T##_MFR_TYPE
+#define SUB_TAG(T) T##_TOPIC_SUB_TAG
+#define PUB_TAG(T) T##_TOPIC_PUB_TAG
+#define TOPIC(T) T##_TOPIC
+
+
+#define MFF_RTE_DebugInfo_Internal_DATA_TYPE TMAS::msf_hmi::SafeDebugInfoToMFF
+#define MFF_RTE_DebugInfo_Internal_MFR_TYPE  mmessage::TMAS_hmi_mfrmsgs::MFRMessageSafeDebugInfoToMFF
+#define MFF_RTE_DebugInfo_Internal_TOPIC_SUB_TAG "sub_debuginfo_internal"
+#define MFF_RTE_DebugInfo_Internal_TOPIC "/hs_rte/mff_hmi/debuginfo/internal"
+#define MFF_RTE_DebugInfo_Internal_QUEUE_SIZE 20
+#define MFF_RTE_DebugInfo_Internal_BLOCK_SIZE 10240
+#define MFF_RTE_DebugInfo_Internal_THREAD_TAG "mff_main_sub"
+#define MFF_RTE_DebugInfo_Internal_USE_SHM false
+
+#define MFF_RTE_VehInfo_Internal_DATA_TYPE TMAS::msf_hmi::VehInfo
+#define MFF_RTE_VehInfo_Internal_MFR_TYPE  mmessage::TMAS_hmi_mfrmsgs::MFRMessageVehInfo
+#define MFF_RTE_VehInfo_Internal_TOPIC_SUB_TAG "sub_vehinfo_internal"
+#define MFF_RTE_VehInfo_Internal_TOPIC "/hs_rte/mff_hmi/vehinfo/internal"
+#define MFF_RTE_VehInfo_Internal_QUEUE_SIZE 20
+#define MFF_RTE_VehInfo_Internal_BLOCK_SIZE 10240
+#define MFF_RTE_VehInfo_Internal_THREAD_TAG "mff_main_sub"
+#define MFF_RTE_VehInfo_Internal_USE_SHM false
+
+// RTE & SOA
+#define MFF_RTE_SystemManagerRequest_Internal_DATA_TYPE TMAS::msf_hmi::SysMToMFF
+#define MFF_RTE_SystemManagerRequest_Internal_MFR_TYPE  mmessage::TMAS_hmi_mfrmsgs::MFRMessageSysMToMFF
+#define MFF_RTE_SystemManagerRequest_Internal_TOPIC_SUB_TAG "sub_system_manager_request_internal"
+#define MFF_RTE_SystemManagerRequest_Internal_TOPIC "/hs_rte/mff_hmi/system_manager_request/internal"
+#define MFF_RTE_SystemManagerRequest_Internal_QUEUE_SIZE 20
+#define MFF_RTE_SystemManagerRequest_Internal_BLOCK_SIZE 10240
+#define MFF_RTE_SystemManagerRequest_Internal_THREAD_TAG "mff_main_sub"
+#define MFF_RTE_SystemManagerRequest_Internal_USE_SHM false
+
+// Add for CE feature
+#define MFF_CE_Result_DATA_TYPE maf_std::Header
+#define MFF_CE_Result_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MFF_CE_Result_TOPIC_SUB_TAG "sub_ce_result"
+#define MFF_CE_Result_TOPIC_PUB_TAG "pub_ce_result"
+#define MFF_CE_Result_TOPIC "/ce/info_bk"
+#define MFF_CE_Result_QUEUE_SIZE 20
+#define MFF_CE_Result_BLOCK_SIZE 10240
+#define MFF_CE_Result_THREAD_TAG "mff_main_sub"
+#define MFF_CE_Result_USE_SHM true
+
+#define MFF_CE_Request_DATA_TYPE maf_std::Header
+#define MFF_CE_Request_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MFF_CE_Request_TOPIC_SUB_TAG "sub_ce_Request"
+#define MFF_CE_Request_TOPIC_PUB_TAG "pub_ce_Request"
+#define MFF_CE_Request_TOPIC "/mff_main/ce/request_bk"
+#define MFF_CE_Request_QUEUE_SIZE 20
+#define MFF_CE_Request_BLOCK_SIZE 10240
+#define MFF_CE_Request_THREAD_TAG "mff_main_sub"
+#define MFF_CE_Request_USE_SHM true
+
+
+#define MFF_RTE_DiagnosticReport_Internal_DATA_TYPE TMAS::msf_hmi::FuncDiagSts
+#define MFF_RTE_DiagnosticReport_Internal_MFR_TYPE  mmessage::TMAS_hmi_mfrmsgs::MFRMessageFuncDiagSts
+#define MFF_RTE_DiagnosticReport_Internal_TOPIC_SUB_TAG "sub_diagnostic_report_internal"
+#define MFF_RTE_DiagnosticReport_Internal_TOPIC "/hs_rte/mff_hmi/diagnostic_report/internal"
+#define MFF_RTE_DiagnosticReport_Internal_QUEUE_SIZE 20
+#define MFF_RTE_DiagnosticReport_Internal_BLOCK_SIZE 10240
+#define MFF_RTE_DiagnosticReport_Internal_THREAD_TAG "mff_main_sub"
+#define MFF_RTE_DiagnosticReport_Internal_USE_SHM false
+
+
+#define MFF_RTE_VIN_DATA_TYPE maf_std::Header
+#define MFF_RTE_VIN_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MFF_RTE_VIN_TOPIC_SUB_TAG "sub_rte_vin"
+#define MFF_RTE_VIN_TOPIC_PUB_TAG "pub_rte_vin"
+#define MFF_RTE_VIN_TOPIC "/vin"
+#define MFF_RTE_VIN_QUEUE_SIZE 20
+#define MFF_RTE_VIN_BLOCK_SIZE 10240
+#define MFF_RTE_VIN_THREAD_TAG "mff_main_sub"
+#define MFF_RTE_VIN_USE_SHM true
+
+#define MFF_RTE_DegradeControlIn_Internal_DATA_TYPE TMAS::msf_hmi::VMSSafeToMFF
+#define MFF_RTE_DegradeControlIn_Internal_MFR_TYPE  mmessage::TMAS_hmi_mfrmsgs::MFRMessageVMSSafeToMFF
+#define MFF_RTE_DegradeControlIn_Internal_TOPIC_SUB_TAG "sub_degrade_control_internal"
+#define MFF_RTE_DegradeControlIn_Internal_TOPIC "/hs_rte/mff_hmi/degrade_control/internal"
+#define MFF_RTE_DegradeControlIn_Internal_QUEUE_SIZE 20
+#define MFF_RTE_DegradeControlIn_Internal_BLOCK_SIZE 10240
+#define MFF_RTE_DegradeControlIn_Internal_THREAD_TAG "mff_main_sub"
+#define MFF_RTE_DegradeControlIn_Internal_USE_SHM false
+
+#define MFF_ADAS_PLANNING_STATUS_DATA_TYPE maf_std::Header
+#define MFF_ADAS_PLANNING_STATUS_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MFF_ADAS_PLANNING_STATUS_TOPIC_SUB_TAG "sub_adas_planning_status"
+#define MFF_ADAS_PLANNING_STATUS_TOPIC "/adas/planning/status"
+#define MFF_ADAS_PLANNING_STATUS_QUEUE_SIZE 20
+#define MFF_ADAS_PLANNING_STATUS_BLOCK_SIZE 10240
+#define MFF_ADAS_PLANNING_STATUS_THREAD_TAG "mff_main_sub"
+#define MFF_ADAS_PLANNING_STATUS_USE_SHM true
+
+
+#define MFF_RTE_LowFrequencyCanPdu_Internal_DATA_TYPE TMAS::msf_hmi::LowFreqCanPdu
+#define MFF_RTE_LowFrequencyCanPdu_Internal_MFR_TYPE  mmessage::TMAS_hmi_mfrmsgs::MFRMessageLowFreqCanPdu
+#define MFF_RTE_LowFrequencyCanPdu_Internal_TOPIC_SUB_TAG "sub_low_frequency_can_pdu_internal"
+#define MFF_RTE_LowFrequencyCanPdu_Internal_TOPIC "/hs_rte/mff_hmi/low_frequency_can_pdu/internal"
+#define MFF_RTE_LowFrequencyCanPdu_Internal_QUEUE_SIZE 20
+#define MFF_RTE_LowFrequencyCanPdu_Internal_BLOCK_SIZE 10240
+#define MFF_RTE_LowFrequencyCanPdu_Internal_THREAD_TAG "mff_main_sub"
+#define MFF_RTE_LowFrequencyCanPdu_Internal_USE_SHM false
+
+
+
+#define MFF_RTE_HighFrequencyCanPdu_Internal_DATA_TYPE TMAS::msf_hmi::HighFreqCanPdu
+#define MFF_RTE_HighFrequencyCanPdu_Internal_MFR_TYPE  mmessage::TMAS_hmi_mfrmsgs::MFRMessageHighFreqCanPdu
+#define MFF_RTE_HighFrequencyCanPdu_Internal_TOPIC_SUB_TAG "sub_high_frequency_can_pdu_internal"
+#define MFF_RTE_HighFrequencyCanPdu_Internal_TOPIC "/hs_rte/mff_hmi/high_frequency_can_pdu/internal"
+#define MFF_RTE_HighFrequencyCanPdu_Internal_QUEUE_SIZE 20
+#define MFF_RTE_HighFrequencyCanPdu_Internal_BLOCK_SIZE 10240
+#define MFF_RTE_HighFrequencyCanPdu_Internal_THREAD_TAG "mff_main_sub"
+#define MFF_RTE_HighFrequencyCanPdu_Internal_USE_SHM false
+
+#define MFF_RTE_USSReport_DATA_TYPE maf_sensor_interface::UltrasonicUpaReport
+#define MFF_RTE_USSReport_MFR_TYPE mmessage::sensor_interface_mfrmsgs::MFRMessageUltrasonicUpaReport
+#define MFF_RTE_USSReport_TOPIC_SUB_TAG "sub_rte_uss_report"
+#define MFF_RTE_USSReport_TOPIC_PUB_TAG "pub_rte_uss_report"
+#define MFF_RTE_USSReport_TOPIC "/mff_rte/im_ultrasonic/im_upa_distance"
+#define MFF_RTE_USSReport_QUEUE_SIZE 20
+#define MFF_RTE_USSReport_BLOCK_SIZE 10240
+#define MFF_RTE_USSReport_THREAD_TAG "mff_main_sub"
+#define MFF_RTE_USSReport_USE_SHM true
+
+#define MFF_RTE_5A01Request_Internal_DATA_TYPE TMAS::msf_hmi::Routine_Enter_Factory_EOL_mode_0x5A01_Request
+#define MFF_RTE_5A01Request_Internal_MFR_TYPE  mmessage::TMAS_hmi_mfrmsgs::MFRMessageRoutine_Enter_Factory_EOL_mode_0x5A01_Request
+#define MFF_RTE_5A01Request_Internal_TOPIC_SUB_TAG "sub_5a01_request_internal"
+#define MFF_RTE_5A01Request_Internal_TOPIC "/hs_rte/mff_hmi/5a01_request/internal"
+#define MFF_RTE_5A01Request_Internal_QUEUE_SIZE 20
+#define MFF_RTE_5A01Request_Internal_BLOCK_SIZE 10240
+#define MFF_RTE_5A01Request_Internal_THREAD_TAG "mff_main_pub"
+#define MFF_RTE_5A01Request_Internal_USE_SHM false
+
+#define MFF_RTE_5A02Request_Internal_DATA_TYPE TMAS::msf_hmi::Routine_Write_Calibration_station_info_0x5A02_Request
+#define MFF_RTE_5A02Request_Internal_MFR_TYPE  mmessage::TMAS_hmi_mfrmsgs::MFRMessageRoutine_Write_Calibration_station_info_0x5A02_Request
+#define MFF_RTE_5A02Request_Internal_TOPIC_SUB_TAG "sub_5a02_request_internal"
+#define MFF_RTE_5A02Request_Internal_TOPIC "/hs_rte/mff_hmi/5a02_request/internal"
+#define MFF_RTE_5A02Request_Internal_QUEUE_SIZE 20
+#define MFF_RTE_5A02Request_Internal_BLOCK_SIZE 10240
+#define MFF_RTE_5A02Request_Internal_THREAD_TAG "mff_main_sub"
+#define MFF_RTE_5A02Request_Internal_USE_SHM false
+
+#define MFF_RTE_5A03Request_Internal_DATA_TYPE TMAS::msf_hmi::Routine_Check_Factoory_calibration_environment_0x5A03_Request
+#define MFF_RTE_5A03Request_Internal_MFR_TYPE  mmessage::TMAS_hmi_mfrmsgs::MFRMessageRoutine_Check_Factoory_calibration_environment_0x5A03_Request
+#define MFF_RTE_5A03Request_Internal_TOPIC_SUB_TAG "sub_5a03_request_internal"
+#define MFF_RTE_5A03Request_Internal_TOPIC "/hs_rte/mff_hmi/5a03_request/internal"
+#define MFF_RTE_5A03Request_Internal_QUEUE_SIZE 20
+#define MFF_RTE_5A03Request_Internal_BLOCK_SIZE 10240
+#define MFF_RTE_5A03Request_Internal_THREAD_TAG "hmi_main_sub"
+#define MFF_RTE_5A03Request_Internal_USE_SHM false
+
+#define MFF_RTE_5A04Request_Internal_DATA_TYPE TMAS::msf_hmi::Routine_Start_Factory_Calibration_and_get_result_0x5A04_Request
+#define MFF_RTE_5A04Request_Internal_MFR_TYPE  mmessage::TMAS_hmi_mfrmsgs::MFRMessageRoutine_Start_Factory_Calibration_and_get_result_0x5A04_Request
+#define MFF_RTE_5A04Request_Internal_TOPIC_SUB_TAG "sub_5a04_request_internal"
+#define MFF_RTE_5A04Request_Internal_TOPIC "/hs_rte/mff_hmi/5a04_request/internal"
+#define MFF_RTE_5A04Request_Internal_QUEUE_SIZE 20
+#define MFF_RTE_5A04Request_Internal_BLOCK_SIZE 10240
+#define MFF_RTE_5A04Request_Internal_THREAD_TAG "mff_main_sub"
+#define MFF_RTE_5A04Request_Internal_USE_SHM false
+
+#define MFF_RTE_6A01Request_Internal_DATA_TYPE TMAS::msf_hmi::Routine_Enter_Online_EOL_mode_0x6A01_Request
+#define MFF_RTE_6A01Request_Internal_MFR_TYPE  mmessage::TMAS_hmi_mfrmsgs::MFRMessageRoutine_Enter_Online_EOL_mode_0x6A01_Request
+#define MFF_RTE_6A01Request_Internal_TOPIC_SUB_TAG "sub_6a01_request_internal"
+#define MFF_RTE_6A01Request_Internal_TOPIC "/hs_rte/mff_hmi/6a01_request/internal"
+#define MFF_RTE_6A01Request_Internal_QUEUE_SIZE 20
+#define MFF_RTE_6A01Request_Internal_BLOCK_SIZE 10240
+#define MFF_RTE_6A01Request_Internal_THREAD_TAG "mff_main_sub"
+#define MFF_RTE_6A01Request_Internal_USE_SHM false
+
+#define MFF_RTE_6A02Request_Internal_DATA_TYPE TMAS::msf_hmi::Routine_Start_online_calibration_and_get_result_0x6A02_Request
+#define MFF_RTE_6A02Request_Internal_MFR_TYPE  mmessage::TMAS_hmi_mfrmsgs::MFRMessageRoutine_Start_online_calibration_and_get_result_0x6A02_Request
+#define MFF_RTE_6A02Request_Internal_TOPIC_SUB_TAG "sub_6a02_request_internal"
+#define MFF_RTE_6A02Request_Internal_TOPIC "/hs_rte/mff_hmi/6a02_request/internal"
+#define MFF_RTE_6A02Request_Internal_QUEUE_SIZE 20
+#define MFF_RTE_6A02Request_Internal_BLOCK_SIZE 10240
+#define MFF_RTE_6A02Request_Internal_THREAD_TAG "mff_main_sub"
+#define MFF_RTE_6A02Request_Internal_USE_SHM false
+
+#define MFF_RTE_6A03Request_Internal_DATA_TYPE TMAS::msf_hmi::Routine_Start_online_calibration_Lidar_EOL_0x6A03_Request
+#define MFF_RTE_6A03Request_Internal_MFR_TYPE  mmessage::TMAS_hmi_mfrmsgs::MFRMessageRoutine_Start_online_calibration_Lidar_EOL_0x6A03_Request
+#define MFF_RTE_6A03Request_Internal_TOPIC_SUB_TAG "sub_6a03_request_internal"
+#define MFF_RTE_6A03Request_Internal_TOPIC "/hs_rte/mff_hmi/6a03_request/internal"
+#define MFF_RTE_6A03Request_Internal_QUEUE_SIZE 20
+#define MFF_RTE_6A03Request_Internal_BLOCK_SIZE 10240
+#define MFF_RTE_6A03Request_Internal_THREAD_TAG "mff_main_sub"
+#define MFF_RTE_6A03Request_Internal_USE_SHM false
+
+#define MFF_RTE_6A04Request_Internal_DATA_TYPE TMAS::msf_hmi::Routine_Start_online_calibration_Lidar_for_sales_0x6A04_Request
+#define MFF_RTE_6A04Request_Internal_MFR_TYPE  mmessage::TMAS_hmi_mfrmsgs::MFRMessageRoutine_Start_online_calibration_Lidar_for_sales_0x6A04_Request
+#define MFF_RTE_6A04Request_Internal_TOPIC_SUB_TAG "sub_6a04_request_internal"
+#define MFF_RTE_6A04Request_Internal_TOPIC "/hs_rte/mff_hmi/6a04_request/internal"
+#define MFF_RTE_6A04Request_Internal_QUEUE_SIZE 20
+#define MFF_RTE_6A04Request_Internal_BLOCK_SIZE 10240
+#define MFF_RTE_6A04Request_Internal_THREAD_TAG "mff_main_sub"
+#define MFF_RTE_6A04Request_Internal_USE_SHM false
+
+
+#define MSF_LidarModeRequest_DATA_TYPE TMAS::msf_lidar::LidarModeRequest
+#define MSF_LidarModeRequest_MFR_TYPE mmessage::TMAS_lidar_mfrmsgs::MFRMessageLidarModeRequest
+#define MSF_LidarModeRequest_TOPIC_PUB_TAG "pub_lidar_mode_req"
+#define MSF_LidarModeRequest_TOPIC_SUB_TAG "sub_lidar_mode_req"
+#define MSF_LidarModeRequest_TOPIC "/mff/lidar_service/lidar_mode_request"
+#define MSF_LidarModeRequest_QUEUE_SIZE 20
+#define MSF_LidarModeRequest_BLOCK_SIZE 10240
+#define MSF_LidarModeRequest_THREAD_TAG "mff_main_sub"
+#define MSF_LidarModeRequest_USE_SHM true
+
+#define MSF_LidarModeResponse_DATA_TYPE TMAS::msf_lidar::LidarModeResponse
+#define MSF_LidarModeResponse_MFR_TYPE mmessage::TMAS_lidar_mfrmsgs::MFRMessageLidarModeResponse
+#define MSF_LidarModeResponse_TOPIC_SUB_TAG "sub_lidar_mode_response"
+#define MSF_LidarModeResponse_TOPIC_PUB_TAG "pub_lidar_mode_response"
+#define MSF_LidarModeResponse_TOPIC "/mff/lidar_service/lidar_mode_response"
+#define MSF_LidarModeResponse_QUEUE_SIZE 20
+#define MSF_LidarModeResponse_BLOCK_SIZE 10240
+#define MSF_LidarModeResponse_THREAD_TAG "mff_main_sub"
+#define MSF_LidarModeResponse_USE_SHM true
+
+#define MSF_LidarCalibrationResultRequest_DATA_TYPE TMAS::msf_lidar::LidarCalibrationResultRequest
+#define MSF_LidarCalibrationResultRequest_MFR_TYPE mmessage::TMAS_lidar_mfrmsgs::MFRMessageLidarCalibrationResultRequest
+#define MSF_LidarCalibrationResultRequest_TOPIC_PUB_TAG "pub_lidar_calibresult_req"
+#define MSF_LidarCalibrationResultRequest_TOPIC_SUB_TAG "sub_lidar_calibresult_req"
+#define MSF_LidarCalibrationResultRequest_TOPIC "/mff/lidar_service/lidar_calibration_result_request"
+#define MSF_LidarCalibrationResultRequest_QUEUE_SIZE 20
+#define MSF_LidarCalibrationResultRequest_BLOCK_SIZE 10240
+#define MSF_LidarCalibrationResultRequest_THREAD_TAG "mff_main_sub"
+#define MSF_LidarCalibrationResultRequest_USE_SHM true
+
+#define MSF_LidarCalibrationResultResponse_DATA_TYPE TMAS::msf_lidar::LidarCalibrationResultResponse
+#define MSF_LidarCalibrationResultResponse_MFR_TYPE mmessage::TMAS_lidar_mfrmsgs::MFRMessageLidarCalibrationResultResponse
+#define MSF_LidarCalibrationResultResponse_TOPIC_SUB_TAG "sub_lidar_calibresult_response"
+#define MSF_LidarCalibrationResultResponse_TOPIC_PUB_TAG "pub_lidar_calibresult_response"
+#define MSF_LidarCalibrationResultResponse_TOPIC "/mff/lidar_service/lidar_calibration_result_response"
+#define MSF_LidarCalibrationResultResponse_QUEUE_SIZE 20
+#define MSF_LidarCalibrationResultResponse_BLOCK_SIZE 10240
+#define MSF_LidarCalibrationResultResponse_THREAD_TAG "mff_main_sub"
+#define MSF_LidarCalibrationResultResponse_USE_SHM true
+
+#define MSF_LidarStatusReport_DATA_TYPE TMAS::msf_lidar::LidarStatusReport
+#define MSF_LidarStatusReport_MFR_TYPE mmessage::TMAS_lidar_mfrmsgs::MFRMessageLidarStatusReport
+#define MSF_LidarStatusReport_TOPIC_SUB_TAG "sub_lidar_status_report"
+#define MSF_LidarStatusReport_TOPIC_PUB_TAG "pub_lidar_status_report"
+#define MSF_LidarStatusReport_TOPIC "/mff/lidar_service/lidar_status_report"
+#define MSF_LidarStatusReport_QUEUE_SIZE 20
+#define MSF_LidarStatusReport_BLOCK_SIZE 10240
+#define MSF_LidarStatusReport_THREAD_TAG "mff_main_sub"
+#define MSF_LidarStatusReport_USE_SHM true
+
+#define MSF_LidarNotification_DATA_TYPE TMAS::msf_lidar::LidarNotificationAck
+#define MSF_LidarNotification_MFR_TYPE mmessage::TMAS_lidar_mfrmsgs::MFRMessageLidarNotificationAck
+#define MSF_LidarNotification_TOPIC_SUB_TAG "sub_lidar_notification_ack"
+#define MSF_LidarNotification_TOPIC "/mff/lidar_service/lidar_calibration_notification"
+#define MSF_LidarNotification_QUEUE_SIZE 20
+#define MSF_LidarNotification_BLOCK_SIZE 10240
+#define MSF_LidarNotification_THREAD_TAG "mff_main_sub"
+#define MSF_LidarNotification_USE_SHM true
+
+#define MSF_LidarAck_DATA_TYPE TMAS::msf_lidar::LidarNotificationAck
+#define MSF_LidarAck_MFR_TYPE mmessage::TMAS_lidar_mfrmsgs::MFRMessageLidarNotificationAck
+#define MSF_LidarAck_TOPIC_PUB_TAG "pub_lidar_notification_ack"
+#define MSF_LidarAck_TOPIC "/mff/lidar_service/lidar_calibration_ack"
+#define MSF_LidarAck_QUEUE_SIZE 20
+#define MSF_LidarAck_BLOCK_SIZE 10240
+#define MSF_LidarAck_THREAD_TAG "mff_main_sub"
+#define MSF_LidarAck_USE_SHM true
+
+#define MFF_RTE_LdpMonitorToMFF_DATA_TYPE TMAS::msf_hmi::LdpMonitor
+#define MFF_RTE_LdpMonitorToMFF_MFR_TYPE mmessage::TMAS_hmi_mfrmsgs::MFRMessageLdpMonitor
+#define MFF_RTE_LdpMonitorToMFF_TOPIC_SUB_TAG "sub_rte_ldpmonitor"
+#define MFF_RTE_LdpMonitorToMFF_TOPIC_PUB_TAG "pub_rte_ldpmonitor"
+#define MFF_RTE_LdpMonitorToMFF_TOPIC "/hs_rte/mff_hmi/ldp_monitor/internal"
+#define MFF_RTE_LdpMonitorToMFF_QUEUE_SIZE 20
+#define MFF_RTE_LdpMonitorToMFF_BLOCK_SIZE 10240
+#define MFF_RTE_LdpMonitorToMFF_THREAD_TAG "mff_main_sub"
+#define MFF_RTE_LdpMonitorToMFF_USE_SHM true
+
+#define MFF_RTE_LdpMonitorToFilter_DATA_TYPE maf_mff_cfdi::CFDI_LdpMonitorToFilter
+#define MFF_RTE_LdpMonitorToFilter_MFR_TYPE mmessage::mff_mfrmsgs_cfdi::MFRMessageCFDI_LdpMonitorToFilter
+#define MFF_RTE_LdpMonitorToFilter_TOPIC_PUB_TAG "pub_rte_ldpmonitor_filter"
+#define MFF_RTE_LdpMonitorToFilter_TOPIC "/mff_rte/filter/ldpmonitor"
+#define MFF_RTE_LdpMonitorToFilter_QUEUE_SIZE 20
+#define MFF_RTE_LdpMonitorToFilter_BLOCK_SIZE 10240
+#define MFF_RTE_LdpMonitorToFilter_THREAD_TAG "mff_main_sub"
+#define MFF_RTE_LdpMonitorToFilter_USE_SHM true
+
+
+#define MFF_RTE_IcmPdu52_Internal_DATA_TYPE TMAS::msf_hmi::IcmPdu52
+#define MFF_RTE_IcmPdu52_Internal_MFR_TYPE  mmessage::TMAS_hmi_mfrmsgs::MFRMessageIcmPdu52
+#define MFF_RTE_IcmPdu52_Internal_TOPIC_SUB_TAG "sub_rte_icm_pdu52_internal"
+#define MFF_RTE_IcmPdu52_Internal_TOPIC "/hs_rte/mff_hmi/rte_icm_pdu52/internal"
+#define MFF_RTE_IcmPdu52_Internal_QUEUE_SIZE 20
+#define MFF_RTE_IcmPdu52_Internal_BLOCK_SIZE 10240
+#define MFF_RTE_IcmPdu52_Internal_THREAD_TAG "mff_main_sub"
+#define MFF_RTE_IcmPdu52_Internal_USE_SHM false
+
+
+#define MFF_RTE_DircnIndPdu_Internal_DATA_TYPE TMAS::msf_hmi::DircnIndPdu
+#define MFF_RTE_DircnIndPdu_Internal_MFR_TYPE  mmessage::TMAS_hmi_mfrmsgs::MFRMessageDircnIndPdu
+#define MFF_RTE_DircnIndPdu_Internal_TOPIC_SUB_TAG "sub_rte_dircn_ind_pdu_internal"
+#define MFF_RTE_DircnIndPdu_Internal_TOPIC "/hs_rte/mff_hmi/rte_dircn_ind_pdu/internal"
+#define MFF_RTE_DircnIndPdu_Internal_QUEUE_SIZE 20
+#define MFF_RTE_DircnIndPdu_Internal_BLOCK_SIZE 10240
+#define MFF_RTE_DircnIndPdu_Internal_THREAD_TAG "mff_main_sub"
+#define MFF_RTE_DircnIndPdu_Internal_USE_SHM false
+
+#define MFF_RTE_SOAInput_Internal_DATA_TYPE TMAS::msf_hmi::SOAInMsg
+#define MFF_RTE_SOAInput_Internal_MFR_TYPE  mmessage::TMAS_hmi_mfrmsgs::MFRMessageSOAInMsg
+#define MFF_RTE_SOAInput_Internal_TOPIC_SUB_TAG "sub_soa_input_internal"
+#define MFF_RTE_SOAInput_Internal_TOPIC "/hs_soa/mff_hmi/soa_input/internal"
+#define MFF_RTE_SOAInput_Internal_QUEUE_SIZE 20
+#define MFF_RTE_SOAInput_Internal_BLOCK_SIZE 10240
+#define MFF_RTE_SOAInput_Internal_THREAD_TAG "mff_main_sub"
+#define MFF_RTE_SOAInput_Internal_USE_SHM false
+
+
+#define MFF_SOA_DeepWater_DATA_TYPE maf_std::Header
+#define MFF_SOA_DeepWater_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MFF_SOA_DeepWater_TOPIC_PUB_TAG "pub_soa_deepwater"
+#define MFF_SOA_DeepWater_TOPIC "/deepwater/scene"
+#define MFF_SOA_DeepWater_QUEUE_SIZE 20
+#define MFF_SOA_DeepWater_BLOCK_SIZE 10240
+#define MFF_SOA_DeepWater_THREAD_TAG "mff_main_sub"
+#define MFF_SOA_DeepWater_USE_SHM true
+
+#define MFF_RTE_SystemManagerResponse_Internal_DATA_TYPE TMAS::msf_hmi::MFFToSysM
+#define MFF_RTE_SystemManagerResponse_Internal_MFR_TYPE  mmessage::TMAS_hmi_mfrmsgs::MFRMessageMFFToSysM
+#define MFF_RTE_SystemManagerResponse_Internal_TOPIC_PUB_TAG "pub_rte_system_manager_response_internal"
+#define MFF_RTE_SystemManagerResponse_Internal_TOPIC "/mff_hmi/hs_rte/system_manager_response/internal"
+#define MFF_RTE_SystemManagerResponse_Internal_QUEUE_SIZE 20
+#define MFF_RTE_SystemManagerResponse_Internal_BLOCK_SIZE 10240
+#define MFF_RTE_SystemManagerResponse_Internal_THREAD_TAG "mff_main_pub"
+#define MFF_RTE_SystemManagerResponse_Internal_USE_SHM true
+
+#define MFF_RTE_CalMFFToAdapte_Internal_DATA_TYPE TMAS::msf_hmi::CalMFFToAdapter
+#define MFF_RTE_CalMFFToAdapte_Internal_MFR_TYPE  mmessage::TMAS_hmi_mfrmsgs::MFRMessageCalMFFToAdapter
+#define MFF_RTE_CalMFFToAdapte_Internal_TOPIC_PUB_TAG "pub_rte_cal_mff_to_adapter_internal"
+#define MFF_RTE_CalMFFToAdapte_Internal_TOPIC "/mff_hmi/hs_rte/cal_mff_to_adapter/internal"
+#define MFF_RTE_CalMFFToAdapte_Internal_QUEUE_SIZE 20
+#define MFF_RTE_CalMFFToAdapte_Internal_BLOCK_SIZE 10240
+#define MFF_RTE_CalMFFToAdapte_Internal_THREAD_TAG "mff_main_pub"
+#define MFF_RTE_CalMFFToAdapte_Internal_USE_SHM true
+
+#define MFF_RTE_DiagnosticStatus_Internal_DATA_TYPE TMAS::msf_hmi::MFFToDiagM
+#define MFF_RTE_DiagnosticStatus_Internal_MFR_TYPE  mmessage::TMAS_hmi_mfrmsgs::MFRMessageMFFToDiagM
+#define MFF_RTE_DiagnosticStatus_Internal_TOPIC_PUB_TAG "pub_rte_diagnostic_status_internal"
+#define MFF_RTE_DiagnosticStatus_Internal_TOPIC "/mff_hmi/hs_rte/diagnostic_status/internal"
+#define MFF_RTE_DiagnosticStatus_Internal_QUEUE_SIZE 20
+#define MFF_RTE_DiagnosticStatus_Internal_BLOCK_SIZE 10240
+#define MFF_RTE_DiagnosticStatus_Internal_THREAD_TAG "mff_main_pub"
+#define MFF_RTE_DiagnosticStatus_Internal_USE_SHM true
+
+#define MFF_RTE_DLPResult_Internal_DATA_TYPE TMAS::msf_hmi::DLPRes
+#define MFF_RTE_DLPResult_Internal_MFR_TYPE  mmessage::TMAS_hmi_mfrmsgs::MFRMessageDLPRes
+#define MFF_RTE_DLPResult_Internal_TOPIC_PUB_TAG "pub_rte_dlp_result_internal"
+#define MFF_RTE_DLPResult_Internal_TOPIC "/mff_hmi/hs_rte/dlp_result/internal"
+#define MFF_RTE_DLPResult_Internal_QUEUE_SIZE 20
+#define MFF_RTE_DLPResult_Internal_BLOCK_SIZE 10240
+#define MFF_RTE_DLPResult_Internal_THREAD_TAG "mff_main_pub"
+#define MFF_RTE_DLPResult_Internal_USE_SHM true
+
+#define MFF_RTE_FunctionResult_Internal_DATA_TYPE TMAS::msf_hmi::MFFToCanAdapter
+#define MFF_RTE_FunctionResult_Internal_MFR_TYPE  mmessage::TMAS_hmi_mfrmsgs::MFRMessageMFFToCanAdapter
+#define MFF_RTE_FunctionResult_Internal_TOPIC_PUB_TAG "pub_rte_function_result_internal"
+#define MFF_RTE_FunctionResult_Internal_TOPIC "/mff_hmi/hs_rte/function_result/internal"
+#define MFF_RTE_FunctionResult_Internal_QUEUE_SIZE 20
+#define MFF_RTE_FunctionResult_Internal_BLOCK_SIZE 10240
+#define MFF_RTE_FunctionResult_Internal_THREAD_TAG "mff_main_pub"
+#define MFF_RTE_FunctionResult_Internal_USE_SHM true
+
+#define MFF_RTE_5A01Response_Internal_DATA_TYPE TMAS::msf_hmi::Routine_Enter_Factory_EOL_mode_0x5A01_Response
+#define MFF_RTE_5A01Response_Internal_MFR_TYPE  mmessage::TMAS_hmi_mfrmsgs::MFRMessageRoutine_Enter_Factory_EOL_mode_0x5A01_Response
+#define MFF_RTE_5A01Response_Internal_TOPIC_PUB_TAG "pub_rte_5a01_response_internal"
+#define MFF_RTE_5A01Response_Internal_TOPIC "/mff_hmi/hs_rte/5a01_response/internal"
+#define MFF_RTE_5A01Response_Internal_QUEUE_SIZE 20
+#define MFF_RTE_5A01Response_Internal_BLOCK_SIZE 10240
+#define MFF_RTE_5A01Response_Internal_THREAD_TAG "mff_main_pub"
+#define MFF_RTE_5A01Response_Internal_USE_SHM true
+
+#define MFF_RTE_5A02Response_Internal_DATA_TYPE TMAS::msf_hmi::Routine_Write_Calibration_station_info_0x5A02_Response
+#define MFF_RTE_5A02Response_Internal_MFR_TYPE  mmessage::TMAS_hmi_mfrmsgs::MFRMessageRoutine_Write_Calibration_station_info_0x5A02_Response
+#define MFF_RTE_5A02Response_Internal_TOPIC_PUB_TAG "pub_rte_5a02_response_internal"
+#define MFF_RTE_5A02Response_Internal_TOPIC "/mff_hmi/hs_rte/5a02_response/internal"
+#define MFF_RTE_5A02Response_Internal_QUEUE_SIZE 20
+#define MFF_RTE_5A02Response_Internal_BLOCK_SIZE 10240
+#define MFF_RTE_5A02Response_Internal_THREAD_TAG "mff_main_pub"
+#define MFF_RTE_5A02Response_Internal_USE_SHM true
+
+
+#define MFF_RTE_5A03Response_Internal_DATA_TYPE TMAS::msf_hmi::Routine_Check_Factoory_calibration_environment_0x5A03_Response
+#define MFF_RTE_5A03Response_Internal_MFR_TYPE  mmessage::TMAS_hmi_mfrmsgs::MFRMessageRoutine_Check_Factoory_calibration_environment_0x5A03_Response
+#define MFF_RTE_5A03Response_Internal_TOPIC_PUB_TAG "pub_rte_5a03_response_internal"
+#define MFF_RTE_5A03Response_Internal_TOPIC "/mff_hmi/hs_rte/5a03_response/internal"
+#define MFF_RTE_5A03Response_Internal_QUEUE_SIZE 20
+#define MFF_RTE_5A03Response_Internal_BLOCK_SIZE 10240
+#define MFF_RTE_5A03Response_Internal_THREAD_TAG "mff_main_pub"
+#define MFF_RTE_5A03Response_Internal_USE_SHM true
+
+#define MFF_RTE_5A04Response_Internal_DATA_TYPE TMAS::msf_hmi::Routine_Start_Factory_Calibration_and_get_result_0x5A04_Response
+#define MFF_RTE_5A04Response_Internal_MFR_TYPE  mmessage::TMAS_hmi_mfrmsgs::MFRMessageRoutine_Start_Factory_Calibration_and_get_result_0x5A04_Response
+#define MFF_RTE_5A04Response_Internal_TOPIC_PUB_TAG "pub_rte_5a04_response_internal"
+#define MFF_RTE_5A04Response_Internal_TOPIC "/mff_hmi/hs_rte/5a04_response/internal"
+#define MFF_RTE_5A04Response_Internal_QUEUE_SIZE 20
+#define MFF_RTE_5A04Response_Internal_BLOCK_SIZE 10240
+#define MFF_RTE_5A04Response_Internal_THREAD_TAG "mff_main_pub"
+#define MFF_RTE_5A04Response_Internal_USE_SHM true
+
+#define MFF_RTE_6A01Response_Internal_DATA_TYPE TMAS::msf_hmi::Routine_Enter_Online_EOL_mode_0x6A01_Response
+#define MFF_RTE_6A01Response_Internal_MFR_TYPE  mmessage::TMAS_hmi_mfrmsgs::MFRMessageRoutine_Enter_Online_EOL_mode_0x6A01_Response
+#define MFF_RTE_6A01Response_Internal_TOPIC_PUB_TAG "pub_rte_6a01_response_internal"
+#define MFF_RTE_6A01Response_Internal_TOPIC "/mff_hmi/hs_rte/6a01_response/internal"
+#define MFF_RTE_6A01Response_Internal_QUEUE_SIZE 20
+#define MFF_RTE_6A01Response_Internal_BLOCK_SIZE 10240
+#define MFF_RTE_6A01Response_Internal_THREAD_TAG "mff_main_pub"
+#define MFF_RTE_6A01Response_Internal_USE_SHM true
+
+#define MFF_RTE_6A02Response_Internal_DATA_TYPE TMAS::msf_hmi::Routine_Start_online_calibration_and_get_result_0x6A02_Response
+#define MFF_RTE_6A02Response_Internal_MFR_TYPE  mmessage::TMAS_hmi_mfrmsgs::MFRMessageRoutine_Start_online_calibration_and_get_result_0x6A02_Response
+#define MFF_RTE_6A02Response_Internal_TOPIC_PUB_TAG "pub_rte_6a02_response_internal"
+#define MFF_RTE_6A02Response_Internal_TOPIC "/mff_hmi/hs_rte/6a02_response/internal"
+#define MFF_RTE_6A02Response_Internal_QUEUE_SIZE 20
+#define MFF_RTE_6A02Response_Internal_BLOCK_SIZE 10240
+#define MFF_RTE_6A02Response_Internal_THREAD_TAG "mff_main_pub"
+#define MFF_RTE_6A02Response_Internal_USE_SHM true
+
+//NEW FOR LIDAR
+#define MFF_RTE_6A03Response_Internal_DATA_TYPE TMAS::msf_hmi::Routine_Start_online_calibration_Lidar_EOL_0x6A03_Response
+#define MFF_RTE_6A03Response_Internal_MFR_TYPE  mmessage::TMAS_hmi_mfrmsgs::MFRMessageRoutine_Start_online_calibration_Lidar_EOL_0x6A03_Response
+#define MFF_RTE_6A03Response_Internal_TOPIC_PUB_TAG "pub_rte_6a03_response_internal"
+#define MFF_RTE_6A03Response_Internal_TOPIC "/mff_hmi/hs_rte/6a03_response/internal"
+#define MFF_RTE_6A03Response_Internal_QUEUE_SIZE 20
+#define MFF_RTE_6A03Response_Internal_BLOCK_SIZE 10240
+#define MFF_RTE_6A03Response_Internal_THREAD_TAG "mff_main_pub"
+#define MFF_RTE_6A03Response_Internal_USE_SHM true
+
+#define MFF_RTE_6A04Response_Internal_DATA_TYPE TMAS::msf_hmi::Routine_Start_online_calibration_Lidar_for_sales_0x6A04_Response
+#define MFF_RTE_6A04Response_Internal_MFR_TYPE  mmessage::TMAS_hmi_mfrmsgs::MFRMessageRoutine_Start_online_calibration_Lidar_for_sales_0x6A04_Response
+#define MFF_RTE_6A04Response_Internal_TOPIC_PUB_TAG "pub_rte_6a04_response_internal"
+#define MFF_RTE_6A04Response_Internal_TOPIC "/mff_hmi/hs_rte/6a04_response/internal"
+#define MFF_RTE_6A04Response_Internal_QUEUE_SIZE 20
+#define MFF_RTE_6A04Response_Internal_BLOCK_SIZE 10240
+#define MFF_RTE_6A04Response_Internal_THREAD_TAG "mff_main_pub"
+#define MFF_RTE_6A04Response_Internal_USE_SHM true
+
+//new for lidar
+#define MFF_RTE_DIDMessage_Internal_DATA_TYPE TMAS::msf_hmi::MeasuredValue_MFFService_FreeRunning
+#define MFF_RTE_DIDMessage_Internal_MFR_TYPE  mmessage::TMAS_hmi_mfrmsgs::MFRMessageMeasuredValue_MFFService_FreeRunning
+#define MFF_RTE_DIDMessage_Internal_TOPIC_PUB_TAG "pub_rte_did_message_internal"
+#define MFF_RTE_DIDMessage_Internal_TOPIC "/mff_hmi/hs_rte/did_message/internal"
+#define MFF_RTE_DIDMessage_Internal_QUEUE_SIZE 20
+#define MFF_RTE_DIDMessage_Internal_BLOCK_SIZE 10240
+#define MFF_RTE_DIDMessage_Internal_THREAD_TAG "mff_main_pub"
+#define MFF_RTE_DIDMessage_Internal_USE_SHM true
+
+#define MAF_RTE_MFFToAEBControlInfo_Internal_DATA_TYPE TMAS::msf_hmi::MFFToAEBControlInfo
+#define MAF_RTE_MFFToAEBControlInfo_Internal_MFR_TYPE  mmessage::TMAS_hmi_mfrmsgs::MFRMessageMFFToAEBControlInfo
+#define MAF_RTE_MFFToAEBControlInfo_Internal_TOPIC_SUB_TAG "sub_mff_to_aebcontrolinfo_internal"
+#define MAF_RTE_MFFToAEBControlInfo_Internal_TOPIC_PUB_TAG "pub_mff_to_aebcontrolinfo_internal"
+#define MAF_RTE_MFFToAEBControlInfo_Internal_TOPIC "/mff_hmi/hs_rte/aeb_control_info/internal"
+#define MAF_RTE_MFFToAEBControlInfo_Internal_QUEUE_SIZE 20
+#define MAF_RTE_MFFToAEBControlInfo_Internal_BLOCK_SIZE 10240
+#define MAF_RTE_MFFToAEBControlInfo_Internal_THREAD_TAG "hmi_main_sub"
+#define MAF_RTE_MFFToAEBControlInfo_Internal_USE_SHM false
+
+#define MFF_RTE_DegradeControl_Internal_DATA_TYPE TMAS::msf_hmi::MFFToVMSSafe
+#define MFF_RTE_DegradeControl_Internal_MFR_TYPE  mmessage::TMAS_hmi_mfrmsgs::MFRMessageMFFToVMSSafe
+#define MFF_RTE_DegradeControl_Internal_TOPIC_PUB_TAG "pub_rte_degrade_control_internal"
+#define MFF_RTE_DegradeControl_Internal_TOPIC "/mff_hmi/hs_rte/degrade_control/internal"
+#define MFF_RTE_DegradeControl_Internal_QUEUE_SIZE 20
+#define MFF_RTE_DegradeControl_Internal_BLOCK_SIZE 10240
+#define MFF_RTE_DegradeControl_Internal_THREAD_TAG "mff_main_pub"
+#define MFF_RTE_DegradeControl_Internal_USE_SHM true
+
+#define MFF_RTE_SOAOutput_Internal_DATA_TYPE TMAS::msf_hmi::SOAOutMsg
+#define MFF_RTE_SOAOutput_Internal_MFR_TYPE  mmessage::TMAS_hmi_mfrmsgs::MFRMessageSOAOutMsg
+#define MFF_RTE_SOAOutput_Internal_TOPIC_PUB_TAG "pub_rte_soa_output_internal"
+#define MFF_RTE_SOAOutput_Internal_TOPIC "/mff_hmi/hs_soa/soa_output/internal"
+#define MFF_RTE_SOAOutput_Internal_QUEUE_SIZE 20
+#define MFF_RTE_SOAOutput_Internal_BLOCK_SIZE 10240
+#define MFF_RTE_SOAOutput_Internal_THREAD_TAG "mff_main_pub"
+#define MFF_RTE_SOAOutput_Internal_USE_SHM true
+
+#define MFF_RTE_SOADataUpload_Internal_DATA_TYPE TMAS::msf_hmi::DataUpload
+#define MFF_RTE_SOADataUpload_Internal_MFR_TYPE  mmessage::TMAS_hmi_mfrmsgs::MFRMessageDataUpload
+#define MFF_RTE_SOADataUpload_Internal_TOPIC_PUB_TAG "pub_rte_soa_data_upload_internal"
+#define MFF_RTE_SOADataUpload_Internal_TOPIC "/mff_hmi/hs_soa/soa_dataupload_output/internal"
+#define MFF_RTE_SOADataUpload_Internal_QUEUE_SIZE 20
+#define MFF_RTE_SOADataUpload_Internal_BLOCK_SIZE 10240
+#define MFF_RTE_SOADataUpload_Internal_THREAD_TAG "mff_main_pub"
+#define MFF_RTE_SOADataUpload_Internal_USE_SHM true
+
+#define MFF_RTE_MFFToSOA_Internal_DATA_TYPE TMAS::msf_hmi::MFFToSOAStr
+#define MFF_RTE_MFFToSOA_Internal_MFR_TYPE  mmessage::TMAS_hmi_mfrmsgs::MFRMessageMFFToSOAStr
+#define MFF_RTE_MFFToSOA_Internal_TOPIC_PUB_TAG "sub_rte_mff_to_soa_internal"
+#define MFF_RTE_MFFToSOA_Internal_TOPIC "/mff_hmi/hs_soa/mff_to_soa/internal"
+#define MFF_RTE_MFFToSOA_Internal_QUEUE_SIZE 20
+#define MFF_RTE_MFFToSOA_Internal_BLOCK_SIZE 2 * 1024 * 1024
+#define MFF_RTE_MFFToSOA_Internal_THREAD_TAG "mff_main_pub"
+#define MFF_RTE_MFFToSOA_Internal_USE_SHM true
+
+#define MFF_RTE_MFFToSOARequest_Internal_DATA_TYPE maf_std::Header
+#define MFF_RTE_MFFToSOARequest_Internal_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MFF_RTE_MFFToSOARequest_Internal_TOPIC_PUB_TAG "pub_rte_mff_to_soa_request_internal"
+#define MFF_RTE_MFFToSOARequest_Internal_TOPIC "/mff_hmi/hs_soa/mff_to_soa_request/internal"
+#define MFF_RTE_MFFToSOARequest_Internal_QUEUE_SIZE 20
+#define MFF_RTE_MFFToSOARequest_Internal_BLOCK_SIZE 10240
+#define MFF_RTE_MFFToSOARequest_Internal_THREAD_TAG "mff_main_pub"
+#define MFF_RTE_MFFToSOARequest_Internal_USE_SHM true
+
+#define MFF_RTE_SOARegulaSpeed_Internal_DATA_TYPE TMAS::msf_hmi::RegulationSpeed
+#define MFF_RTE_SOARegulaSpeed_Internal_MFR_TYPE  mmessage::TMAS_hmi_mfrmsgs::MFRMessageRegulationSpeed
+#define MFF_RTE_SOARegulaSpeed_Internal_TOPIC_SUB_TAG "sub_soa_regulaSpeed_internal"
+#define MFF_RTE_SOARegulaSpeed_Internal_TOPIC "/hs_soa/mff_hmi/soa_regulaSpeed/internal"
+#define MFF_RTE_SOARegulaSpeed_Internal_QUEUE_SIZE 20
+#define MFF_RTE_SOARegulaSpeed_Internal_BLOCK_SIZE 10240
+#define MFF_RTE_SOARegulaSpeed_Internal_THREAD_TAG "mff_main_sub"
+#define MFF_RTE_SOARegulaSpeed_Internal_USE_SHM false
+
+#define MFF_RTE_SOAWeather_Internal_DATA_TYPE TMAS::msf_hmi::WeatherInfo
+#define MFF_RTE_SOAWeather_Internal_MFR_TYPE  mmessage::TMAS_hmi_mfrmsgs::MFRMessageWeatherInfo
+#define MFF_RTE_SOAWeather_Internal_TOPIC_SUB_TAG "sub_soa_weather_internal"
+#define MFF_RTE_SOAWeather_Internal_TOPIC "/hs_soa/mff_hmi/soa_weather/internal"
+#define MFF_RTE_SOAWeather_Internal_QUEUE_SIZE 20
+#define MFF_RTE_SOAWeather_Internal_BLOCK_SIZE 10240
+#define MFF_RTE_SOAWeather_Internal_THREAD_TAG "mff_main_sub"
+#define MFF_RTE_SOAWeather_Internal_USE_SHM false
+
+#define MFF_SOA_Dormancy_DATA_TYPE maf_std::Header
+#define MFF_SOA_Dormancy_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MFF_SOA_Dormancy_TOPIC_SUB_TAG "sub_soa_dormancy"
+#define MFF_SOA_Dormancy_TOPIC_PUB_TAG "pub_soa_dormancy"
+#define MFF_SOA_Dormancy_TOPIC "/mff_rte/mff_soa/soa_dormancy"
+#define MFF_SOA_Dormancy_QUEUE_SIZE 20
+#define MFF_SOA_Dormancy_BLOCK_SIZE 10240
+#define MFF_SOA_Dormancy_THREAD_TAG "mff_main_sub"
+#define MFF_SOA_Dormancy_USE_SHM true
+
+#define MFF_SOA_DormancyResult_DATA_TYPE maf_std::Header
+#define MFF_SOA_DormancyResult_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MFF_SOA_DormancyResult_TOPIC_SUB_TAG "sub_soa_dormancy_result"
+#define MFF_SOA_DormancyResult_TOPIC_PUB_TAG "pub_soa_dormancy_result"
+#define MFF_SOA_DormancyResult_TOPIC "/mff_soa/mff_rte/soa_dormancy_result"
+#define MFF_SOA_DormancyResult_QUEUE_SIZE 20
+#define MFF_SOA_DormancyResult_BLOCK_SIZE 10240
+#define MFF_SOA_DormancyResult_THREAD_TAG "mff_main_sub"
+#define MFF_SOA_DormancyResult_USE_SHM true
+
+#define MFF_RoadLinePerception_DATA_TYPE maf_perception_interface::RoadLinePerception
+#define MFF_RoadLinePerception_MFR_TYPE mmessage::perception_interface_mfrmsgs::MFRMessageRoadLinePerception
+#define MFF_RoadLinePerception_TOPIC_SUB_TAG "sub_lidar_roadline"
+#define MFF_RoadLinePerception_TOPIC_PUB_TAG "pub_lidar_roadline"
+#define MFF_RoadLinePerception_TOPIC "/perception/lidar/road_edge"
+#define MFF_RoadLinePerception_QUEUE_SIZE 20
+#define MFF_RoadLinePerception_BLOCK_SIZE 10240
+#define MFF_RoadLinePerception_THREAD_TAG "mff_main_sub"
+#define MFF_RoadLinePerception_USE_SHM true
+
+#define MAF_TrafficLight_DATA_TYPE maf_perception_interface::TrafficLightPerception
+#define MAF_TrafficLight_MFR_TYPE mmessage::perception_interface_mfrmsgs::MFRMessageTrafficLightPerception
+#define MAF_TrafficLight_TOPIC_SUB_TAG "sub_traffic_light"
+#define MAF_TrafficLight_TOPIC_PUB_TAG "pub_traffic_light"
+#define MAF_TrafficLight_TOPIC "/worldmodel/traffic_light"
+#define MAF_TrafficLight_QUEUE_SIZE 20
+#define MAF_TrafficLight_BLOCK_SIZE 10240
+#define MAF_TrafficLight_THREAD_TAG "mff_main_sub"
+#define MAF_TrafficLight_USE_SHM true
+
+#define MFF_FusionGroundLine_DATA_TYPE maf_perception_interface::FusionGroundLineResult
+#define MFF_FusionGroundLine_MFR_TYPE mmessage::perception_interface_mfrmsgs::MFRMessageFusionGroundLineResult
+#define MFF_FusionGroundLine_TOPIC_SUB_TAG "sub_fusion_result"
+#define MFF_FusionGroundLine_TOPIC_PUB_TAG "pub_fusion_result"
+#define MFF_FusionGroundLine_TOPIC "/perception/fusion/dd_parking_fusion_result"
+#define MFF_FusionGroundLine_QUEUE_SIZE 20
+#define MFF_FusionGroundLine_BLOCK_SIZE 10240
+#define MFF_FusionGroundLine_THREAD_TAG "mff_main_sub"
+#define MFF_FusionGroundLine_USE_SHM true
+// MAF Subscribers
+
+// Add for CE feature
+#define MAF_MSDPlanningPlan_DATA_TYPE maf_planning::Planning
+#define MAF_MSDPlanningPlan_MFR_TYPE mmessage::planning_mfrmsgs::MFRMessagePlanning
+#define MAF_MSDPlanningPlan_TOPIC_SUB_TAG "sub_msd_planningplan"
+#define MAF_MSDPlanningPlan_TOPIC_PUB_TAG "pub_msd_planningplan"
+#define MAF_MSDPlanningPlan_TOPIC "/msd/planning/plan"
+#define MAF_MSDPlanningPlan_QUEUE_SIZE 20
+#define MAF_MSDPlanningPlan_BLOCK_SIZE 10240
+#define MAF_MSDPlanningPlan_THREAD_TAG "mff_main_sub"
+#define MAF_MSDPlanningPlan_USE_SHM true
+
+#define MAF_BodyReport_DATA_TYPE maf_endpoint::BodyReport
+#define MAF_BodyReport_MFR_TYPE mmessage::endpoint_mfrmsgs::MFRMessageBodyReport
+#define MAF_BodyReport_TOPIC_SUB_TAG "sub_body_report"
+#define MAF_BodyReport_TOPIC "/vehicle/body_report"
+#define MAF_BodyReport_QUEUE_SIZE 20
+#define MAF_BodyReport_BLOCK_SIZE 10240
+#define MAF_BodyReport_THREAD_TAG "mff_main_sub"
+#define MAF_BodyReport_USE_SHM true
+
+#define MAF_ChassisReport_DATA_TYPE maf_endpoint::ChassisReport
+#define MAF_ChassisReport_MFR_TYPE mmessage::endpoint_mfrmsgs::MFRMessageChassisReport
+#define MAF_ChassisReport_TOPIC_SUB_TAG "sub_chassis_report"
+#define MAF_ChassisReport_TOPIC "/vehicle/chassis_report"
+#define MAF_ChassisReport_QUEUE_SIZE 20
+#define MAF_ChassisReport_BLOCK_SIZE 10240
+#define MAF_ChassisReport_THREAD_TAG "mff_main_sub"
+#define MAF_ChassisReport_USE_SHM true
+
+#define MAF_WheelReport_DATA_TYPE maf_endpoint::WheelReport
+#define MAF_WheelReport_MFR_TYPE mmessage::endpoint_mfrmsgs::MFRMessageWheelReport
+#define MAF_WheelReport_TOPIC_SUB_TAG "sub_wheel_report"
+#define MAF_WheelReport_TOPIC "/vehicle/wheel_report"
+#define MAF_WheelReport_QUEUE_SIZE 20
+#define MAF_WheelReport_BLOCK_SIZE 10240
+#define MAF_WheelReport_THREAD_TAG "mff_main_sub"
+#define MAF_WheelReport_USE_SHM true
+
+#define MAF_Perception_AdbInput_DATA_TYPE maf_perception_interface::ADBInfo
+#define MAF_Perception_AdbInput_MFR_TYPE mmessage::perception_interface_mfrmsgs::MFRMessageADBInfo
+#define MAF_Perception_AdbInput_TOPIC_SUB_TAG "sub_perception_adb_info"
+#define MAF_Perception_AdbInput_TOPIC "/perception/fusion/adb_info"
+#define MAF_Perception_AdbInput_QUEUE_SIZE 20
+#define MAF_Perception_AdbInput_BLOCK_SIZE 10240
+#define MAF_Perception_AdbInput_THREAD_TAG "mff_main_sub"
+#define MAF_Perception_AdbInput_USE_SHM true
+
+#define MAF_IMPlanningInfo_DATA_TYPE maf_std::Header
+#define MAF_IMPlanningInfo_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MAF_IMPlanningInfo_TOPIC_SUB_TAG "sub_im_planning_info"
+#define MAF_IMPlanningInfo_TOPIC "/lpnc/planning/info"
+#define MAF_IMPlanningInfo_QUEUE_SIZE 20
+#define MAF_IMPlanningInfo_BLOCK_SIZE 10240
+#define MAF_IMPlanningInfo_THREAD_TAG "mff_main_sub"
+#define MAF_IMPlanningInfo_USE_SHM true
+
+#define MAF_AEBCloudConfig_DATA_TYPE maf_std::Header
+#define MAF_AEBCloudConfig_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MAF_AEBCloudConfig_TOPIC_PUB_TAG "pub_aeb_cloud_config"
+#define MAF_AEBCloudConfig_TOPIC_SUB_TAG "sub_aeb_cloud_config"
+#define MAF_AEBCloudConfig_TOPIC "/mff/aeb_sts_info"
+#define MAF_AEBCloudConfig_QUEUE_SIZE 20
+#define MAF_AEBCloudConfig_BLOCK_SIZE 10240
+#define MAF_AEBCloudConfig_THREAD_TAG "mff_main_sub"
+#define MAF_AEBCloudConfig_USE_SHM true
+
+#define MAF_IMEPAInfo_DATA_TYPE maf_std::Header
+#define MAF_IMEPAInfo_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MAF_IMEPAInfo_TOPIC_SUB_TAG "sub_im_epa_info"
+#define MAF_IMEPAInfo_TOPIC "/epa_line/info"
+#define MAF_IMEPAInfo_QUEUE_SIZE 20
+#define MAF_IMEPAInfo_BLOCK_SIZE 10240
+#define MAF_IMEPAInfo_THREAD_TAG "mff_main_sub"
+#define MAF_IMEPAInfo_USE_SHM true
+
+#define MAF_CPPlanningInfo_DATA_TYPE maf_std::Header
+#define MAF_CPPlanningInfo_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MAF_CPPlanningInfo_TOPIC_SUB_TAG "sub_cp_planning_info"
+#define MAF_CPPlanningInfo_TOPIC "/planning/info"
+#define MAF_CPPlanningInfo_QUEUE_SIZE 20
+#define MAF_CPPlanningInfo_BLOCK_SIZE 10240
+#define MAF_CPPlanningInfo_THREAD_TAG "mff_main_sub"
+#define MAF_CPPlanningInfo_USE_SHM true
+
+#define MAF_HNPPlanningInfo_DATA_TYPE maf_std::Header
+#define MAF_HNPPlanningInfo_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MAF_HNPPlanningInfo_TOPIC_SUB_TAG "sub_hnp_planning_info"
+#define MAF_HNPPlanningInfo_TOPIC "/hnp_planning/info"
+#define MAF_HNPPlanningInfo_QUEUE_SIZE 20
+#define MAF_HNPPlanningInfo_BLOCK_SIZE 10240
+#define MAF_HNPPlanningInfo_THREAD_TAG "mff_main_sub"
+#define MAF_HNPPlanningInfo_USE_SHM true
+
+#define MAF_PNPPlanningInfo_DATA_TYPE maf_std::Header
+#define MAF_PNPPlanningInfo_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MAF_PNPPlanningInfo_TOPIC_SUB_TAG "sub_pnp_planning_info"
+#define MAF_PNPPlanningInfo_TOPIC "/pnp_planning/info"
+#define MAF_PNPPlanningInfo_QUEUE_SIZE 20
+#define MAF_PNPPlanningInfo_BLOCK_SIZE 10240
+#define MAF_PNPPlanningInfo_THREAD_TAG "mff_main_sub"
+#define MAF_PNPPlanningInfo_USE_SHM false
+
+#define MAF_UNPPlanningInfo_DATA_TYPE maf_std::Header
+#define MAF_UNPPlanningInfo_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MAF_UNPPlanningInfo_TOPIC_SUB_TAG "sub_unp_planning_info"
+#define MAF_UNPPlanningInfo_TOPIC "/unp_planning/info"
+#define MAF_UNPPlanningInfo_QUEUE_SIZE 20
+#define MAF_UNPPlanningInfo_BLOCK_SIZE 10240
+#define MAF_UNPPlanningInfo_THREAD_TAG "mff_main_sub"
+#define MAF_UNPPlanningInfo_USE_SHM true
+
+#define MAF_HNPHdmapAvailableInfo_DATA_TYPE maf_system_manager::HdmapAvailableInfo
+#define MAF_HNPHdmapAvailableInfo_MFR_TYPE mmessage::system_manager_mfrmsgs::MFRMessageHdmapAvailableInfo
+#define MAF_HNPHdmapAvailableInfo_TOPIC_SUB_TAG "sub_hnp_hdmap_available_info"
+#define MAF_HNPHdmapAvailableInfo_TOPIC "/hnp_planning/hdmap_available"
+#define MAF_HNPHdmapAvailableInfo_QUEUE_SIZE 20
+#define MAF_HNPHdmapAvailableInfo_BLOCK_SIZE 10240
+#define MAF_HNPHdmapAvailableInfo_THREAD_TAG "mff_main_sub"
+#define MAF_HNPHdmapAvailableInfo_USE_SHM false
+
+#define MAF_HNPDdldAvailableInfo_DATA_TYPE maf_system_manager::DdldAvailableInfo
+#define MAF_HNPDdldAvailableInfo_MFR_TYPE mmessage::system_manager_mfrmsgs::MFRMessageDdldAvailableInfo
+#define MAF_HNPDdldAvailableInfo_TOPIC_SUB_TAG "sub_hnp_ddld_available_info"
+#define MAF_HNPDdldAvailableInfo_TOPIC "/hnp_planning/ddld_available"
+#define MAF_HNPDdldAvailableInfo_QUEUE_SIZE 20
+#define MAF_HNPDdldAvailableInfo_BLOCK_SIZE 10240
+#define MAF_HNPDdldAvailableInfo_THREAD_TAG "mff_main_sub"
+#define MAF_HNPDdldAvailableInfo_USE_SHM false
+
+#define MAF_UNPHdmapAvailableInfo_DATA_TYPE maf_system_manager::HdmapAvailableInfo
+#define MAF_UNPHdmapAvailableInfo_MFR_TYPE mmessage::system_manager_mfrmsgs::MFRMessageHdmapAvailableInfo
+#define MAF_UNPHdmapAvailableInfo_TOPIC_SUB_TAG "sub_unp_hdmap_available_info"
+#define MAF_UNPHdmapAvailableInfo_TOPIC "/unp_planning/hdmap_available"
+#define MAF_UNPHdmapAvailableInfo_QUEUE_SIZE 20
+#define MAF_UNPHdmapAvailableInfo_BLOCK_SIZE 10240
+#define MAF_UNPHdmapAvailableInfo_THREAD_TAG "mff_main_sub"
+#define MAF_UNPHdmapAvailableInfo_USE_SHM false
+
+#define MAF_UNPDdldAvailableInfo_DATA_TYPE maf_system_manager::DdldAvailableInfo
+#define MAF_UNPDdldAvailableInfo_MFR_TYPE mmessage::system_manager_mfrmsgs::MFRMessageDdldAvailableInfo
+#define MAF_UNPDdldAvailableInfo_TOPIC_SUB_TAG "sub_unp_ddld_available_info"
+#define MAF_UNPDdldAvailableInfo_TOPIC "/unp_planning/ddld_available"
+#define MAF_UNPDdldAvailableInfo_QUEUE_SIZE 20
+#define MAF_UNPDdldAvailableInfo_BLOCK_SIZE 10240
+#define MAF_UNPDdldAvailableInfo_THREAD_TAG "mff_main_sub"
+#define MAF_UNPDdldAvailableInfo_USE_SHM false
+
+#define MAF_VehicleServiceInfo_DATA_TYPE maf_std::Header
+#define MAF_VehicleServiceInfo_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MAF_VehicleServiceInfo_TOPIC_SUB_TAG "sub_vehicleservice_info"
+#define MAF_VehicleServiceInfo_TOPIC "/vehicle_service/info"
+#define MAF_VehicleServiceInfo_QUEUE_SIZE 20
+#define MAF_VehicleServiceInfo_BLOCK_SIZE 10240
+#define MAF_VehicleServiceInfo_THREAD_TAG "mff_main_sub"
+#define MAF_VehicleServiceInfo_USE_SHM true
+
+#define MAF_ControllerInfo_DATA_TYPE maf_std::Header
+#define MAF_ControllerInfo_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MAF_ControllerInfo_TOPIC_SUB_TAG "sub_controller_info"
+#define MAF_ControllerInfo_TOPIC "/controller/info"
+#define MAF_ControllerInfo_QUEUE_SIZE 20
+#define MAF_ControllerInfo_BLOCK_SIZE 10240
+#define MAF_ControllerInfo_THREAD_TAG "mff_main_sub"
+#define MAF_ControllerInfo_USE_SHM true
+
+#define MAF_SensorServiceInfo_DATA_TYPE maf_std::Header
+#define MAF_SensorServiceInfo_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MAF_SensorServiceInfo_TOPIC_SUB_TAG "sub_sensorservice_info"
+#define MAF_SensorServiceInfo_TOPIC "/sensor_service/info"
+#define MAF_SensorServiceInfo_QUEUE_SIZE 20
+#define MAF_SensorServiceInfo_BLOCK_SIZE 10240
+#define MAF_SensorServiceInfo_THREAD_TAG "mff_main_sub"
+#define MAF_SensorServiceInfo_USE_SHM true
+
+#define MAF_EgoMotion_DATA_TYPE maf_mla_localization::MLALocalization
+#define MAF_EgoMotion_MFR_TYPE mmessage::mla_localization_mfrmsgs::MFRMessageMLALocalization
+#define MAF_EgoMotion_TOPIC_SUB_TAG "sub_egopose"
+#define MAF_EgoMotion_TOPIC "/mla/egopose"
+#define MAF_EgoMotion_QUEUE_SIZE 20
+#define MAF_EgoMotion_BLOCK_SIZE 10240
+#define MAF_EgoMotion_THREAD_TAG "mff_main_sub"
+#define MAF_EgoMotion_USE_SHM true
+
+#define MAF_Simplified_DATA_TYPE maf_std::Header
+#define MAF_Simplified_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MAF_Simplified_TOPIC_SUB_TAG "sub_mdata_simplified"
+#define MAF_Simplified_TOPIC "/landtopo/mdata_simplified"
+#define MAF_Simplified_QUEUE_SIZE 20
+#define MAF_Simplified_BLOCK_SIZE 10240
+#define MAF_Simplified_THREAD_TAG "mff_main_sub"
+#define MAF_Simplified_USE_SHM true
+
+#define MAF_LocalizationResult_DATA_TYPE maf_mla_localization::MLALocalization
+#define MAF_LocalizationResult_MFR_TYPE \
+    mmessage::mla_localization_mfrmsgs::MFRMessageMLALocalization
+#define MAF_LocalizationResult_TOPIC_SUB_TAG "sub_localization_result"
+#define MAF_LocalizationResult_TOPIC "/mla/localization_result"
+#define MAF_LocalizationResult_QUEUE_SIZE 20
+#define MAF_LocalizationResult_BLOCK_SIZE 10240
+#define MAF_LocalizationResult_THREAD_TAG "mff_main_sub"
+#define MAF_LocalizationResult_USE_SHM true
+
+#define MAF_FusionGroundLineResult_DATA_TYPE maf_perception_interface::FusionGroundLineResult
+#define MAF_FusionGroundLineResult_MFR_TYPE \
+    mmessage::perception_interface_mfrmsgs::MFRMessageFusionGroundLineResult
+#define MAF_FusionGroundLineResult_TOPIC_SUB_TAG "sub_fusion_ground_line_uss"
+#define MAF_FusionGroundLineResult_TOPIC "/perception/fusion/ground_line_uss"
+#define MAF_FusionGroundLineResult_QUEUE_SIZE 20
+#define MAF_FusionGroundLineResult_BLOCK_SIZE 10240
+#define MAF_FusionGroundLineResult_THREAD_TAG "hmi_main_sub"
+#define MAF_FusionGroundLineResult_USE_SHM true
+
+#define MAF_FusionPredictionResult_DATA_TYPE maf_worldmodel::PredictionResult
+#define MAF_FusionPredictionResult_MFR_TYPE \
+    mmessage::worldmodel_mfrmsgs::MFRMessagePredictionResult
+#define MAF_FusionPredictionResult_TOPIC_SUB_TAG "sub_prediction_result"
+#define MAF_FusionPredictionResult_TOPIC "/msd/prediction/prediction_result"
+#define MAF_FusionPredictionResult_QUEUE_SIZE 20
+#define MAF_FusionPredictionResult_BLOCK_SIZE 10240
+#define MAF_FusionPredictionResult_THREAD_TAG "mff_main_sub"
+#define MAF_FusionPredictionResult_USE_SHM true
+
+#define MAF_FusionSmoothObjectResult_DATA_TYPE maf_perception_interface::PerceptionFusionObjectResult
+#define MAF_FusionSmoothObjectResult_MFR_TYPE \
+    mmessage::perception_interface_mfrmsgs::MFRMessagePerceptionFusionObjectResult
+#define MAF_FusionSmoothObjectResult_TOPIC_SUB_TAG "sub_fusion_smooth_object"
+#define MAF_FusionSmoothObjectResult_TOPIC "/perception/fusion/smooth_object"
+#define MAF_FusionSmoothObjectResult_QUEUE_SIZE 20
+#define MAF_FusionSmoothObjectResult_BLOCK_SIZE 10240
+#define MAF_FusionSmoothObjectResult_THREAD_TAG "mff_main_sub"
+#define MAF_FusionSmoothObjectResult_USE_SHM true
+
+#define MAF_FusionSmoothObjectResultAuto_DATA_TYPE maf_perception_interface::PerceptionFusionObjectResult
+#define MAF_FusionSmoothObjectResultAuto_MFR_TYPE \
+    mmessage::perception_interface_mfrmsgs::MFRMessagePerceptionFusionObjectResult
+#define MAF_FusionSmoothObjectResultAuto_TOPIC_SUB_TAG "sub_fusion_smooth_object_auto"
+#define MAF_FusionSmoothObjectResultAuto_TOPIC "/perception/fusion/smooth_object_auto"
+#define MAF_FusionSmoothObjectResultAuto_QUEUE_SIZE 20
+#define MAF_FusionSmoothObjectResultAuto_BLOCK_SIZE 10240
+#define MAF_FusionSmoothObjectResultAuto_THREAD_TAG "mff_main_sub"
+#define MAF_FusionSmoothObjectResultAuto_USE_SHM true
+
+#define MAF_ObjectPerception_DATA_TYPE maf_perception_interface::ObjectPerception
+#define MAF_ObjectPerception_MFR_TYPE mmessage::perception_interface_mfrmsgs::MFRMessageObjectPerception
+#define MAF_ObjectPerception_TOPIC_SUB_TAG "sub_object_perception"
+#define MAF_ObjectPerception_TOPIC "/perception/vision/object"
+#define MAF_ObjectPerception_QUEUE_SIZE 20
+#define MAF_ObjectPerception_BLOCK_SIZE 10240
+#define MAF_ObjectPerception_THREAD_TAG "mff_main_sub"
+#define MAF_ObjectPerception_USE_SHM true
+
+#define MAF_MagicCarpetResult_DATA_TYPE maf_perception_interface::MagicCarpetResult
+#define MAF_MagicCarpetResult_MFR_TYPE mmessage::perception_interface_mfrmsgs::MFRMessageMagicCarpetResult
+#define MAF_MagicCarpetResult_TOPIC_SUB_TAG "sub_magic_carpet"
+#define MAF_MagicCarpetResult_TOPIC "/perception/vision/magic_carpet"
+#define MAF_MagicCarpetResult_QUEUE_SIZE 20
+#define MAF_MagicCarpetResult_BLOCK_SIZE 10240
+#define MAF_MagicCarpetResult_THREAD_TAG "mff_main_sub"
+#define MAF_MagicCarpetResult_USE_SHM true
+
+#define MAF_ADASPerception_DATA_TYPE maf_perception_interface::ADASPerception
+#define MAF_ADASPerception_MFR_TYPE mmessage::perception_interface_mfrmsgs::MFRMessageADASPerception
+#define MAF_ADASPerception_TOPIC_SUB_TAG "sub_adas_perception"
+#define MAF_ADASPerception_TOPIC "/perception/vision/ihc"
+#define MAF_ADASPerception_QUEUE_SIZE 20
+#define MAF_ADASPerception_BLOCK_SIZE 10240
+#define MAF_ADASPerception_THREAD_TAG "mff_main_sub"
+#define MAF_ADASPerception_USE_SHM true
+
+#define MAF_MLocPerception_DATA_TYPE maf_perception_interface::MLocPerception
+#define MAF_MLocPerception_MFR_TYPE mmessage::perception_interface_mfrmsgs::MFRMessageMLocPerception
+#define MAF_MLocPerception_TOPIC_SUB_TAG "sub_perception_mloc"
+#define MAF_MLocPerception_TOPIC "/perception/vision/localization/sign_pole_lane"
+#define MAF_MLocPerception_QUEUE_SIZE 20
+#define MAF_MLocPerception_BLOCK_SIZE 10240
+#define MAF_MLocPerception_THREAD_TAG "mff_main_sub"
+#define MAF_MLocPerception_USE_SHM true
+
+#define MAF_RoadLinePerception_DATA_TYPE maf_perception_interface::RoadLinePerception
+#define MAF_RoadLinePerception_MFR_TYPE \
+    mmessage::perception_interface_mfrmsgs::MFRMessageRoadLinePerception
+#define MAF_RoadLinePerception_TOPIC_SUB_TAG "sub_perception_roadline"
+#define MAF_RoadLinePerception_TOPIC "/perception/vision/lane"
+#define MAF_RoadLinePerception_QUEUE_SIZE 20
+#define MAF_RoadLinePerception_BLOCK_SIZE 10240
+#define MAF_RoadLinePerception_THREAD_TAG "mff_main_sub"
+#define MAF_RoadLinePerception_USE_SHM true
+
+#define MAF_LANDMARKPerception_DATA_TYPE maf_perception_interface::RoadLinePerception
+#define MAF_LANDMARKPerception_MFR_TYPE \
+    mmessage::perception_interface_mfrmsgs::MFRMessageRoadLinePerception
+#define MAF_LANDMARKPerception_TOPIC_SUB_TAG "sub_perception_landmark"
+#define MAF_LANDMARKPerception_TOPIC "/perception/vision/landmark"
+#define MAF_LANDMARKPerception_QUEUE_SIZE 20
+#define MAF_LANDMARKPerception_BLOCK_SIZE 10240
+#define MAF_LANDMARKPerception_THREAD_TAG "mff_main_sub"
+#define MAF_LANDMARKPerception_USE_SHM true
+
+#define MAF_FusionAEBResult_DATA_TYPE maf_perception_interface::PerceptionFusionAEBResult
+#define MAF_FusionAEBResult_MFR_TYPE \
+    mmessage::perception_interface_mfrmsgs::MFRMessagePerceptionFusionAEBResult
+#define MAF_FusionAEBResult_TOPIC_SUB_TAG "sub_fusion_aeb"
+#define MAF_FusionAEBResult_TOPIC "/perception/fusion/aeb_object"
+#define MAF_FusionAEBResult_QUEUE_SIZE 20
+#define MAF_FusionAEBResult_BLOCK_SIZE 10240
+#define MAF_FusionAEBResult_THREAD_TAG "mff_main_sub"
+#define MAF_FusionAEBResult_USE_SHM true
+
+#define MAF_ADASMEBResult_DATA_TYPE maf_adas::StaticObstacleCollision
+#define MAF_ADASMEBResult_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MAF_ADASMEBResult_TOPIC_SUB_TAG "sub_adas_meb"
+#define MAF_ADASMEBResult_TOPIC "/lite/adas/meb"
+#define MAF_ADASMEBResult_QUEUE_SIZE 20
+#define MAF_ADASMEBResult_BLOCK_SIZE 10240
+#define MAF_ADASMEBResult_THREAD_TAG "mff_main_sub"
+#define MAF_ADASMEBResult_USE_SHM true
+
+#define MAF_FusionAPA_DATA_TYPE maf_worldmodel::FusionAPA
+#define MAF_FusionAPA_MFR_TYPE mmessage::worldmodel_mfrmsgs::MFRMessageFusionAPA
+#define MAF_FusionAPA_TOPIC_SUB_TAG "sub_parking_slot"
+#define MAF_FusionAPA_TOPIC "/worldmodel/parking_slot_info"
+#define MAF_FusionAPA_QUEUE_SIZE 20
+#define MAF_FusionAPA_BLOCK_SIZE 10240
+#define MAF_FusionAPA_THREAD_TAG "mff_main_sub"
+#define MAF_FusionAPA_USE_SHM true
+
+#define EPA_CacheFusionAPA_DATA_TYPE maf_worldmodel::FusionAPA
+#define EPA_CacheFusionAPA_MFR_TYPE mmessage::worldmodel_mfrmsgs::MFRMessageFusionAPA
+#define EPA_CacheFusionAPA_TOPIC_PUB_TAG "pub_parking_slot"
+#define EPA_CacheFusionAPA_TOPIC "/lpnc/epa/parking_slot_info_cache"
+#define EPA_CacheFusionAPA_QUEUE_SIZE 20
+#define EPA_CacheFusionAPA_BLOCK_SIZE 10240
+#define EPA_CacheFusionAPA_THREAD_TAG "mff_main_sub"
+#define EPA_CacheFusionAPA_USE_SHM true
+
+#define MAF_FusionSmoothDisplay_DATA_TYPE maf_perception_interface::FusionGroundLineResult
+#define MAF_FusionSmoothDisplay_MFR_TYPE mmessage::perception_interface_mfrmsgs::MFRMessageFusionGroundLineResult
+#define MAF_FusionSmoothDisplay_TOPIC_SUB_TAG "sub_fusion_groundline"
+#define MAF_FusionSmoothDisplay_TOPIC "/perception/fusion/obstacle_smooth_for_display"
+#define MAF_FusionSmoothDisplay_QUEUE_SIZE 20
+#define MAF_FusionSmoothDisplay_BLOCK_SIZE 10240
+#define MAF_FusionSmoothDisplay_THREAD_TAG "mff_main_sub"
+#define MAF_FusionSmoothDisplay_USE_SHM true
+
+#define MAF_VisionRoadMark_DATA_TYPE maf_perception_interface::RoadMarkPerception
+#define MAF_VisionRoadMark_MFR_TYPE mmessage::perception_interface_mfrmsgs::MFRMessageRoadMarkPerception
+#define MAF_VisionRoadMark_TOPIC_SUB_TAG "sub_roadmark"
+#define MAF_VisionRoadMark_TOPIC "/perception/vision/localization/road_mark"
+#define MAF_VisionRoadMark_QUEUE_SIZE 20
+#define MAF_VisionRoadMark_BLOCK_SIZE 10240
+#define MAF_VisionRoadMark_THREAD_TAG "mff_main_sub"
+#define MAF_VisionRoadMark_USE_SHM true
+
+#define MAF_ODDInfo_DATA_TYPE maf_hdmap::ODDData
+#define MAF_ODDInfo_MFR_TYPE mmessage::hdmap_mfrmsgs::MFRMessageODDData
+#define MAF_ODDInfo_TOPIC_SUB_TAG "sub_odd"
+#define MAF_ODDInfo_TOPIC "/map_manager/odd_info"
+#define MAF_ODDInfo_QUEUE_SIZE 20
+#define MAF_ODDInfo_BLOCK_SIZE 10240
+#define MAF_ODDInfo_THREAD_TAG "mff_main_sub"
+#define MAF_ODDInfo_USE_SHM true
+
+#define MAF_LSSStatusInfo_DATA_TYPE maf_std::Header
+#define MAF_LSSStatusInfo_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MAF_LSSStatusInfo_TOPIC_SUB_TAG "sub_lss_status"
+#define MAF_LSSStatusInfo_TOPIC "/adas/planning/status"
+#define MAF_LSSStatusInfo_QUEUE_SIZE 20
+#define MAF_LSSStatusInfo_BLOCK_SIZE 10240
+#define MAF_LSSStatusInfo_THREAD_TAG "mff_main_sub"
+#define MAF_LSSStatusInfo_USE_SHM true
+
+#define MAF_SSRLAStatusInfo_DATA_TYPE maf_std::Header
+#define MAF_SSRLAStatusInfo_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MAF_SSRLAStatusInfo_TOPIC_SUB_TAG "sub_ssrla_status"
+#define MAF_SSRLAStatusInfo_TOPIC "/ssrla/mff/status"
+#define MAF_SSRLAStatusInfo_QUEUE_SIZE 20
+#define MAF_SSRLAStatusInfo_BLOCK_SIZE 10240
+#define MAF_SSRLAStatusInfo_THREAD_TAG "mff_main_sub"
+#define MAF_SSRLAStatusInfo_USE_SHM true
+
+#define MAF_PLACCameraResult_DATA_TYPE maf_calib_interface::PlacCamCalibResults
+#define MAF_PLACCameraResult_MFR_TYPE mmessage::calib_interface_mfrmsgs::MFRMessagePlacCamCalibResults
+#define MAF_PLACCameraResult_TOPIC_SUB_TAG "sub_plac_camera_result"
+#define MAF_PLACCameraResult_TOPIC "/plac/mff/camera_result"
+#define MAF_PLACCameraResult_QUEUE_SIZE 20
+#define MAF_PLACCameraResult_BLOCK_SIZE 10240
+#define MAF_PLACCameraResult_THREAD_TAG "mff_main_sub"
+#define MAF_PLACCameraResult_USE_SHM true
+
+#define MAF_PLACIMUResult_DATA_TYPE maf_calib_interface::PlacIMUCalibResults
+#define MAF_PLACIMUResult_MFR_TYPE mmessage::calib_interface_mfrmsgs::MFRMessagePlacIMUCalibResults
+#define MAF_PLACIMUResult_TOPIC_SUB_TAG "sub_plac_imu_result"
+#define MAF_PLACIMUResult_TOPIC "/plac/mff/imu_result"
+#define MAF_PLACIMUResult_QUEUE_SIZE 20
+#define MAF_PLACIMUResult_BLOCK_SIZE 10240
+#define MAF_PLACIMUResult_THREAD_TAG "mff_main_sub"
+#define MAF_PLACIMUResult_USE_SHM true
+
+#define MAF_RoutingRequestInput_DATA_TYPE maf_framework_status::RoutingRequest
+#define MAF_RoutingRequestInput_MFR_TYPE \
+    mmessage::framework_status_mfrmsgs::MFRMessageRoutingRequest
+#define MAF_RoutingRequestInput_TOPIC_SUB_TAG "sub_routing_delegate_request_input"
+#define MAF_RoutingRequestInput_TOPIC "/m_navigation/mff/map_routing_request"
+#define MAF_RoutingRequestInput_QUEUE_SIZE 20
+#define MAF_RoutingRequestInput_BLOCK_SIZE 10240
+#define MAF_RoutingRequestInput_THREAD_TAG "mff_main_sub"
+#define MAF_RoutingRequestInput_USE_SHM true
+
+#define MAF_HmiNodeRouteInfo_DATA_TYPE maf_std::Header
+#define MAF_HmiNodeRouteInfo_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MAF_HmiNodeRouteInfo_TOPIC_SUB_TAG "sub_hmi_node_route_info"
+#define MAF_HmiNodeRouteInfo_TOPIC "/hmi/route_info"
+#define MAF_HmiNodeRouteInfo_QUEUE_SIZE 20
+#define MAF_HmiNodeRouteInfo_BLOCK_SIZE 10240
+#define MAF_HmiNodeRouteInfo_THREAD_TAG "mff_main_sub"
+#define MAF_HmiNodeRouteInfo_USE_SHM true
+
+#define MAF_HmiNodeRequest_DATA_TYPE maf_std::Header
+#define MAF_HmiNodeRequest_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MAF_HmiNodeRequest_TOPIC_SUB_TAG "sub_hmi_node_request"
+#define MAF_HmiNodeRequest_TOPIC "/mff/hmi_request"
+#define MAF_HmiNodeRequest_QUEUE_SIZE 20
+#define MAF_HmiNodeRequest_BLOCK_SIZE 10240
+#define MAF_HmiNodeRequest_THREAD_TAG "mff_main_sub"
+#define MAF_HmiNodeRequest_USE_SHM false
+
+#define MAF_HmiAppRequest_DATA_TYPE maf_std::Header
+#define MAF_HmiAppRequest_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MAF_HmiAppRequest_TOPIC_SUB_TAG "sub_hmi_app_request"
+#define MAF_HmiAppRequest_TOPIC "/hmi_app/request"
+#define MAF_HmiAppRequest_QUEUE_SIZE 20
+#define MAF_HmiAppRequest_BLOCK_SIZE 10240
+#define MAF_HmiAppRequest_THREAD_TAG "mff_main_sub"
+#define MAF_HmiAppRequest_USE_SHM true
+
+#define MAF_HmiAppInfo_DATA_TYPE maf_std::Header
+#define MAF_HmiAppInfo_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MAF_HmiAppInfo_TOPIC_PUB_TAG "pub_hmi_app_info"
+#define MAF_HmiAppInfo_TOPIC "/hmi_app/info"
+#define MAF_HmiAppInfo_QUEUE_SIZE 20
+#define MAF_HmiAppInfo_BLOCK_SIZE 10240
+#define MAF_HmiAppInfo_THREAD_TAG "mff_main_pub"
+#define MAF_HmiAppInfo_USE_SHM true
+
+#define MAF_HDMapHorizon_DATA_TYPE maf_hdmap::LocalMap
+#define MAF_HDMapHorizon_MFR_TYPE mmessage::hdmap_mfrmsgs::MFRMessageLocalMap
+#define MAF_HDMapHorizon_TOPIC_SUB_TAG "sub_hdmap_horizon"
+#define MAF_HDMapHorizon_TOPIC "/hdmap/localmap"
+#define MAF_HDMapHorizon_QUEUE_SIZE 20
+#define MAF_HDMapHorizon_BLOCK_SIZE 10240
+#define MAF_HDMapHorizon_THREAD_TAG "mff_main_sub"
+#define MAF_HDMapHorizon_USE_SHM true
+
+
+#define MAF_HDMapLandmarkNavi_DATA_TYPE maf_landmark::LandmarkNavi
+#define MAF_HDMapLandmarkNavi_MFR_TYPE mmessage::landmark_mfrmsgs::MFRMessageLandmarkNavi
+#define MAF_HDMapLandmarkNavi_TOPIC_SUB_TAG "sub_hdmap_landmark_navi"
+#define MAF_HDMapLandmarkNavi_TOPIC "/hdmap/landmark_navi"
+#define MAF_HDMapLandmarkNavi_QUEUE_SIZE 20
+#define MAF_HDMapLandmarkNavi_BLOCK_SIZE 10240
+#define MAF_HDMapLandmarkNavi_THREAD_TAG "mff_main_sub"
+#define MAF_HDMapLandmarkNavi_USE_SHM true
+
+#define MAF_HDMapLandmarkNaviParking_DATA_TYPE maf_landmark::LandmarkNavi
+#define MAF_HDMapLandmarkNaviParking_MFR_TYPE mmessage::landmark_mfrmsgs::MFRMessageLandmarkNavi
+#define MAF_HDMapLandmarkNaviParking_TOPIC_SUB_TAG "sub_hdmap_landmark_navi_parking"
+#define MAF_HDMapLandmarkNaviParking_TOPIC "/hdmap/landmark_navi_parking"
+#define MAF_HDMapLandmarkNaviParking_QUEUE_SIZE 20
+#define MAF_HDMapLandmarkNaviParking_BLOCK_SIZE 10240
+#define MAF_HDMapLandmarkNaviParking_THREAD_TAG "mff_main_sub"
+#define MAF_HDMapLandmarkNaviParking_USE_SHM true
+
+#define MAF_DDLDLandmarkNavi_DATA_TYPE maf_landmark::LandmarkNavi
+#define MAF_DDLDLandmarkNavi_MFR_TYPE mmessage::landmark_mfrmsgs::MFRMessageLandmarkNavi
+#define MAF_DDLDLandmarkNavi_TOPIC_SUB_TAG "sub_ddld_landmark_navi"
+#define MAF_DDLDLandmarkNavi_TOPIC "/ddld/landmark_navi"
+#define MAF_DDLDLandmarkNavi_QUEUE_SIZE 20
+#define MAF_DDLDLandmarkNavi_BLOCK_SIZE 10240
+#define MAF_DDLDLandmarkNavi_THREAD_TAG "mff_main_sub"
+#define MAF_DDLDLandmarkNavi_USE_SHM true
+
+#define MAF_DDLDLandmark_DATA_TYPE maf_landmark::LandmarkNavi
+#define MAF_DDLDLandmark_MFR_TYPE mmessage::landmark_mfrmsgs::MFRMessageLandmarkNavi
+#define MAF_DDLDLandmark_TOPIC_SUB_TAG "sub_ddld_landmark"
+#define MAF_DDLDLandmark_TOPIC "/ddld/landmark"
+#define MAF_DDLDLandmark_QUEUE_SIZE 20
+#define MAF_DDLDLandmark_BLOCK_SIZE 10240
+#define MAF_DDLDLandmark_THREAD_TAG "mff_main_sub"
+#define MAF_DDLDLandmark_USE_SHM true
+
+#define MSF_HMI_NAVI_TBT_INFO_DATA_TYPE maf_tbt::NavigationInfo
+#define MSF_HMI_NAVI_TBT_INFO_MFR_TYPE mmessage::tbt_mfrmsgs::MFRMessageNavigationInfo
+#define MSF_HMI_NAVI_TBT_INFO_TOPIC_SUB_TAG "sub_hmi_tbt_info"
+#define MSF_HMI_NAVI_TBT_INFO_TOPIC "/hmi/mff/navigation/tbt_info"
+#define MSF_HMI_NAVI_TBT_INFO_QUEUE_SIZE 20
+#define MSF_HMI_NAVI_TBT_INFO_BLOCK_SIZE 10240
+#define MSF_HMI_NAVI_TBT_INFO_THREAD_TAG "mff_main_sub"
+#define MSF_HMI_NAVI_TBT_INFO_USE_SHM true
+
+#define MAF_DDLDLandmarkVIS_DATA_TYPE maf_landmark::LandmarkNavi
+#define MAF_DDLDLandmarkVIS_MFR_TYPE mmessage::landmark_mfrmsgs::MFRMessageLandmarkNavi
+#define MAF_DDLDLandmarkVIS_TOPIC_SUB_TAG "sub_ddld_landmark_vis"
+#define MAF_DDLDLandmarkVIS_TOPIC "/ddld/landmark_vis"
+#define MAF_DDLDLandmarkVIS_QUEUE_SIZE 20
+#define MAF_DDLDLandmarkVIS_BLOCK_SIZE 10240
+#define MAF_DDLDLandmarkVIS_THREAD_TAG "mff_main_sub"
+#define MAF_DDLDLandmarkVIS_USE_SHM true
+
+#define MAF_PredictionControlResponse_DATA_TYPE maf_system_manager::ModuleControlCmdResponse
+#define MAF_PredictionControlResponse_MFR_TYPE \
+    mmessage::system_manager_mfrmsgs::MFRMessageModuleControlCmdResponse
+#define MAF_PredictionControlResponse_TOPIC_SUB_TAG "sub_prediction_cmd_response"
+#define MAF_PredictionControlResponse_TOPIC "/system_manager/prediction/control_cmd_response"
+#define MAF_PredictionControlResponse_QUEUE_SIZE 20
+#define MAF_PredictionControlResponse_BLOCK_SIZE 10240
+#define MAF_PredictionControlResponse_THREAD_TAG "mff_main_sub"
+#define MAF_PredictionControlResponse_USE_SHM true
+
+#define MAF_PlanningControlResponse_DATA_TYPE maf_system_manager::ModuleControlCmdResponse
+#define MAF_PlanningControlResponse_MFR_TYPE \
+    mmessage::system_manager_mfrmsgs::MFRMessageModuleControlCmdResponse
+#define MAF_PlanningControlResponse_TOPIC_SUB_TAG "sub_planning_cmd_response"
+#define MAF_PlanningControlResponse_TOPIC "/system_manager/planning/control_cmd_response"
+#define MAF_PlanningControlResponse_QUEUE_SIZE 20
+#define MAF_PlanningControlResponse_BLOCK_SIZE 10240
+#define MAF_PlanningControlResponse_THREAD_TAG "mff_main_sub"
+#define MAF_PlanningControlResponse_USE_SHM true
+
+#define MAF_WorldModelControlResponse_DATA_TYPE maf_system_manager::ModuleControlCmdResponse
+#define MAF_WorldModelControlResponse_MFR_TYPE \
+    mmessage::system_manager_mfrmsgs::MFRMessageModuleControlCmdResponse
+#define MAF_WorldModelControlResponse_TOPIC_SUB_TAG "sub_worldmodel_cmd_response"
+#define MAF_WorldModelControlResponse_TOPIC \
+    "/system_manager/worldmodel/control_cmd_response/highway"
+#define MAF_WorldModelControlResponse_QUEUE_SIZE 20
+#define MAF_WorldModelControlResponse_BLOCK_SIZE 10240
+#define MAF_WorldModelControlResponse_THREAD_TAG "mff_main_sub"
+#define MAF_WorldModelControlResponse_USE_SHM true
+
+#define MAF_VisionPerceptionControlResponse_DATA_TYPE maf_system_manager::ModuleControlCmdResponse
+#define MAF_VisionPerceptionControlResponse_MFR_TYPE \
+    mmessage::system_manager_mfrmsgs::MFRMessageModuleControlCmdResponse
+#define MAF_VisionPerceptionControlResponse_TOPIC_SUB_TAG "sub_visionperception_cmd_response"
+#define MAF_VisionPerceptionControlResponse_TOPIC \
+    "/system_manager/vision_perception/control_cmd_response"
+#define MAF_VisionPerceptionControlResponse_QUEUE_SIZE 20
+#define MAF_VisionPerceptionControlResponse_BLOCK_SIZE 10240
+#define MAF_VisionPerceptionControlResponse_THREAD_TAG "mff_main_sub"
+#define MAF_VisionPerceptionControlResponse_USE_SHM true
+
+#define MAF_CameraServiceControlResponse_DATA_TYPE maf_system_manager::ModuleControlCmdResponse
+#define MAF_CameraServiceControlResponse_MFR_TYPE     mmessage::system_manager_mfrmsgs::MFRMessageModuleControlCmdResponse
+#define MAF_CameraServiceControlResponse_TOPIC_SUB_TAG "sub_camera_service_cmd_response"
+#define MAF_CameraServiceControlResponse_TOPIC     "/system_manager/camera_service/control_cmd_response"
+#define MAF_CameraServiceControlResponse_QUEUE_SIZE 20
+#define MAF_CameraServiceControlResponse_BLOCK_SIZE 10240
+#define MAF_CameraServiceControlResponse_THREAD_TAG "mff_main_sub"
+#define MAF_CameraServiceControlResponse_USE_SHM false
+
+#define MAF_LocalizationControlResponse_DATA_TYPE maf_system_manager::ModuleControlCmdResponse
+#define MAF_LocalizationControlResponse_MFR_TYPE \
+    mmessage::system_manager_mfrmsgs::MFRMessageModuleControlCmdResponse
+#define MAF_LocalizationControlResponse_TOPIC_SUB_TAG "sub_localization_cmd_response"
+#define MAF_LocalizationControlResponse_TOPIC "/mff/localization/control_cmd_response"
+#define MAF_LocalizationControlResponse_QUEUE_SIZE 20
+#define MAF_LocalizationControlResponse_BLOCK_SIZE 10240
+#define MAF_LocalizationControlResponse_THREAD_TAG "mff_main_sub"
+#define MAF_LocalizationControlResponse_USE_SHM true
+
+#define MAF_MapManagerControlResponse_DATA_TYPE maf_system_manager::ModuleControlCmdResponse
+#define MAF_MapManagerControlResponse_MFR_TYPE \
+    mmessage::system_manager_mfrmsgs::MFRMessageModuleControlCmdResponse
+#define MAF_MapManagerControlResponse_TOPIC_SUB_TAG "sub_mapmanager_cmd_response"
+#define MAF_MapManagerControlResponse_TOPIC "/system_manager/map_manager/control_cmd_response"
+#define MAF_MapManagerControlResponse_QUEUE_SIZE 20
+#define MAF_MapManagerControlResponse_BLOCK_SIZE 10240
+#define MAF_MapManagerControlResponse_THREAD_TAG "mff_main_sub"
+#define MAF_MapManagerControlResponse_USE_SHM true
+
+#define MAF_ParkingFusionControlResponse_DATA_TYPE maf_system_manager::ModuleControlCmdResponse
+#define MAF_ParkingFusionControlResponse_MFR_TYPE \
+    mmessage::system_manager_mfrmsgs::MFRMessageModuleControlCmdResponse
+#define MAF_ParkingFusionControlResponse_TOPIC_SUB_TAG "sub_parking_fusion_cmd_response"
+#define MAF_ParkingFusionControlResponse_TOPIC \
+    "/system_manager/parking_environment_fusion/control_cmd_response"
+#define MAF_ParkingFusionControlResponse_QUEUE_SIZE 20
+#define MAF_ParkingFusionControlResponse_BLOCK_SIZE 10240
+#define MAF_ParkingFusionControlResponse_THREAD_TAG "mff_main_sub"
+#define MAF_ParkingFusionControlResponse_USE_SHM true
+
+#define MAF_ParkingWorldModelControlResponse_DATA_TYPE maf_system_manager::ModuleControlCmdResponse
+#define MAF_ParkingWorldModelControlResponse_MFR_TYPE \
+    mmessage::system_manager_mfrmsgs::MFRMessageModuleControlCmdResponse
+#define MAF_ParkingWorldModelControlResponse_TOPIC_SUB_TAG "sub_parking_worldmodel_cmd_response"
+#define MAF_ParkingWorldModelControlResponse_TOPIC \
+    "/system_manager/worldmodel/control_cmd_response/parking"
+#define MAF_ParkingWorldModelControlResponse_QUEUE_SIZE 20
+#define MAF_ParkingWorldModelControlResponse_BLOCK_SIZE 10240
+#define MAF_ParkingWorldModelControlResponse_THREAD_TAG "mff_main_sub"
+#define MAF_ParkingWorldModelControlResponse_USE_SHM true
+
+#define MAF_ACEControlResponse_DATA_TYPE maf_system_manager::ModuleControlCmdResponse
+#define MAF_ACEControlResponse_MFR_TYPE \
+    mmessage::system_manager_mfrmsgs::MFRMessageModuleControlCmdResponse
+#define MAF_ACEControlResponse_TOPIC_SUB_TAG "sub_ace_cmd_response"
+#define MAF_ACEControlResponse_TOPIC "/mff/ace/control_cmd_response"
+#define MAF_ACEControlResponse_QUEUE_SIZE 20
+#define MAF_ACEControlResponse_BLOCK_SIZE 10240
+#define MAF_ACEControlResponse_THREAD_TAG "mff_main_sub"
+#define MAF_ACEControlResponse_USE_SHM true
+
+#define MAF_PlanningArbitratorResponse_DATA_TYPE maf_system_manager::SysPlanningResponse
+#define MAF_PlanningArbitratorResponse_MFR_TYPE \
+    mmessage::system_manager_mfrmsgs::MFRMessageSysPlanningResponse
+#define MAF_PlanningArbitratorResponse_TOPIC_SUB_TAG "sub_planning_arbitrator_response"
+#define MAF_PlanningArbitratorResponse_TOPIC "/mff/planning_arbitrator/response"
+#define MAF_PlanningArbitratorResponse_QUEUE_SIZE 20
+#define MAF_PlanningArbitratorResponse_BLOCK_SIZE 10240
+#define MAF_PlanningArbitratorResponse_THREAD_TAG "mff_main_sub"
+#define MAF_PlanningArbitratorResponse_USE_SHM true
+
+#define MAF_MSDPlanningArbitratorInfo_DATA_TYPE maf_std::Header
+#define MAF_MSDPlanningArbitratorInfo_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MAF_MSDPlanningArbitratorInfo_TOPIC_SUB_TAG "sub_msd_planning_arbitrator_info"
+#define MAF_MSDPlanningArbitratorInfo_TOPIC "/msd/planning_arbitrator/switch_info"
+#define MAF_MSDPlanningArbitratorInfo_QUEUE_SIZE 20
+#define MAF_MSDPlanningArbitratorInfo_BLOCK_SIZE 10240
+#define MAF_MSDPlanningArbitratorInfo_THREAD_TAG "mff_main_sub"
+#define MAF_MSDPlanningArbitratorInfo_USE_SHM true
+
+#define MAF_PlanningArbitratorInfo_DATA_TYPE maf_std::Header
+#define MAF_PlanningArbitratorInfo_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MAF_PlanningArbitratorInfo_TOPIC_SUB_TAG "sub_planning_arbitrator_info"
+#define MAF_PlanningArbitratorInfo_TOPIC "/planning_arbitrator/info"
+#define MAF_PlanningArbitratorInfo_QUEUE_SIZE 20
+#define MAF_PlanningArbitratorInfo_BLOCK_SIZE 10240
+#define MAF_PlanningArbitratorInfo_THREAD_TAG "mff_main_sub"
+#define MAF_PlanningArbitratorInfo_USE_SHM true
+
+#define MAF_ControllerResponse_DATA_TYPE maf_system_manager::SysControllerResponse
+#define MAF_ControllerResponse_MFR_TYPE \
+    mmessage::system_manager_mfrmsgs::MFRMessageSysControllerResponse
+#define MAF_ControllerResponse_TOPIC_SUB_TAG "sub_controller_response"
+#define MAF_ControllerResponse_TOPIC "/system_manager/controller/response"
+#define MAF_ControllerResponse_QUEUE_SIZE 20
+#define MAF_ControllerResponse_BLOCK_SIZE 10240
+#define MAF_ControllerResponse_THREAD_TAG "mff_main_sub"
+#define MAF_ControllerResponse_USE_SHM true
+
+#define MAF_LocalizationResponse_DATA_TYPE maf_system_manager::SysEgoposeManagerResponse
+#define MAF_LocalizationResponse_MFR_TYPE \
+    mmessage::system_manager_mfrmsgs::MFRMessageSysEgoposeManagerResponse
+#define MAF_LocalizationResponse_TOPIC_SUB_TAG "sub_localization_response"
+#define MAF_LocalizationResponse_TOPIC "/mff/localization/response"
+#define MAF_LocalizationResponse_QUEUE_SIZE 20
+#define MAF_LocalizationResponse_BLOCK_SIZE 10240
+#define MAF_LocalizationResponse_THREAD_TAG "mff_main_sub"
+#define MAF_LocalizationResponse_USE_SHM true
+
+#define MAF_MapManagerResponse_DATA_TYPE maf_system_manager::SysMapManagerResponse
+#define MAF_MapManagerResponse_MFR_TYPE \
+    mmessage::system_manager_mfrmsgs::MFRMessageSysMapManagerResponse
+#define MAF_MapManagerResponse_TOPIC_SUB_TAG "sub_mapmanager_response"
+#define MAF_MapManagerResponse_TOPIC "/system_manager/map_manager/response"
+#define MAF_MapManagerResponse_QUEUE_SIZE 20
+#define MAF_MapManagerResponse_BLOCK_SIZE 10240
+#define MAF_MapManagerResponse_THREAD_TAG "mff_main_sub"
+#define MAF_MapManagerResponse_USE_SHM true
+
+#define MAF_PlanningResponse_DATA_TYPE maf_system_manager::SysPlanningResponse
+#define MAF_PlanningResponse_MFR_TYPE \
+    mmessage::system_manager_mfrmsgs::MFRMessageSysPlanningResponse
+#define MAF_PlanningResponse_TOPIC_SUB_TAG "sub_planning_response"
+#define MAF_PlanningResponse_TOPIC "/system_manager/planning/response"
+#define MAF_PlanningResponse_QUEUE_SIZE 20
+#define MAF_PlanningResponse_BLOCK_SIZE 10240
+#define MAF_PlanningResponse_THREAD_TAG "mff_main_sub"
+#define MAF_PlanningResponse_USE_SHM true
+
+#define MAF_IMPlanningResponse_DATA_TYPE maf_system_manager::SysPlanningResponse
+#define MAF_IMPlanningResponse_MFR_TYPE \
+    mmessage::system_manager_mfrmsgs::MFRMessageSysPlanningResponse
+#define MAF_IMPlanningResponse_TOPIC_SUB_TAG "sub_implanning_response"
+#define MAF_IMPlanningResponse_TOPIC "/lpnc/system_manager/planning/response"
+#define MAF_IMPlanningResponse_QUEUE_SIZE 20
+#define MAF_IMPlanningResponse_BLOCK_SIZE 10240
+#define MAF_IMPlanningResponse_THREAD_TAG "mff_main_sub"
+#define MAF_IMPlanningResponse_USE_SHM true
+
+#define MAF_PredictionResponse_DATA_TYPE maf_system_manager::SysPredictionResponse
+#define MAF_PredictionResponse_MFR_TYPE \
+    mmessage::system_manager_mfrmsgs::MFRMessageSysPredictionResponse
+#define MAF_PredictionResponse_TOPIC_SUB_TAG "sub_prediction_response"
+#define MAF_PredictionResponse_TOPIC "/system_manager/prediction/response"
+#define MAF_PredictionResponse_QUEUE_SIZE 20
+#define MAF_PredictionResponse_BLOCK_SIZE 10240
+#define MAF_PredictionResponse_THREAD_TAG "mff_main_sub"
+#define MAF_PredictionResponse_USE_SHM true
+
+#define MAF_MPAResponse_DATA_TYPE maf_system_manager::SysPredictionResponse
+#define MAF_MPAResponse_MFR_TYPE \
+    mmessage::system_manager_mfrmsgs::MFRMessageSysPredictionResponse
+#define MAF_MPAResponse_TOPIC_SUB_TAG "sub_mpa_response"
+#define MAF_MPAResponse_TOPIC "/system_manager/perception/response"
+#define MAF_MPAResponse_QUEUE_SIZE 20
+#define MAF_MPAResponse_BLOCK_SIZE 10240
+#define MAF_MPAResponse_THREAD_TAG "mff_main_sub"
+#define MAF_MPAResponse_USE_SHM true
+
+#define MAF_VehicleServiceResponse_DATA_TYPE maf_system_manager::SysVehicleServiceResponse
+#define MAF_VehicleServiceResponse_MFR_TYPE \
+    mmessage::system_manager_mfrmsgs::MFRMessageSysVehicleServiceResponse
+#define MAF_VehicleServiceResponse_TOPIC_SUB_TAG "sub_vehicleservice_response"
+#define MAF_VehicleServiceResponse_TOPIC "/system_manager/vehicle_service/response"
+#define MAF_VehicleServiceResponse_QUEUE_SIZE 20
+#define MAF_VehicleServiceResponse_BLOCK_SIZE 10240
+#define MAF_VehicleServiceResponse_THREAD_TAG "mff_main_sub"
+#define MAF_VehicleServiceResponse_USE_SHM true
+
+#define MAF_WorldModelResponse_DATA_TYPE maf_system_manager::SysWorldModelResponse
+#define MAF_WorldModelResponse_MFR_TYPE \
+    mmessage::system_manager_mfrmsgs::MFRMessageSysWorldModelResponse
+#define MAF_WorldModelResponse_TOPIC_SUB_TAG "sub_worldmodel_response"
+#define MAF_WorldModelResponse_TOPIC "/system_manager/worldmodel/response/highway"
+#define MAF_WorldModelResponse_QUEUE_SIZE 20
+#define MAF_WorldModelResponse_BLOCK_SIZE 10240
+#define MAF_WorldModelResponse_THREAD_TAG "mff_main_sub"
+#define MAF_WorldModelResponse_USE_SHM true
+
+#define MAF_CameraServiceResponse_DATA_TYPE maf_system_manager::SysCameraServiceResponse
+#define MAF_CameraServiceResponse_MFR_TYPE \
+    mmessage::system_manager_mfrmsgs::MFRMessageSysCameraServiceResponse
+#define MAF_CameraServiceResponse_TOPIC_SUB_TAG "sub_cameraservice_response"
+#define MAF_CameraServiceResponse_TOPIC "/mff/camera_service/response"
+#define MAF_CameraServiceResponse_QUEUE_SIZE 20
+#define MAF_CameraServiceResponse_BLOCK_SIZE 10240
+#define MAF_CameraServiceResponse_THREAD_TAG "mff_main_sub"
+#define MAF_CameraServiceResponse_USE_SHM true
+
+#define MAF_PLACResponse_DATA_TYPE maf_system_manager::SysPlacResponse
+#define MAF_PLACResponse_MFR_TYPE mmessage::system_manager_mfrmsgs::MFRMessageSysPlacResponse
+#define MAF_PLACResponse_TOPIC_SUB_TAG "sub_plac_response"
+#define MAF_PLACResponse_TOPIC "/mff/plac/response"
+#define MAF_PLACResponse_QUEUE_SIZE 20
+#define MAF_PLACResponse_BLOCK_SIZE 10240
+#define MAF_PLACResponse_THREAD_TAG "mff_main_sub"
+#define MAF_PLACResponse_USE_SHM true
+
+#define MAF_ParkingMappingResponse_DATA_TYPE maf_system_manager::SysMapManagerResponse
+#define MAF_ParkingMappingResponse_MFR_TYPE \
+    mmessage::system_manager_mfrmsgs::MFRMessageSysMapManagerResponse
+#define MAF_ParkingMappingResponse_TOPIC_SUB_TAG "sub_parking_mapping_response"
+#define MAF_ParkingMappingResponse_TOPIC "/parking/system_manager/mapping/response"
+#define MAF_ParkingMappingResponse_QUEUE_SIZE 20
+#define MAF_ParkingMappingResponse_BLOCK_SIZE 10240
+#define MAF_ParkingMappingResponse_THREAD_TAG "mff_main_sub"
+#define MAF_ParkingMappingResponse_USE_SHM true
+
+#define MAF_ParkingWorldModelResponse_DATA_TYPE maf_system_manager::SysWorldModelResponse
+#define MAF_ParkingWorldModelResponse_MFR_TYPE \
+    mmessage::system_manager_mfrmsgs::MFRMessageSysWorldModelResponse
+#define MAF_ParkingWorldModelResponse_TOPIC_SUB_TAG "sub_parking_worldmodel_response"
+#define MAF_ParkingWorldModelResponse_TOPIC "/parking/system_manager/worldmodel/response"
+#define MAF_ParkingWorldModelResponse_QUEUE_SIZE 20
+#define MAF_ParkingWorldModelResponse_BLOCK_SIZE 10240
+#define MAF_ParkingWorldModelResponse_THREAD_TAG "mff_main_sub"
+#define MAF_ParkingWorldModelResponse_USE_SHM true
+
+#define MAF_AftersalesACResponse_DATA_TYPE maf_system_manager::SysAceResponse
+#define MAF_AftersalesACResponse_MFR_TYPE mmessage::system_manager_mfrmsgs::MFRMessageSysAceResponse
+#define MAF_AftersalesACResponse_TOPIC_SUB_TAG "sub_aftersales_ac_response"
+#define MAF_AftersalesACResponse_TOPIC "/mff/ace/calibration_response"
+#define MAF_AftersalesACResponse_QUEUE_SIZE 20
+#define MAF_AftersalesACResponse_BLOCK_SIZE 10240
+#define MAF_AftersalesACResponse_THREAD_TAG "mff_main_sub"
+#define MAF_AftersalesACResponse_USE_SHM true
+
+#define MAF_AfterSalesACResult_DATA_TYPE maf_calib_interface::AceResults
+#define MAF_AfterSalesACResult_MFR_TYPE mmessage::calib_interface_mfrmsgs::MFRMessageAceResults
+#define MAF_AfterSalesACResult_TOPIC_SUB_TAG "sub_aftersales_ac_result"
+#define MAF_AfterSalesACResult_TOPIC "/mff/ace/calibration_result"
+#define MAF_AfterSalesACResult_QUEUE_SIZE 20
+#define MAF_AfterSalesACResult_BLOCK_SIZE 10240
+#define MAF_AfterSalesACResult_THREAD_TAG "mff_main_sub"
+#define MAF_AfterSalesACResult_USE_SHM true
+
+#define MAF_ModuleStatus_DATA_TYPE maf_framework_status::ModuleStatus
+#define MAF_ModuleStatus_MFR_TYPE mmessage::framework_status_mfrmsgs::MFRMessageModuleStatus
+#define MAF_ModuleStatus_TOPIC_SUB_TAG "sub_module_status"
+#define MAF_ModuleStatus_TOPIC "/msd/function_module_status"
+#define MAF_ModuleStatus_QUEUE_SIZE 20
+#define MAF_ModuleStatus_BLOCK_SIZE 10240
+#define MAF_ModuleStatus_THREAD_TAG "mff_main_sub"
+#define MAF_ModuleStatus_USE_SHM true
+
+#define MAF_ControlModuleStatus_DATA_TYPE maf_framework_status::ModuleStatus
+#define MAF_ControlModuleStatus_MFR_TYPE mmessage::framework_status_mfrmsgs::MFRMessageModuleStatus
+#define MAF_ControlModuleStatus_TOPIC_SUB_TAG "sub_control_module_status"
+#define MAF_ControlModuleStatus_TOPIC "/control/function_module_status"
+#define MAF_ControlModuleStatus_QUEUE_SIZE 20
+#define MAF_ControlModuleStatus_BLOCK_SIZE 10240
+#define MAF_ControlModuleStatus_THREAD_TAG "mff_main_sub"
+#define MAF_ControlModuleStatus_USE_SHM true
+
+#define MAF_IMControlModuleStatus_DATA_TYPE maf_framework_status::ModuleStatus
+#define MAF_IMControlModuleStatus_MFR_TYPE mmessage::framework_status_mfrmsgs::MFRMessageModuleStatus
+#define MAF_IMControlModuleStatus_TOPIC_SUB_TAG "sub_im_control_module_status"
+#define MAF_IMControlModuleStatus_TOPIC "/lpnc/control/function_module_status"
+#define MAF_IMControlModuleStatus_QUEUE_SIZE 20
+#define MAF_IMControlModuleStatus_BLOCK_SIZE 10240
+#define MAF_IMControlModuleStatus_THREAD_TAG "mff_main_sub"
+#define MAF_IMControlModuleStatus_USE_SHM true
+
+#define MAF_PredictionNodesStatus_DATA_TYPE maf_framework_status::NodesStatus
+#define MAF_PredictionNodesStatus_MFR_TYPE mmessage::framework_status_mfrmsgs::MFRMessageNodesStatus
+#define MAF_PredictionNodesStatus_TOPIC_SUB_TAG "sub_prediction_node_status"
+#define MAF_PredictionNodesStatus_TOPIC "/node_status/prediction"
+#define MAF_PredictionNodesStatus_QUEUE_SIZE 20
+#define MAF_PredictionNodesStatus_BLOCK_SIZE 10240
+#define MAF_PredictionNodesStatus_THREAD_TAG "mff_main_sub"
+#define MAF_PredictionNodesStatus_USE_SHM true
+
+#define MAF_CP_PlanningNodesStatus_DATA_TYPE maf_framework_status::NodesStatus
+#define MAF_CP_PlanningNodesStatus_MFR_TYPE mmessage::framework_status_mfrmsgs::MFRMessageNodesStatus
+#define MAF_CP_PlanningNodesStatus_TOPIC_SUB_TAG "sub_cp_planning_node_status"
+#define MAF_CP_PlanningNodesStatus_TOPIC "/node_status/cp_planning"
+#define MAF_CP_PlanningNodesStatus_QUEUE_SIZE 20
+#define MAF_CP_PlanningNodesStatus_BLOCK_SIZE 10240
+#define MAF_CP_PlanningNodesStatus_THREAD_TAG "mff_main_sub"
+#define MAF_CP_PlanningNodesStatus_USE_SHM true
+
+#define MAF_UNP_PlanningNodesStatus_DATA_TYPE maf_framework_status::NodesStatus
+#define MAF_UNP_PlanningNodesStatus_MFR_TYPE mmessage::framework_status_mfrmsgs::MFRMessageNodesStatus
+#define MAF_UNP_PlanningNodesStatus_TOPIC_SUB_TAG "sub_unp_planning_node_status"
+#define MAF_UNP_PlanningNodesStatus_TOPIC "/node_status/unp_planning"
+#define MAF_UNP_PlanningNodesStatus_QUEUE_SIZE 20
+#define MAF_UNP_PlanningNodesStatus_BLOCK_SIZE 10240
+#define MAF_UNP_PlanningNodesStatus_THREAD_TAG "mff_main_sub"
+#define MAF_UNP_PlanningNodesStatus_USE_SHM true
+
+#define MAF_APA_PlanningNodesStatus_DATA_TYPE maf_framework_status::NodesStatus
+#define MAF_APA_PlanningNodesStatus_MFR_TYPE mmessage::framework_status_mfrmsgs::MFRMessageNodesStatus
+#define MAF_APA_PlanningNodesStatus_TOPIC_SUB_TAG "sub_apa_planning_node_status"
+#define MAF_APA_PlanningNodesStatus_TOPIC "/node_status/apa_planning"
+#define MAF_APA_PlanningNodesStatus_QUEUE_SIZE 20
+#define MAF_APA_PlanningNodesStatus_BLOCK_SIZE 10240
+#define MAF_APA_PlanningNodesStatus_THREAD_TAG "mff_main_sub"
+#define MAF_APA_PlanningNodesStatus_USE_SHM true
+
+#define MAF_HNP_PlanningNodesStatus_DATA_TYPE maf_framework_status::NodesStatus
+#define MAF_HNP_PlanningNodesStatus_MFR_TYPE mmessage::framework_status_mfrmsgs::MFRMessageNodesStatus
+#define MAF_HNP_PlanningNodesStatus_TOPIC_SUB_TAG "sub_hnp_planning_node_status"
+#define MAF_HNP_PlanningNodesStatus_TOPIC "/node_status/hnp_planning"
+#define MAF_HNP_PlanningNodesStatus_QUEUE_SIZE 20
+#define MAF_HNP_PlanningNodesStatus_BLOCK_SIZE 10240
+#define MAF_HNP_PlanningNodesStatus_THREAD_TAG "mff_main_sub"
+#define MAF_HNP_PlanningNodesStatus_USE_SHM true
+
+#define MAF_IMPlanningNodesStatus_DATA_TYPE maf_framework_status::NodesStatus
+#define MAF_IMPlanningNodesStatus_MFR_TYPE mmessage::framework_status_mfrmsgs::MFRMessageNodesStatus
+#define MAF_IMPlanningNodesStatus_TOPIC_SUB_TAG "sub_implanning_node_status"
+#define MAF_IMPlanningNodesStatus_TOPIC "/lpnc/node_status/planning"
+#define MAF_IMPlanningNodesStatus_QUEUE_SIZE 20
+#define MAF_IMPlanningNodesStatus_BLOCK_SIZE 10240
+#define MAF_IMPlanningNodesStatus_THREAD_TAG "mff_main_sub"
+#define MAF_IMPlanningNodesStatus_USE_SHM true
+
+#define MAF_PNPPlanningNodesStatus_DATA_TYPE maf_framework_status::NodesStatus
+#define MAF_PNPPlanningNodesStatus_MFR_TYPE mmessage::framework_status_mfrmsgs::MFRMessageNodesStatus
+#define MAF_PNPPlanningNodesStatus_TOPIC_SUB_TAG "sub_pnp_planning_node_status"
+#define MAF_PNPPlanningNodesStatus_TOPIC "/node_status/pnp_planning"
+#define MAF_PNPPlanningNodesStatus_QUEUE_SIZE 20
+#define MAF_PNPPlanningNodesStatus_BLOCK_SIZE 10240
+#define MAF_PNPPlanningNodesStatus_THREAD_TAG "mff_main_sub"
+#define MAF_PNPPlanningNodesStatus_USE_SHM true
+
+#define MAF_ControllerNodesStatus_DATA_TYPE maf_framework_status::NodesStatus
+#define MAF_ControllerNodesStatus_MFR_TYPE mmessage::framework_status_mfrmsgs::MFRMessageNodesStatus
+#define MAF_ControllerNodesStatus_TOPIC_SUB_TAG "sub_controller_node_status"
+#define MAF_ControllerNodesStatus_TOPIC "/node_status/controller"
+#define MAF_ControllerNodesStatus_QUEUE_SIZE 20
+#define MAF_ControllerNodesStatus_BLOCK_SIZE 10240
+#define MAF_ControllerNodesStatus_THREAD_TAG "mff_main_sub"
+#define MAF_ControllerNodesStatus_USE_SHM true
+
+#define MAF_VehicleServiceNodesStatus_DATA_TYPE maf_framework_status::NodesStatus
+#define MAF_VehicleServiceNodesStatus_MFR_TYPE \
+    mmessage::framework_status_mfrmsgs::MFRMessageNodesStatus
+#define MAF_VehicleServiceNodesStatus_TOPIC_SUB_TAG "sub_vehicleservice_node_status"
+#define MAF_VehicleServiceNodesStatus_TOPIC "/node_status/vehicle_service"
+#define MAF_VehicleServiceNodesStatus_QUEUE_SIZE 20
+#define MAF_VehicleServiceNodesStatus_BLOCK_SIZE 10240
+#define MAF_VehicleServiceNodesStatus_THREAD_TAG "mff_main_sub"
+#define MAF_VehicleServiceNodesStatus_USE_SHM true
+
+#define MAF_WorldModelNodesStatus_DATA_TYPE maf_framework_status::NodesStatus
+#define MAF_WorldModelNodesStatus_MFR_TYPE mmessage::framework_status_mfrmsgs::MFRMessageNodesStatus
+#define MAF_WorldModelNodesStatus_TOPIC_SUB_TAG "sub_worldmodel_node_status"
+#define MAF_WorldModelNodesStatus_TOPIC "/node_status/worldmodel/highway"
+#define MAF_WorldModelNodesStatus_QUEUE_SIZE 20
+#define MAF_WorldModelNodesStatus_BLOCK_SIZE 10240
+#define MAF_WorldModelNodesStatus_THREAD_TAG "mff_main_sub"
+#define MAF_WorldModelNodesStatus_USE_SHM true
+
+#define MAF_VisionPerceptionNodesStatus_DATA_TYPE maf_framework_status::NodesStatus
+#define MAF_VisionPerceptionNodesStatus_MFR_TYPE \
+    mmessage::framework_status_mfrmsgs::MFRMessageNodesStatus
+#define MAF_VisionPerceptionNodesStatus_TOPIC_SUB_TAG "sub_visionperception_node_status"
+#define MAF_VisionPerceptionNodesStatus_TOPIC "/node_status/vision_perception"
+#define MAF_VisionPerceptionNodesStatus_QUEUE_SIZE 20
+#define MAF_VisionPerceptionNodesStatus_BLOCK_SIZE 10240
+#define MAF_VisionPerceptionNodesStatus_THREAD_TAG "mff_main_sub"
+#define MAF_VisionPerceptionNodesStatus_USE_SHM true
+
+#define MAF_FusionNodesStatus_DATA_TYPE maf_framework_status::NodesStatus
+#define MAF_FusionNodesStatus_MFR_TYPE mmessage::framework_status_mfrmsgs::MFRMessageNodesStatus
+#define MAF_FusionNodesStatus_TOPIC_SUB_TAG "sub_fusion_node_status"
+#define MAF_FusionNodesStatus_TOPIC "/node_status/object_fusion"
+#define MAF_FusionNodesStatus_QUEUE_SIZE 20
+#define MAF_FusionNodesStatus_BLOCK_SIZE 10240
+#define MAF_FusionNodesStatus_THREAD_TAG "mff_main_sub"
+#define MAF_FusionNodesStatus_USE_SHM true
+
+#define MAF_LocalizationNodesStatus_DATA_TYPE maf_framework_status::NodesStatus
+#define MAF_LocalizationNodesStatus_MFR_TYPE \
+    mmessage::framework_status_mfrmsgs::MFRMessageNodesStatus
+#define MAF_LocalizationNodesStatus_TOPIC_SUB_TAG "sub_localization_node_status"
+#define MAF_LocalizationNodesStatus_TOPIC "/node_status/localization/highway"
+#define MAF_LocalizationNodesStatus_QUEUE_SIZE 20
+#define MAF_LocalizationNodesStatus_BLOCK_SIZE 10240
+#define MAF_LocalizationNodesStatus_THREAD_TAG "mff_main_sub"
+#define MAF_LocalizationNodesStatus_USE_SHM true
+
+#define MAF_SensorServiceNodesStatus_DATA_TYPE maf_framework_status::NodesStatus
+#define MAF_SensorServiceNodesStatus_MFR_TYPE \
+    mmessage::framework_status_mfrmsgs::MFRMessageNodesStatus
+#define MAF_SensorServiceNodesStatus_TOPIC_SUB_TAG "sub_sensorservice_node_status"
+#define MAF_SensorServiceNodesStatus_TOPIC_PUB_TAG "pub_sensorservice_node_status"
+#define MAF_SensorServiceNodesStatus_TOPIC "/node_status/sensor_service"
+#define MAF_SensorServiceNodesStatus_QUEUE_SIZE 20
+#define MAF_SensorServiceNodesStatus_BLOCK_SIZE 10240
+#define MAF_SensorServiceNodesStatus_THREAD_TAG "mff_main_sub"
+#define MAF_SensorServiceNodesStatus_USE_SHM true
+
+#define MAF_CameraServiceNodesStatus_DATA_TYPE maf_framework_status::NodesStatus
+#define MAF_CameraServiceNodesStatus_MFR_TYPE \
+    mmessage::framework_status_mfrmsgs::MFRMessageNodesStatus
+#define MAF_CameraServiceNodesStatus_TOPIC_SUB_TAG "sub_cameraservice_node_status"
+#define MAF_CameraServiceNodesStatus_TOPIC "/node_status/camera_service"
+#define MAF_CameraServiceNodesStatus_QUEUE_SIZE 20
+#define MAF_CameraServiceNodesStatus_BLOCK_SIZE 10240
+#define MAF_CameraServiceNodesStatus_THREAD_TAG "mff_main_sub"
+#define MAF_CameraServiceNodesStatus_USE_SHM true
+
+#define MAF_PoseManagerNodesStatus_DATA_TYPE maf_framework_status::NodesStatus
+#define MAF_PoseManagerNodesStatus_MFR_TYPE \
+    mmessage::framework_status_mfrmsgs::MFRMessageNodesStatus
+#define MAF_PoseManagerNodesStatus_TOPIC_SUB_TAG "sub_posemanager_node_status"
+#define MAF_PoseManagerNodesStatus_TOPIC "/node_status/egopose_manager"
+#define MAF_PoseManagerNodesStatus_QUEUE_SIZE 20
+#define MAF_PoseManagerNodesStatus_BLOCK_SIZE 10240
+#define MAF_PoseManagerNodesStatus_THREAD_TAG "mff_main_sub"
+#define MAF_PoseManagerNodesStatus_USE_SHM true
+
+#define MAF_EgoMotionNodesStatus_DATA_TYPE maf_framework_status::NodesStatus
+#define MAF_EgoMotionNodesStatus_MFR_TYPE mmessage::framework_status_mfrmsgs::MFRMessageNodesStatus
+#define MAF_EgoMotionNodesStatus_TOPIC_SUB_TAG "sub_egomotion_node_status"
+#define MAF_EgoMotionNodesStatus_TOPIC "/node_status/egomotion"
+#define MAF_EgoMotionNodesStatus_QUEUE_SIZE 20
+#define MAF_EgoMotionNodesStatus_BLOCK_SIZE 10240
+#define MAF_EgoMotionNodesStatus_THREAD_TAG "mff_main_sub"
+#define MAF_EgoMotionNodesStatus_USE_SHM true
+
+#define MAF_MapManagerNodesStatus_DATA_TYPE maf_framework_status::NodesStatus
+#define MAF_MapManagerNodesStatus_MFR_TYPE mmessage::framework_status_mfrmsgs::MFRMessageNodesStatus
+#define MAF_MapManagerNodesStatus_TOPIC_SUB_TAG "sub_mapmanager_node_status"
+#define MAF_MapManagerNodesStatus_TOPIC "/node_status/map_manager"
+#define MAF_MapManagerNodesStatus_QUEUE_SIZE 20
+#define MAF_MapManagerNodesStatus_BLOCK_SIZE 10240
+#define MAF_MapManagerNodesStatus_THREAD_TAG "mff_main_sub"
+#define MAF_MapManagerNodesStatus_USE_SHM true
+
+#define MAF_ParkingFusionNodesStatus_DATA_TYPE maf_framework_status::NodesStatus
+#define MAF_ParkingFusionNodesStatus_MFR_TYPE \
+    mmessage::framework_status_mfrmsgs::MFRMessageNodesStatus
+#define MAF_ParkingFusionNodesStatus_TOPIC_SUB_TAG "sub_parking_fusion_node_status"
+#define MAF_ParkingFusionNodesStatus_TOPIC "/node_status/parking_environment_fusion"
+#define MAF_ParkingFusionNodesStatus_QUEUE_SIZE 20
+#define MAF_ParkingFusionNodesStatus_BLOCK_SIZE 10240
+#define MAF_ParkingFusionNodesStatus_THREAD_TAG "mff_main_sub"
+#define MAF_ParkingFusionNodesStatus_USE_SHM true
+
+#define MAF_DDParkingFusionNodesStatus_DATA_TYPE maf_framework_status::NodesStatus
+#define MAF_DDParkingFusionNodesStatus_MFR_TYPE \
+    mmessage::framework_status_mfrmsgs::MFRMessageNodesStatus
+#define MAF_DDParkingFusionNodesStatus_TOPIC_SUB_TAG "sub_dd_parking_fusion_node_status"
+#define MAF_DDParkingFusionNodesStatus_TOPIC "/node_status/dd_parking_fusion"
+#define MAF_DDParkingFusionNodesStatus_QUEUE_SIZE 20
+#define MAF_DDParkingFusionNodesStatus_BLOCK_SIZE 10240
+#define MAF_DDParkingFusionNodesStatus_THREAD_TAG "mff_main_sub"
+#define MAF_DDParkingFusionNodesStatus_USE_SHM true
+
+#define MAF_ParkingWorldModelNodesStatus_DATA_TYPE maf_framework_status::NodesStatus
+#define MAF_ParkingWorldModelNodesStatus_MFR_TYPE \
+    mmessage::framework_status_mfrmsgs::MFRMessageNodesStatus
+#define MAF_ParkingWorldModelNodesStatus_TOPIC_SUB_TAG "sub_parking_worldmodel_node_status"
+#define MAF_ParkingWorldModelNodesStatus_TOPIC "/node_status/worldmodel/parking"
+#define MAF_ParkingWorldModelNodesStatus_QUEUE_SIZE 20
+#define MAF_ParkingWorldModelNodesStatus_BLOCK_SIZE 10240
+#define MAF_ParkingWorldModelNodesStatus_THREAD_TAG "mff_main_sub"
+#define MAF_ParkingWorldModelNodesStatus_USE_SHM true
+
+#define MAF_ACENodesStatus_DATA_TYPE maf_framework_status::NodesStatus
+#define MAF_ACENodesStatus_MFR_TYPE mmessage::framework_status_mfrmsgs::MFRMessageNodesStatus
+#define MAF_ACENodesStatus_TOPIC_SUB_TAG "sub_ace_node_status"
+#define MAF_ACENodesStatus_TOPIC "/node_status/ace"
+#define MAF_ACENodesStatus_QUEUE_SIZE 20
+#define MAF_ACENodesStatus_BLOCK_SIZE 10240
+#define MAF_ACENodesStatus_THREAD_TAG "mff_main_sub"
+#define MAF_ACENodesStatus_USE_SHM true
+
+#define MAF_PLACNodesStatus_DATA_TYPE maf_framework_status::NodesStatus
+#define MAF_PLACNodesStatus_MFR_TYPE mmessage::framework_status_mfrmsgs::MFRMessageNodesStatus
+#define MAF_PLACNodesStatus_TOPIC_SUB_TAG "sub_plac_node_status"
+#define MAF_PLACNodesStatus_TOPIC "/node_status/plac"
+#define MAF_PLACNodesStatus_QUEUE_SIZE 20
+#define MAF_PLACNodesStatus_BLOCK_SIZE 10240
+#define MAF_PLACNodesStatus_THREAD_TAG "mff_main_sub"
+#define MAF_PLACNodesStatus_USE_SHM true
+
+#define MAF_SwitchNodesStatus_DATA_TYPE maf_framework_status::NodesStatus
+#define MAF_SwitchNodesStatus_MFR_TYPE mmessage::framework_status_mfrmsgs::MFRMessageNodesStatus
+#define MAF_SwitchNodesStatus_TOPIC_SUB_TAG "sub_planning_switch_node_status"
+#define MAF_SwitchNodesStatus_TOPIC "/node_status/planning_switch"
+#define MAF_SwitchNodesStatus_QUEUE_SIZE 20
+#define MAF_SwitchNodesStatus_BLOCK_SIZE 10240
+#define MAF_SwitchNodesStatus_THREAD_TAG "mff_main_sub"
+#define MAF_SwitchNodesStatus_USE_SHM true
+
+#define MFF_SIM_DATA_TYPE maf_std::Header
+#define MFF_SIM_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MFF_SIM_TOPIC_SUB_TAG "sub_mff_sim"
+#define MFF_SIM_TOPIC "/mffsim"
+#define MFF_SIM_QUEUE_SIZE 20
+#define MFF_SIM_BLOCK_SIZE 10240
+#define MFF_SIM_THREAD_TAG "mff_main_sub"
+#define MFF_SIM_USE_SHM true
+
+#define MAF_RecorderEvent_DATA_TYPE maf_recorder::EventV2
+#define MAF_RecorderEvent_MFR_TYPE mmessage::recorder_mfrmsgs::MFRMessageEventV2
+#define MAF_RecorderEvent_TOPIC_SUB_TAG "sub_recorder_event"
+#define MAF_RecorderEvent_TOPIC "/cfdi/recorder/event_v2"
+#define MAF_RecorderEvent_QUEUE_SIZE 20
+#define MAF_RecorderEvent_BLOCK_SIZE 10240
+#define MAF_RecorderEvent_THREAD_TAG "mff_main_sub"
+#define MAF_RecorderEvent_USE_SHM true
+
+#define MAF_MapVer_DATA_TYPE maf_std::Header
+#define MAF_MapVer_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MAF_MapVer_TOPIC_SUB_TAG "sub_mapver"
+#define MAF_MapVer_TOPIC "/hdmap/version"
+#define MAF_MapVer_QUEUE_SIZE 20
+#define MAF_MapVer_BLOCK_SIZE 10240
+#define MAF_MapVer_THREAD_TAG "mff_main_sub"
+#define MAF_MapVer_USE_SHM true
+
+#define MAF_CameraFailsafeStatus_DATA_TYPE maf_framework_status::NodesStatus
+#define MAF_CameraFailsafeStatus_MFR_TYPE mmessage::framework_status_mfrmsgs::MFRMessageNodesStatus
+#define MAF_CameraFailsafeStatus_TOPIC_SUB_TAG "sub_camera_failsafe_status"
+#define MAF_CameraFailsafeStatus_TOPIC "/node_status/perception_camera_failsafe"
+#define MAF_CameraFailsafeStatus_QUEUE_SIZE 20
+#define MAF_CameraFailsafeStatus_BLOCK_SIZE 10240
+#define MAF_CameraFailsafeStatus_THREAD_TAG "mff_main_sub"
+#define MAF_CameraFailsafeStatus_USE_SHM true
+
+#define MAF_ParkingFusionManualApaParkingIn_DATA_TYPE maf_std::Header
+#define MAF_ParkingFusionManualApaParkingIn_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MAF_ParkingFusionManualApaParkingIn_TOPIC_SUB_TAG "sub_perception_fusion_manual_apa_parking_in"
+#define MAF_ParkingFusionManualApaParkingIn_TOPIC "/perception/fusion/manual_apa_parking_in"
+#define MAF_ParkingFusionManualApaParkingIn_QUEUE_SIZE 20
+#define MAF_ParkingFusionManualApaParkingIn_BLOCK_SIZE 10240
+#define MAF_ParkingFusionManualApaParkingIn_THREAD_TAG "mff_main_sub"
+#define MAF_ParkingFusionManualApaParkingIn_USE_SHM true
+
+#define MAF_MDEnabelSignalCmd_DATA_TYPE maf_std::Header
+#define MAF_MDEnabelSignalCmd_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MAF_MDEnabelSignalCmd_TOPIC_SUB_TAG "sub_md_enable_signal_cmd"
+#define MAF_MDEnabelSignalCmd_TOPIC "/mff_md/enable_signal_cmd"
+#define MAF_MDEnabelSignalCmd_QUEUE_SIZE 20
+#define MAF_MDEnabelSignalCmd_BLOCK_SIZE 10240
+#define MAF_MDEnabelSignalCmd_THREAD_TAG "mff_main_sub"
+#define MAF_MDEnabelSignalCmd_USE_SHM true
+
+// for highlight
+#define MAF_HighhightScene_DATA_TYPE maf_std::Header
+#define MAF_HighhightScene_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MAF_HighhightScene_TOPIC_SUB_TAG "sub_highlight_scene"
+#define MAF_HighhightScene_TOPIC "/highlight/scene"
+#define MAF_HighhightScene_QUEUE_SIZE 20
+#define MAF_HighhightScene_BLOCK_SIZE 10240
+#define MAF_HighhightScene_THREAD_TAG "mff_main_sub"
+#define MAF_HighhightScene_USE_SHM true
+
+// MAF Publisher
+
+#define MAF_AutoDriveCommand_DATA_TYPE maf_framework_status::ModuleControl
+#define MAF_AutoDriveCommand_MFR_TYPE mmessage::framework_status_mfrmsgs::MFRMessageModuleControl
+#define MAF_AutoDriveCommand_TOPIC_PUB_TAG "pub_auto_drive"
+#define MAF_AutoDriveCommand_TOPIC "/msd/function_module_control"
+#define MAF_AutoDriveCommand_QUEUE_SIZE 20
+#define MAF_AutoDriveCommand_BLOCK_SIZE 10240
+#define MAF_AutoDriveCommand_THREAD_TAG "mff_main_sub"
+#define MAF_AutoDriveCommand_USE_SHM true
+
+#define IM_MAF_AutoDriveCommand_DATA_TYPE maf_framework_status::ModuleControl
+#define IM_MAF_AutoDriveCommand_MFR_TYPE mmessage::framework_status_mfrmsgs::MFRMessageModuleControl
+#define IM_MAF_AutoDriveCommand_TOPIC_PUB_TAG "pub_im_auto_drive"
+#define IM_MAF_AutoDriveCommand_TOPIC "/lpnc/function_module_control"
+#define IM_MAF_AutoDriveCommand_QUEUE_SIZE 20
+#define IM_MAF_AutoDriveCommand_BLOCK_SIZE 10240
+#define IM_MAF_AutoDriveCommand_THREAD_TAG "mff_main_sub"
+#define IM_MAF_AutoDriveCommand_USE_SHM true
+
+#define MAF_ControllRequest_DATA_TYPE maf_system_manager::SysControllerRequest
+#define MAF_ControllRequest_MFR_TYPE \
+    mmessage::system_manager_mfrmsgs::MFRMessageSysControllerRequest
+#define MAF_ControllRequest_TOPIC_PUB_TAG "pub_control_request"
+#define MAF_ControllRequest_TOPIC "/system_manager/controller/request"
+#define MAF_ControllRequest_QUEUE_SIZE 20
+#define MAF_ControllRequest_BLOCK_SIZE 10240
+#define MAF_ControllRequest_THREAD_TAG "mff_main_sub"
+#define MAF_ControllRequest_USE_SHM true
+
+#define MAF_LocalizationRequest_DATA_TYPE maf_system_manager::SysEgoposeManagerRequest
+#define MAF_LocalizationRequest_MFR_TYPE \
+    mmessage::system_manager_mfrmsgs::MFRMessageSysEgoposeManagerRequest
+#define MAF_LocalizationRequest_TOPIC_PUB_TAG "pub_localization_request"
+#define MAF_LocalizationRequest_TOPIC "/mff/localization/request"
+#define MAF_LocalizationRequest_QUEUE_SIZE 20
+#define MAF_LocalizationRequest_BLOCK_SIZE 10240
+#define MAF_LocalizationRequest_THREAD_TAG "mff_main_sub"
+#define MAF_LocalizationRequest_USE_SHM true
+
+#define MAF_MapManagerRequest_DATA_TYPE maf_system_manager::SysMapManagerRequest
+#define MAF_MapManagerRequest_MFR_TYPE \
+    mmessage::system_manager_mfrmsgs::MFRMessageSysMapManagerRequest
+#define MAF_MapManagerRequest_TOPIC_PUB_TAG "pub_mapmanager_request"
+#define MAF_MapManagerRequest_TOPIC "/system_manager/map_manager/request"
+#define MAF_MapManagerRequest_QUEUE_SIZE 20
+#define MAF_MapManagerRequest_BLOCK_SIZE 2 * 1024 * 1024
+#define MAF_MapManagerRequest_THREAD_TAG "mff_main_sub"
+#define MAF_MapManagerRequest_USE_SHM true
+
+#define MAF_MapManagerSDRouteRequest_DATA_TYPE maf_sdroute::SDRouteRequest
+#define MAF_MapManagerSDRouteRequest_MFR_TYPE     mmessage::std_mfrmsgs::MFRMessageHeader
+#define MAF_MapManagerSDRouteRequest_TOPIC_PUB_TAG "pub_mapmanager_sdroute_request"
+#define MAF_MapManagerSDRouteRequest_TOPIC "/system_manager/map_manager/sdroute_request"
+#define MAF_MapManagerSDRouteRequest_QUEUE_SIZE 20
+#define MAF_MapManagerSDRouteRequest_BLOCK_SIZE 2 * 1024 * 1024
+#define MAF_MapManagerSDRouteRequest_THREAD_TAG "mff_main_sub"
+#define MAF_MapManagerSDRouteRequest_USE_SHM false
+
+#define MAF_CameraServiceRequest_DATA_TYPE maf_system_manager::SysCameraServiceRequest
+#define MAF_CameraServiceRequest_MFR_TYPE \
+    mmessage::system_manager_mfrmsgs::MFRMessageSysCameraServiceRequest
+#define MAF_CameraServiceRequest_TOPIC_PUB_TAG "pub_cameraservice_request"
+#define MAF_CameraServiceRequest_TOPIC "/mff/camera_service/request"
+#define MAF_CameraServiceRequest_QUEUE_SIZE 20
+#define MAF_CameraServiceRequest_BLOCK_SIZE 10240
+#define MAF_CameraServiceRequest_THREAD_TAG "mff_main_sub"
+#define MAF_CameraServiceRequest_USE_SHM true
+
+#define MAF_CameraServiceStatusRequest_DATA_TYPE \
+    maf_sensor_interface::CameraServiceStatusUpdateRequest
+#define MAF_CameraServiceStatusRequest_MFR_TYPE \
+    mmessage::sensor_interface_mfrmsgs::MFRMessageCameraServiceStatusUpdateRequest
+#define MAF_CameraServiceStatusRequest_TOPIC_PUB_TAG "pub_cameraservice_status_request"
+#define MAF_CameraServiceStatusRequest_TOPIC "/sensor/camera_service_status_request"
+#define MAF_CameraServiceStatusRequest_QUEUE_SIZE 20
+#define MAF_CameraServiceStatusRequest_BLOCK_SIZE 10240
+#define MAF_CameraServiceStatusRequest_THREAD_TAG "mff_main_sub"
+#define MAF_CameraServiceStatusRequest_USE_SHM true
+
+#define MAF_PLACRequest_DATA_TYPE maf_system_manager::SysPlacRequest
+#define MAF_PLACRequest_MFR_TYPE mmessage::system_manager_mfrmsgs::MFRMessageSysPlacRequest
+#define MAF_PLACRequest_TOPIC_PUB_TAG "pub_plac_request"
+#define MAF_PLACRequest_TOPIC "/mff/plac/request"
+#define MAF_PLACRequest_QUEUE_SIZE 20
+#define MAF_PLACRequest_BLOCK_SIZE 10240
+#define MAF_PLACRequest_THREAD_TAG "mff_main_sub"
+#define MAF_PLACRequest_USE_SHM true
+
+#define MAF_PlanningRequest_DATA_TYPE maf_system_manager::SysPlanningRequest
+#define MAF_PlanningRequest_MFR_TYPE mmessage::system_manager_mfrmsgs::MFRMessageSysPlanningRequest
+#define MAF_PlanningRequest_TOPIC_PUB_TAG "pub_planning_request"
+#define MAF_PlanningRequest_TOPIC "/system_manager/planning/request"
+#define MAF_PlanningRequest_QUEUE_SIZE 20
+#define MAF_PlanningRequest_BLOCK_SIZE 10240
+#define MAF_PlanningRequest_THREAD_TAG "mff_main_sub"
+#define MAF_PlanningRequest_USE_SHM true
+
+#define MAF_IMPlanningRequest_DATA_TYPE maf_system_manager::SysPlanningRequest
+#define MAF_IMPlanningRequest_MFR_TYPE mmessage::system_manager_mfrmsgs::MFRMessageSysPlanningRequest
+#define MAF_IMPlanningRequest_TOPIC_PUB_TAG "pub_implanning_request"
+#define MAF_IMPlanningRequest_TOPIC "/lpnc/system_manager/planning/request"
+#define MAF_IMPlanningRequest_QUEUE_SIZE 20
+#define MAF_IMPlanningRequest_BLOCK_SIZE 10240
+#define MAF_IMPlanningRequest_THREAD_TAG "mff_main_sub"
+#define MAF_IMPlanningRequest_USE_SHM true
+
+#define MAF_PredictionRequest_DATA_TYPE maf_system_manager::SysPredictionRequest
+#define MAF_PredictionRequest_MFR_TYPE \
+    mmessage::system_manager_mfrmsgs::MFRMessageSysPredictionRequest
+#define MAF_PredictionRequest_TOPIC_PUB_TAG "pub_prediction_request"
+#define MAF_PredictionRequest_TOPIC "/system_manager/prediction/request"
+#define MAF_PredictionRequest_QUEUE_SIZE 20
+#define MAF_PredictionRequest_BLOCK_SIZE 10240
+#define MAF_PredictionRequest_THREAD_TAG "mff_main_sub"
+#define MAF_PredictionRequest_USE_SHM true
+
+#define MAF_MPARequest_DATA_TYPE maf_system_manager::SysPredictionRequest
+#define MAF_MPARequest_MFR_TYPE \
+    mmessage::system_manager_mfrmsgs::MFRMessageSysPredictionRequest
+#define MAF_MPARequest_TOPIC_PUB_TAG "pub_mpa_request"
+#define MAF_MPARequest_TOPIC "/system_manager/perception/request"
+#define MAF_MPARequest_QUEUE_SIZE 20
+#define MAF_MPARequest_BLOCK_SIZE 10240
+#define MAF_MPARequest_THREAD_TAG "mff_main_sub"
+#define MAF_MPARequest_USE_SHM true
+
+#define MAF_VehicleServiceRequest_DATA_TYPE maf_system_manager::SysVehicleServiceRequest
+#define MAF_VehicleServiceRequest_MFR_TYPE \
+    mmessage::system_manager_mfrmsgs::MFRMessageSysVehicleServiceRequest
+#define MAF_VehicleServiceRequest_TOPIC_PUB_TAG "pub_vehicleservice_request"
+#define MAF_VehicleServiceRequest_TOPIC "/system_manager/vehicle_service/request"
+#define MAF_VehicleServiceRequest_QUEUE_SIZE 20
+#define MAF_VehicleServiceRequest_BLOCK_SIZE 10240
+#define MAF_VehicleServiceRequest_THREAD_TAG "mff_main_sub"
+#define MAF_VehicleServiceRequest_USE_SHM true
+
+#define MAF_WorldModelRequest_DATA_TYPE maf_system_manager::SysWorldModelRequest
+#define MAF_WorldModelRequest_MFR_TYPE \
+    mmessage::system_manager_mfrmsgs::MFRMessageSysWorldModelRequest
+#define MAF_WorldModelRequest_TOPIC_PUB_TAG "pub_worldmodel_request"
+#define MAF_WorldModelRequest_TOPIC "/system_manager/worldmodel/request/highway"
+#define MAF_WorldModelRequest_QUEUE_SIZE 20
+#define MAF_WorldModelRequest_BLOCK_SIZE 10240
+#define MAF_WorldModelRequest_THREAD_TAG "mff_main_sub"
+#define MAF_WorldModelRequest_USE_SHM true
+
+#define MAF_ParkingWorldModelRequest_DATA_TYPE maf_system_manager::SysWorldModelRequest
+#define MAF_ParkingWorldModelRequest_MFR_TYPE \
+    mmessage::system_manager_mfrmsgs::MFRMessageSysWorldModelRequest
+#define MAF_ParkingWorldModelRequest_TOPIC_PUB_TAG "pub_parking_worldmodel_request"
+#define MAF_ParkingWorldModelRequest_TOPIC "/parking/system_manager/worldmodel/request"
+#define MAF_ParkingWorldModelRequest_QUEUE_SIZE 20
+#define MAF_ParkingWorldModelRequest_BLOCK_SIZE 10240
+#define MAF_ParkingWorldModelRequest_THREAD_TAG "mff_main_sub"
+#define MAF_ParkingWorldModelRequest_USE_SHM true
+
+#define MAF_PlanningArbitratorRequest_DATA_TYPE maf_system_manager::SysPlanningRequest
+#define MAF_PlanningArbitratorRequest_MFR_TYPE \
+    mmessage::system_manager_mfrmsgs::MFRMessageSysPlanningRequest
+#define MAF_PlanningArbitratorRequest_TOPIC_PUB_TAG "pub_planning_arbitrator_request"
+#define MAF_PlanningArbitratorRequest_TOPIC "/mff/planning_arbitrator/request"
+#define MAF_PlanningArbitratorRequest_QUEUE_SIZE 20
+#define MAF_PlanningArbitratorRequest_BLOCK_SIZE 10240
+#define MAF_PlanningArbitratorRequest_THREAD_TAG "mff_main_sub"
+#define MAF_PlanningArbitratorRequest_USE_SHM true
+
+#define MAF_PredictionControlRequest_DATA_TYPE maf_system_manager::ModuleControlCmdRequest
+#define MAF_PredictionControlRequest_MFR_TYPE \
+    mmessage::system_manager_mfrmsgs::MFRMessageModuleControlCmdRequest
+#define MAF_PredictionControlRequest_TOPIC_PUB_TAG "pub_prediction_cmd_request"
+#define MAF_PredictionControlRequest_TOPIC "/system_manager/prediction/control_cmd_request"
+#define MAF_PredictionControlRequest_QUEUE_SIZE 20
+#define MAF_PredictionControlRequest_BLOCK_SIZE 10240
+#define MAF_PredictionControlRequest_THREAD_TAG "mff_main_sub"
+#define MAF_PredictionControlRequest_USE_SHM true
+
+#define MAF_PlanningControlRequest_DATA_TYPE maf_system_manager::ModuleControlCmdRequest
+#define MAF_PlanningControlRequest_MFR_TYPE \
+    mmessage::system_manager_mfrmsgs::MFRMessageModuleControlCmdRequest
+#define MAF_PlanningControlRequest_TOPIC_PUB_TAG "pub_planning_cmd_request"
+#define MAF_PlanningControlRequest_TOPIC "/system_manager/planning/control_cmd_request"
+#define MAF_PlanningControlRequest_QUEUE_SIZE 20
+#define MAF_PlanningControlRequest_BLOCK_SIZE 10240
+#define MAF_PlanningControlRequest_THREAD_TAG "mff_main_sub"
+#define MAF_PlanningControlRequest_USE_SHM true
+
+#define MAF_IMPlanningControlRequest_DATA_TYPE maf_system_manager::ModuleControlCmdRequest
+#define MAF_IMPlanningControlRequest_MFR_TYPE \
+    mmessage::system_manager_mfrmsgs::MFRMessageModuleControlCmdRequest
+#define MAF_IMPlanningControlRequest_TOPIC_PUB_TAG "pub_implanning_cmd_request"
+#define MAF_IMPlanningControlRequest_TOPIC "/lpnc/system_manager/planning/control_cmd_request"
+#define MAF_IMPlanningControlRequest_QUEUE_SIZE 20
+#define MAF_IMPlanningControlRequest_BLOCK_SIZE 10240
+#define MAF_IMPlanningControlRequest_THREAD_TAG "mff_main_sub"
+#define MAF_IMPlanningControlRequest_USE_SHM true
+
+#define MAF_WorldModelControlRequest_DATA_TYPE maf_system_manager::ModuleControlCmdRequest
+#define MAF_WorldModelControlRequest_MFR_TYPE \
+    mmessage::system_manager_mfrmsgs::MFRMessageModuleControlCmdRequest
+#define MAF_WorldModelControlRequest_TOPIC_PUB_TAG "pub_worldmodel_cmd_request"
+#define MAF_WorldModelControlRequest_TOPIC "/system_manager/worldmodel/control_cmd_request/highway"
+#define MAF_WorldModelControlRequest_QUEUE_SIZE 20
+#define MAF_WorldModelControlRequest_BLOCK_SIZE 10240
+#define MAF_WorldModelControlRequest_THREAD_TAG "mff_main_sub"
+#define MAF_WorldModelControlRequest_USE_SHM true
+
+#define MAF_VisionPerceptionControlRequest_DATA_TYPE maf_system_manager::ModuleControlCmdRequest
+#define MAF_VisionPerceptionControlRequest_MFR_TYPE \
+    mmessage::system_manager_mfrmsgs::MFRMessageModuleControlCmdRequest
+#define MAF_VisionPerceptionControlRequest_TOPIC_PUB_TAG "pub_visionperception_cmd_request"
+#define MAF_VisionPerceptionControlRequest_TOPIC \
+    "/system_manager/vision_perception/control_cmd_request"
+#define MAF_VisionPerceptionControlRequest_QUEUE_SIZE 20
+#define MAF_VisionPerceptionControlRequest_BLOCK_SIZE 10240
+#define MAF_VisionPerceptionControlRequest_THREAD_TAG "mff_main_sub"
+#define MAF_VisionPerceptionControlRequest_USE_SHM true
+
+#define MAF_CameraServiceControlRequest_DATA_TYPE maf_system_manager::ModuleControlCmdRequest
+#define MAF_CameraServiceControlRequest_MFR_TYPE     mmessage::system_manager_mfrmsgs::MFRMessageModuleControlCmdRequest
+#define MAF_CameraServiceControlRequest_TOPIC_PUB_TAG "pub_camera_service_cmd_request"
+#define MAF_CameraServiceControlRequest_TOPIC     "/system_manager/camera_service/control_cmd_request"
+#define MAF_CameraServiceControlRequest_QUEUE_SIZE 20
+#define MAF_CameraServiceControlRequest_BLOCK_SIZE 10240
+#define MAF_CameraServiceControlRequest_THREAD_TAG "mff_main_sub"
+#define MAF_CameraServiceControlRequest_USE_SHM false
+
+#define MAF_LocalizationControlRequest_DATA_TYPE maf_system_manager::ModuleControlCmdRequest
+#define MAF_LocalizationControlRequest_MFR_TYPE \
+    mmessage::system_manager_mfrmsgs::MFRMessageModuleControlCmdRequest
+#define MAF_LocalizationControlRequest_TOPIC_PUB_TAG "pub_localization_cmd_request"
+#define MAF_LocalizationControlRequest_TOPIC "/mff/localization/control_cmd_request"
+#define MAF_LocalizationControlRequest_QUEUE_SIZE 20
+#define MAF_LocalizationControlRequest_BLOCK_SIZE 10240
+#define MAF_LocalizationControlRequest_THREAD_TAG "mff_main_sub"
+#define MAF_LocalizationControlRequest_USE_SHM true
+
+#define MAF_MapManagerControlRequest_DATA_TYPE maf_system_manager::ModuleControlCmdRequest
+#define MAF_MapManagerControlRequest_MFR_TYPE \
+    mmessage::system_manager_mfrmsgs::MFRMessageModuleControlCmdRequest
+#define MAF_MapManagerControlRequest_TOPIC_PUB_TAG "pub_mapmanager_cmd_request"
+#define MAF_MapManagerControlRequest_TOPIC "/system_manager/map_manager/control_cmd_request"
+#define MAF_MapManagerControlRequest_QUEUE_SIZE 20
+#define MAF_MapManagerControlRequest_BLOCK_SIZE 10240
+#define MAF_MapManagerControlRequest_THREAD_TAG "mff_main_sub"
+#define MAF_MapManagerControlRequest_USE_SHM true
+
+#define MAF_ParkingMappingControlRequest_DATA_TYPE maf_system_manager::ModuleControlCmdRequest
+#define MAF_ParkingMappingControlRequest_MFR_TYPE \
+    mmessage::system_manager_mfrmsgs::MFRMessageModuleControlCmdRequest
+#define MAF_ParkingMappingControlRequest_TOPIC_PUB_TAG "pub_parking_mapping_cmd_request"
+#define MAF_ParkingMappingControlRequest_TOPIC "/parking/system_manager/mapping/request"
+#define MAF_ParkingMappingControlRequest_QUEUE_SIZE 20
+#define MAF_ParkingMappingControlRequest_BLOCK_SIZE 10240
+#define MAF_ParkingMappingControlRequest_THREAD_TAG "mff_main_sub"
+#define MAF_ParkingMappingControlRequest_USE_SHM true
+
+#define MAF_ParkingWorldModelControlRequest_DATA_TYPE maf_system_manager::ModuleControlCmdRequest
+#define MAF_ParkingWorldModelControlRequest_MFR_TYPE \
+    mmessage::system_manager_mfrmsgs::MFRMessageModuleControlCmdRequest
+#define MAF_ParkingWorldModelControlRequest_TOPIC_PUB_TAG "pub_parking_worldmodel_cmd_request"
+#define MAF_ParkingWorldModelControlRequest_TOPIC \
+    "/system_manager/worldmodel/control_cmd_request/parking"
+#define MAF_ParkingWorldModelControlRequest_QUEUE_SIZE 20
+#define MAF_ParkingWorldModelControlRequest_BLOCK_SIZE 10240
+#define MAF_ParkingWorldModelControlRequest_THREAD_TAG "mff_main_sub"
+#define MAF_ParkingWorldModelControlRequest_USE_SHM true
+
+#define MAF_ParkingFusionControlRequest_DATA_TYPE maf_system_manager::ModuleControlCmdRequest
+#define MAF_ParkingFusionControlRequest_MFR_TYPE \
+    mmessage::system_manager_mfrmsgs::MFRMessageModuleControlCmdRequest
+#define MAF_ParkingFusionControlRequest_TOPIC_PUB_TAG "pub_parking_fusion_cmd_request"
+#define MAF_ParkingFusionControlRequest_TOPIC \
+    "/system_manager/parking_environment_fusion/control_cmd_request"
+#define MAF_ParkingFusionControlRequest_QUEUE_SIZE 20
+#define MAF_ParkingFusionControlRequest_BLOCK_SIZE 10240
+#define MAF_ParkingFusionControlRequest_THREAD_TAG "mff_main_sub"
+#define MAF_ParkingFusionControlRequest_USE_SHM true
+
+#define MAF_ACEControlRequest_DATA_TYPE maf_system_manager::ModuleControlCmdRequest
+#define MAF_ACEControlRequest_MFR_TYPE \
+    mmessage::system_manager_mfrmsgs::MFRMessageModuleControlCmdRequest
+#define MAF_ACEControlRequest_TOPIC_PUB_TAG "pub_ace_cmd_request"
+#define MAF_ACEControlRequest_TOPIC "/mff/ace/control_cmd_request"
+#define MAF_ACEControlRequest_QUEUE_SIZE 20
+#define MAF_ACEControlRequest_BLOCK_SIZE 10240
+#define MAF_ACEControlRequest_THREAD_TAG "mff_main_sub"
+#define MAF_ACEControlRequest_USE_SHM true
+
+#define MAF_RoutingRequestOutput_DATA_TYPE maf_framework_status::RoutingRequest
+#define MAF_RoutingRequestOutput_MFR_TYPE \
+    mmessage::framework_status_mfrmsgs::MFRMessageRoutingRequest
+#define MAF_RoutingRequestOutput_TOPIC_PUB_TAG "pub_routing_request_output"
+#define MAF_RoutingRequestOutput_TOPIC "/system_manager/routing/request"
+#define MAF_RoutingRequestOutput_QUEUE_SIZE 20
+#define MAF_RoutingRequestOutput_BLOCK_SIZE 10240
+#define MAF_RoutingRequestOutput_THREAD_TAG "mff_main_sub"
+#define MAF_RoutingRequestOutput_USE_SHM true
+
+#define MAF_MFFLDPPlanningRequest_DATA_TYPE maf_std::Header
+#define MAF_MFFLDPPlanningRequest_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MAF_MFFLDPPlanningRequest_TOPIC_PUB_TAG "pub_mff_ldp_planning_request"
+#define MAF_MFFLDPPlanningRequest_TOPIC "/mff/ldp_planning/request"
+#define MAF_MFFLDPPlanningRequest_QUEUE_SIZE 20
+#define MAF_MFFLDPPlanningRequest_BLOCK_SIZE 10240
+#define MAF_MFFLDPPlanningRequest_THREAD_TAG "mff_main_sub"
+#define MAF_MFFLDPPlanningRequest_USE_SHM true
+
+#define MAF_MFFSSRLARequest_DATA_TYPE maf_std::Header
+#define MAF_MFFSSRLARequest_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MAF_MFFSSRLARequest_TOPIC_PUB_TAG "pub_mff_ldp_planning_request"
+#define MAF_MFFSSRLARequest_TOPIC "/mff/ssrla/request"
+#define MAF_MFFSSRLARequest_QUEUE_SIZE 20
+#define MAF_MFFSSRLARequest_BLOCK_SIZE 10240
+#define MAF_MFFSSRLARequest_THREAD_TAG "mff_main_sub"
+#define MAF_MFFSSRLARequest_USE_SHM true
+
+
+#define MAF_HNPHdmapDdldSwitchCmdRequest_DATA_TYPE maf_system_manager::HdmapDdldSwitchCmdRequest
+#define MAF_HNPHdmapDdldSwitchCmdRequest_MFR_TYPE     mmessage::system_manager_mfrmsgs::MFRMessageHdmapDdldSwitchCmdRequest
+#define MAF_HNPHdmapDdldSwitchCmdRequest_TOPIC_PUB_TAG "pub_hdmap_ddld_switch_cmd_request"  // todo,add tag
+#define MAF_HNPHdmapDdldSwitchCmdRequest_TOPIC "/mff/hnp_planning/hdmap_ddld_switch/request"
+#define MAF_HNPHdmapDdldSwitchCmdRequest_QUEUE_SIZE 20
+#define MAF_HNPHdmapDdldSwitchCmdRequest_BLOCK_SIZE 10240
+#define MAF_HNPHdmapDdldSwitchCmdRequest_THREAD_TAG "mff_main_sub"
+#define MAF_HNPHdmapDdldSwitchCmdRequest_USE_SHM true
+
+#define MAF_HNPHdmapDdldSwitchCmdResponse_DATA_TYPE maf_system_manager::HdmapDdldSwitchCmdResponse
+#define MAF_HNPHdmapDdldSwitchCmdResponse_MFR_TYPE     mmessage::system_manager_mfrmsgs::MFRMessageHdmapDdldSwitchCmdResponse
+#define MAF_HNPHdmapDdldSwitchCmdResponse_TOPIC_SUB_TAG "sub_hdmap_ddld_switch_cmd_response"  // todo,add tag
+#define MAF_HNPHdmapDdldSwitchCmdResponse_TOPIC "/mff/hnp_planning/hdmap_ddld_switch/response"
+#define MAF_HNPHdmapDdldSwitchCmdResponse_QUEUE_SIZE 20
+#define MAF_HNPHdmapDdldSwitchCmdResponse_BLOCK_SIZE 10240
+#define MAF_HNPHdmapDdldSwitchCmdResponse_THREAD_TAG "mff_main_sub"
+#define MAF_HNPHdmapDdldSwitchCmdResponse_USE_SHM true
+
+#define MAF_UNPHdmapDdldSwitchCmdRequest_DATA_TYPE maf_system_manager::HdmapDdldSwitchCmdRequest
+#define MAF_UNPHdmapDdldSwitchCmdRequest_MFR_TYPE     mmessage::system_manager_mfrmsgs::MFRMessageHdmapDdldSwitchCmdRequest
+#define MAF_UNPHdmapDdldSwitchCmdRequest_TOPIC_PUB_TAG "pub_unp_hdmap_ddld_switch_cmd_request"
+#define MAF_UNPHdmapDdldSwitchCmdRequest_TOPIC "/mff/unp_planning/hdmap_ddld_switch/request"
+#define MAF_UNPHdmapDdldSwitchCmdRequest_QUEUE_SIZE 20
+#define MAF_UNPHdmapDdldSwitchCmdRequest_BLOCK_SIZE 10240
+#define MAF_UNPHdmapDdldSwitchCmdRequest_THREAD_TAG "mff_main_sub"
+#define MAF_UNPHdmapDdldSwitchCmdRequest_USE_SHM true
+
+#define MAF_UNPHdmapDdldSwitchCmdResponse_DATA_TYPE maf_system_manager::HdmapDdldSwitchCmdResponse
+#define MAF_UNPHdmapDdldSwitchCmdResponse_MFR_TYPE     mmessage::system_manager_mfrmsgs::MFRMessageHdmapDdldSwitchCmdResponse
+#define MAF_UNPHdmapDdldSwitchCmdResponse_TOPIC_SUB_TAG "sub_unp_hdmap_ddld_switch_cmd_response"
+#define MAF_UNPHdmapDdldSwitchCmdResponse_TOPIC "/mff/unp_planning/hdmap_ddld_switch/response"
+#define MAF_UNPHdmapDdldSwitchCmdResponse_QUEUE_SIZE 20
+#define MAF_UNPHdmapDdldSwitchCmdResponse_BLOCK_SIZE 10240
+#define MAF_UNPHdmapDdldSwitchCmdResponse_THREAD_TAG "mff_main_sub"
+#define MAF_UNPHdmapDdldSwitchCmdResponse_USE_SHM true
+
+// todo: to be deleted
+#define MAF_MFFPlanningRequest_DATA_TYPE maf_std::Header
+#define MAF_MFFPlanningRequest_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MAF_MFFPlanningRequest_TOPIC_PUB_TAG "pub_mff_planning_request"
+#define MAF_MFFPlanningRequest_TOPIC "/mff/planning/request"
+#define MAF_MFFPlanningRequest_QUEUE_SIZE 20
+#define MAF_MFFPlanningRequest_BLOCK_SIZE 10240
+#define MAF_MFFPlanningRequest_THREAD_TAG "mff_main_sub"
+#define MAF_MFFPlanningRequest_USE_SHM true
+
+#define MAF_MFFControllerRequest_DATA_TYPE maf_std::Header
+#define MAF_MFFControllerRequest_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MAF_MFFControllerRequest_TOPIC_PUB_TAG "pub_mff_controller_request"
+#define MAF_MFFControllerRequest_TOPIC "/mff/controller/request"
+#define MAF_MFFControllerRequest_QUEUE_SIZE 20
+#define MAF_MFFControllerRequest_BLOCK_SIZE 10240
+#define MAF_MFFControllerRequest_THREAD_TAG "mff_main_sub"
+#define MAF_MFFControllerRequest_USE_SHM true
+
+// todo: to be deleted
+#define MAF_PlanningMFFResponse_DATA_TYPE maf_std::Header
+#define MAF_PlanningMFFResponse_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MAF_PlanningMFFResponse_TOPIC_PUB_TAG "pub_planning_mff_response"
+#define MAF_PlanningMFFResponse_TOPIC "/planning/mff/response"
+#define MAF_PlanningMFFResponse_QUEUE_SIZE 20
+#define MAF_PlanningMFFResponse_BLOCK_SIZE 10240
+#define MAF_PlanningMFFResponse_THREAD_TAG "mff_main_sub"
+#define MAF_PlanningMFFResponse_USE_SHM true
+
+#define MAF_MFFVehicleServiceRequest_DATA_TYPE maf_std::Header
+#define MAF_MFFVehicleServiceRequest_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MAF_MFFVehicleServiceRequest_TOPIC_PUB_TAG "pub_mff_vehicleservice_request"
+#define MAF_MFFVehicleServiceRequest_TOPIC "/mff/vehicle_service/request"
+#define MAF_MFFVehicleServiceRequest_QUEUE_SIZE 20
+#define MAF_MFFVehicleServiceRequest_BLOCK_SIZE 10240
+#define MAF_MFFVehicleServiceRequest_THREAD_TAG "mff_main_sub"
+#define MAF_MFFVehicleServiceRequest_USE_SHM true
+
+// todo: to be deleted
+#define MAF_HighwaySystemManagerInfo_DATA_TYPE maf_std::Header
+#define MAF_HighwaySystemManagerInfo_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MAF_HighwaySystemManagerInfo_TOPIC_PUB_TAG "pub_highway_systemmanager_info"
+#define MAF_HighwaySystemManagerInfo_TOPIC "/system_manager/info/highway"
+#define MAF_HighwaySystemManagerInfo_QUEUE_SIZE 20
+#define MAF_HighwaySystemManagerInfo_BLOCK_SIZE 10240
+#define MAF_HighwaySystemManagerInfo_THREAD_TAG "mff_main_sub"
+#define MAF_HighwaySystemManagerInfo_USE_SHM true
+
+#define MAF_ParkingSystemManagerInfo_DATA_TYPE maf_std::Header
+#define MAF_ParkingSystemManagerInfo_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MAF_ParkingSystemManagerInfo_TOPIC_PUB_TAG "pub_parking_systemmanager_info"
+#define MAF_ParkingSystemManagerInfo_TOPIC "/system_manager/info/parking"
+#define MAF_ParkingSystemManagerInfo_QUEUE_SIZE 20
+#define MAF_ParkingSystemManagerInfo_BLOCK_SIZE 10240
+#define MAF_ParkingSystemManagerInfo_THREAD_TAG "mff_main_sub"
+#define MAF_ParkingSystemManagerInfo_USE_SHM true
+
+// todo: to be deleted
+#define MAF_MFFInfo_DATA_TYPE maf_std::Header
+#define MAF_MFFInfo_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MAF_MFFInfo_TOPIC_PUB_TAG "pub_mff_info"
+#define MAF_MFFInfo_TOPIC "/mff/info"
+#define MAF_MFFInfo_QUEUE_SIZE 20
+#define MAF_MFFInfo_BLOCK_SIZE 1024U * 256U
+#define MAF_MFFInfo_THREAD_TAG "mff_main_sub"
+#define MAF_MFFInfo_USE_SHM true
+
+
+#define MAF_MFFInfoV2_DATA_TYPE maf_std::Header
+#define MAF_MFFInfoV2_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MAF_MFFInfoV2_TOPIC_PUB_TAG "pub_mff_info_v2"
+#define MAF_MFFInfoV2_TOPIC "/mff/info/v2"
+#define MAF_MFFInfoV2_QUEUE_SIZE 20
+#define MAF_MFFInfoV2_BLOCK_SIZE 10240
+#define MAF_MFFInfoV2_THREAD_TAG "mff_main_sub"
+#define MAF_MFFInfoV2_USE_SHM true
+
+#define MAF_OptionalSlot_DATA_TYPE maf_perception_interface::FusionParkingSlotResult
+#define MAF_OptionalSlot_MFR_TYPE mmessage::perception_interface_mfrmsgs::MFRMessageFusionParkingSlotResult
+#define MAF_OptionalSlot_TOPIC_PUB_TAG "pub_optional_slot"
+#define MAF_OptionalSlot_TOPIC "/mff/parking_fusion/self_selected_parking_slot"
+#define MAF_OptionalSlot_QUEUE_SIZE 20
+#define MAF_OptionalSlot_BLOCK_SIZE 10240
+#define MAF_OptionalSlot_THREAD_TAG "mff_main_sub"
+#define MAF_OptionalSlot_USE_SHM false
+
+#define MAF_CFDIInfo_DATA_TYPE maf_std::Header
+#define MAF_CFDIInfo_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MAF_CFDIInfo_TOPIC_PUB_TAG "pub_cfdi_info"
+#define MAF_CFDIInfo_TOPIC "/mff/cfdi/info"
+#define MAF_CFDIInfo_QUEUE_SIZE 20
+#define MAF_CFDIInfo_BLOCK_SIZE 10240
+#define MAF_CFDIInfo_THREAD_TAG "mff_main_sub"
+#define MAF_CFDIInfo_USE_SHM true
+
+#define MAF_CFDIFDRSTATUS_DATA_TYPE maf_std::Header
+#define MAF_CFDIFDRSTATUS_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MAF_CFDIFDRSTATUS_TOPIC_PUB_TAG "pub_cfdi_fdr_status"
+#define MAF_CFDIFDRSTATUS_TOPIC "/cfdi/fdr_status"
+#define MAF_CFDIFDRSTATUS_QUEUE_SIZE 20
+#define MAF_CFDIFDRSTATUS_BLOCK_SIZE 10240
+#define MAF_CFDIFDRSTATUS_THREAD_TAG "mff_main_sub"
+#define MAF_CFDIFDRSTATUS_USE_SHM true
+
+#define MAF_CFDIFCLSTATUS_DATA_TYPE maf_std::Header
+#define MAF_CFDIFCLSTATUS_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MAF_CFDIFCLSTATUS_TOPIC_PUB_TAG "pub_cfdi_fcl_status"
+#define MAF_CFDIFCLSTATUS_TOPIC "/cfdi/fcl_status"
+#define MAF_CFDIFCLSTATUS_QUEUE_SIZE 20
+#define MAF_CFDIFCLSTATUS_BLOCK_SIZE 10240
+#define MAF_CFDIFCLSTATUS_THREAD_TAG "mff_main_sub"
+#define MAF_CFDIFCLSTATUS_USE_SHM true
+
+#define MAF_DMZRECORDERSTATUS_DATA_TYPE maf_std::Header
+#define MAF_DMZRECORDERSTATUS_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MAF_DMZRECORDERSTATUS_TOPIC_PUB_TAG "pub_dmz_recorder_status"
+#define MAF_DMZRECORDERSTATUS_TOPIC "/dmz/recorder_status"
+#define MAF_DMZRECORDERSTATUS_QUEUE_SIZE 20
+#define MAF_DMZRECORDERSTATUS_BLOCK_SIZE 10240
+#define MAF_DMZRECORDERSTATUS_THREAD_TAG "mff_main_sub"
+#define MAF_DMZRECORDERSTATUS_USE_SHM true
+
+#define MAF_DMZFCLSTATUS_DATA_TYPE maf_std::Header
+#define MAF_DMZFCLSTATUS_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MAF_DMZFCLSTATUS_TOPIC_PUB_TAG "pub_dmz_fcl_status"
+#define MAF_DMZFCLSTATUS_TOPIC "/dmz/fcl_status"
+#define MAF_DMZFCLSTATUS_QUEUE_SIZE 20
+#define MAF_DMZFCLSTATUS_BLOCK_SIZE 10240
+#define MAF_DMZFCLSTATUS_THREAD_TAG "mff_main_sub"
+#define MAF_DMZFCLSTATUS_USE_SHM true
+
+#define IM_MFFInfo_DATA_TYPE maf_std::Header
+#define IM_MFFInfo_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define IM_MFFInfo_TOPIC_PUB_TAG "pub_imff_info"
+#define IM_MFFInfo_TOPIC "/imff/filter/info"
+#define IM_MFFInfo_QUEUE_SIZE 20
+#define IM_MFFInfo_BLOCK_SIZE 10240
+#define IM_MFFInfo_THREAD_TAG "mff_main_sub"
+#define IM_MFFInfo_USE_SHM true
+
+#define MAF_ACERequest_DATA_TYPE maf_system_manager::SysAceRequest
+#define MAF_ACERequest_MFR_TYPE mmessage::system_manager_mfrmsgs::MFRMessageSysAceRequest
+#define MAF_ACERequest_TOPIC_PUB_TAG "pub_aftersales_ac_request"
+#define MAF_ACERequest_TOPIC "/mff/ace/calibration_request"
+#define MAF_ACERequest_QUEUE_SIZE 20
+#define MAF_ACERequest_BLOCK_SIZE 10240
+#define MAF_ACERequest_THREAD_TAG "mff_main_sub"
+#define MAF_ACERequest_USE_SHM true
+
+#define MAF_NavigationInfo_DATA_TYPE maf_std::Header
+#define MAF_NavigationInfo_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MAF_NavigationInfo_TOPIC_PUB_TAG "pub_navigation_info"
+#define MAF_NavigationInfo_TOPIC "/navigation/info/json"
+#define MAF_NavigationInfo_QUEUE_SIZE 20
+#define MAF_NavigationInfo_BLOCK_SIZE 10240
+#define MAF_NavigationInfo_THREAD_TAG "mff_main_sub"
+#define MAF_NavigationInfo_USE_SHM true
+
+#define MAF_NavigationTBTInfo_DATA_TYPE maf_tbt_lite::NavigationInfo
+#define MAF_NavigationTBTInfo_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MAF_NavigationTBTInfo_TOPIC_PUB_TAG "pub_navigation_tbt_info"
+#define MAF_NavigationTBTInfo_TOPIC "/navigation/info/beta"
+#define MAF_NavigationTBTInfo_QUEUE_SIZE 20
+#define MAF_NavigationTBTInfo_BLOCK_SIZE 10240
+#define MAF_NavigationTBTInfo_THREAD_TAG "mff_main_sub"
+#define MAF_NavigationTBTInfo_USE_SHM false
+
+#define MAF_NavigationTBTInfoOvrd_DATA_TYPE maf_tbt::NavigationInfo
+#define MAF_NavigationTBTInfoOvrd_MFR_TYPE mmessage::tbt_mfrmsgs::MFRMessageNavigationInfo
+#define MAF_NavigationTBTInfoOvrd_TOPIC_PUB_TAG "pub_navigation_tbt_info"
+#define MAF_NavigationTBTInfoOvrd_TOPIC "/navigation/tbt_info"
+#define MAF_NavigationTBTInfoOvrd_QUEUE_SIZE 20
+#define MAF_NavigationTBTInfoOvrd_BLOCK_SIZE 10240
+#define MAF_NavigationTBTInfoOvrd_THREAD_TAG "mff_main_sub"
+#define MAF_NavigationTBTInfoOvrd_USE_SHM false
+
+#define MAF_WLCReport_DATA_TYPE maf_endpoint::WirelessChargerReport
+#define MAF_WLCReport_MFR_TYPE mmessage::endpoint_mfrmsgs::MFRMessageWirelessChargerReport
+#define MAF_WLCReport_TOPIC_PUB_TAG "pub_wlc_report"
+#define MAF_WLCReport_TOPIC_SUB_TAG "sub_wlc_report"
+#define MAF_WLCReport_TOPIC "/vehicle/wireless_charger_report"
+#define MAF_WLCReport_QUEUE_SIZE 20
+#define MAF_WLCReport_BLOCK_SIZE 10240
+#define MAF_WLCReport_THREAD_TAG "mff_main_sub"
+#define MAF_WLCReport_USE_SHM true
+
+#define MAF_LocalizationParkingInitRequest_DATA_TYPE maf_system_manager::ModuleControlCmdRequest
+#define MAF_LocalizationParkingInitRequest_MFR_TYPE \
+    mmessage::system_manager_mfrmsgs::MFRMessageModuleControlCmdRequest
+#define MAF_LocalizationParkingInitRequest_TOPIC_PUB_TAG "pub_localization_parking_init_request"
+#define MAF_LocalizationParkingInitRequest_TOPIC "/mff/localization/parking_init_request"
+#define MAF_LocalizationParkingInitRequest_QUEUE_SIZE 20
+#define MAF_LocalizationParkingInitRequest_BLOCK_SIZE 10240
+#define MAF_LocalizationParkingInitRequest_THREAD_TAG "mff_main_sub"
+#define MAF_LocalizationParkingInitRequest_USE_SHM true
+
+#define MAF_LocalizationParkingInitResponse_DATA_TYPE maf_system_manager::ModuleControlCmdResponse
+#define MAF_LocalizationParkingInitResponse_MFR_TYPE \
+    mmessage::system_manager_mfrmsgs::MFRMessageModuleControlCmdResponse
+#define MAF_LocalizationParkingInitResponse_TOPIC_SUB_TAG "sub_localization_parking_init_response"
+#define MAF_LocalizationParkingInitResponse_TOPIC "/mff/localization/parking_init_response"
+#define MAF_LocalizationParkingInitResponse_QUEUE_SIZE 20
+#define MAF_LocalizationParkingInitResponse_BLOCK_SIZE 10240
+#define MAF_LocalizationParkingInitResponse_THREAD_TAG "mff_main_sub"
+#define MAF_LocalizationParkingInitResponse_USE_SHM true
+
+#define MFF_MVIZ_LPNPMap_DATA_TYPE maf_std::Header
+#define MFF_MVIZ_LPNPMap_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MFF_MVIZ_LPNPMap_TOPIC_PUB_TAG "pub_mff_mviz_lpnp_map"
+#define MFF_MVIZ_LPNPMap_TOPIC "/mff/mviz/LPNPMap"
+#define MFF_MVIZ_LPNPMap_QUEUE_SIZE 20
+#define MFF_MVIZ_LPNPMap_BLOCK_SIZE 10240
+#define MFF_MVIZ_LPNPMap_THREAD_TAG "mff_main_sub"
+#define MFF_MVIZ_LPNPMap_USE_SHM true
+
+
+#define MAF_LPNPMappingControlRequest_DATA_TYPE maf_system_manager::ModuleControlCmdRequest
+#define MAF_LPNPMappingControlRequest_MFR_TYPE \
+    mmessage::system_manager_mfrmsgs::MFRMessageModuleControlCmdRequest
+#define MAF_LPNPMappingControlRequest_TOPIC_PUB_TAG "pub_lpnp_mapping_cmd_request"
+#define MAF_LPNPMappingControlRequest_TOPIC "/mff/lpnpmapping/control_cmd_request"
+#define MAF_LPNPMappingControlRequest_QUEUE_SIZE 20
+#define MAF_LPNPMappingControlRequest_BLOCK_SIZE 10240
+#define MAF_LPNPMappingControlRequest_THREAD_TAG "mff_main_sub"
+#define MAF_LPNPMappingControlRequest_USE_SHM true
+
+#define MAF_LPNPMappingRequest_DATA_TYPE maf_system_manager::SysLPNPMappingRequest
+#define MAF_LPNPMappingRequest_MFR_TYPE \
+    mmessage::system_manager_mfrmsgs::MFRMessageSysLPNPMappingRequest
+#define MAF_LPNPMappingRequest_TOPIC_PUB_TAG "pub_lpnp_mapping_request"
+#define MAF_LPNPMappingRequest_TOPIC "/mff/lpnpmapping/request"
+#define MAF_LPNPMappingRequest_QUEUE_SIZE 20
+#define MAF_LPNPMappingRequest_BLOCK_SIZE 10240
+#define MAF_LPNPMappingRequest_THREAD_TAG "mff_main_sub"
+#define MAF_LPNPMappingRequest_USE_SHM true
+
+#define MAF_ParkingLocRequest_DATA_TYPE maf_system_manager::SysLPNPMapSwitchRequest
+#define MAF_ParkingLocRequest_MFR_TYPE mmessage::system_manager_mfrmsgs::MFRMessageSysLPNPMapSwitchRequest
+#define MAF_ParkingLocRequest_TOPIC_PUB_TAG "pub_parking_loc_request"
+#define MAF_ParkingLocRequest_TOPIC "/mff/localization/map_switch_request"
+#define MAF_ParkingLocRequest_QUEUE_SIZE 20
+#define MAF_ParkingLocRequest_BLOCK_SIZE 10240
+#define MAF_ParkingLocRequest_THREAD_TAG "mff_main_sub"
+#define MAF_ParkingLocRequest_USE_SHM true
+
+#define MAF_MapProviderParkingRequest_DATA_TYPE maf_system_manager::SysMapProviderParkingRequest
+#define MAF_MapProviderParkingRequest_MFR_TYPE \
+    mmessage::system_manager_mfrmsgs::MFRMessageSysMapProviderParkingRequest
+#define MAF_MapProviderParkingRequest_TOPIC_PUB_TAG "pub_map_provider_parking_request"
+#define MAF_MapProviderParkingRequest_TOPIC "/mff/map_provider/parking_request"
+#define MAF_MapProviderParkingRequest_QUEUE_SIZE 20
+#define MAF_MapProviderParkingRequest_BLOCK_SIZE 10240
+#define MAF_MapProviderParkingRequest_THREAD_TAG "mff_main_sub"
+#define MAF_MapProviderParkingRequest_USE_SHM true
+
+#define MAF_MapProviderPNPRoutingRequest_DATA_TYPE maf_pnp::RoutingRequest
+#define MAF_MapProviderPNPRoutingRequest_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MAF_MapProviderPNPRoutingRequest_TOPIC_PUB_TAG "pub_pnp_routing_request"
+#define MAF_MapProviderPNPRoutingRequest_TOPIC "/mff/map_provider_pnp/routing_request"
+#define MAF_MapProviderPNPRoutingRequest_QUEUE_SIZE 20
+#define MAF_MapProviderPNPRoutingRequest_BLOCK_SIZE 10240
+#define MAF_MapProviderPNPRoutingRequest_THREAD_TAG "mff_main_pub"
+#define MAF_MapProviderPNPRoutingRequest_USE_SHM false
+
+#define MAF_MapProviderPNPRoutingResponse_DATA_TYPE maf_pnp::PNPRoutingResponse
+#define MAF_MapProviderPNPRoutingResponse_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MAF_MapProviderPNPRoutingResponse_TOPIC_SUB_TAG "sub_pnp_routing_response"
+#define MAF_MapProviderPNPRoutingResponse_TOPIC "/mff/map_provider/pnp_parking_routing_response"
+#define MAF_MapProviderPNPRoutingResponse_QUEUE_SIZE 20
+#define MAF_MapProviderPNPRoutingResponse_BLOCK_SIZE 10240
+#define MAF_MapProviderPNPRoutingResponse_THREAD_TAG "mff_main_sub"
+#define MAF_MapProviderPNPRoutingResponse_USE_SHM false
+
+#define MAF_ParkingFusionSaveEnvInfoResponse_DATA_TYPE maf_std::Header
+#define MAF_ParkingFusionSaveEnvInfoResponse_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MAF_ParkingFusionSaveEnvInfoResponse_TOPIC_SUB_TAG "sub_parking_fusion_save_env_info_response"
+#define MAF_ParkingFusionSaveEnvInfoResponse_TOPIC_PUB_TAG "pub_parking_fusion_save_env_info_response"
+#define MAF_ParkingFusionSaveEnvInfoResponse_TOPIC "/mff/parking_fusion/save_env_info/response"
+#define MAF_ParkingFusionSaveEnvInfoResponse_QUEUE_SIZE 20
+#define MAF_ParkingFusionSaveEnvInfoResponse_BLOCK_SIZE 10240
+#define MAF_ParkingFusionSaveEnvInfoResponse_THREAD_TAG "mff_main_sub"
+#define MAF_ParkingFusionSaveEnvInfoResponse_USE_SHM true
+
+#define MAF_ParkingFusionResetEnvInfoRequest_DATA_TYPE maf_std::Header
+#define MAF_ParkingFusionResetEnvInfoRequest_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MAF_ParkingFusionResetEnvInfoRequest_TOPIC_PUB_TAG "pub_parking_fusion_reset_request"
+#define MAF_ParkingFusionResetEnvInfoRequest_TOPIC "/mff/parking_fusion/reset/request"
+#define MAF_ParkingFusionResetEnvInfoRequest_QUEUE_SIZE 20
+#define MAF_ParkingFusionResetEnvInfoRequest_BLOCK_SIZE 10240
+#define MAF_ParkingFusionResetEnvInfoRequest_THREAD_TAG "mff_main_sub"
+#define MAF_ParkingFusionResetEnvInfoRequest_USE_SHM true
+
+#define MAF_ParkingFusionSelfSelectedParkingSlot_DATA_TYPE maf_perception_interface::FusionParkingSlotResult
+#define MAF_ParkingFusionSelfSelectedParkingSlot_MFR_TYPE mmessage::perception_interface_mfrmsgs::MFRMessageFusionParkingSlotResult
+#define MAF_ParkingFusionSelfSelectedParkingSlot_TOPIC_PUB_TAG "pub_parking_fusion_self_selected_parking_slot"
+#define MAF_ParkingFusionSelfSelectedParkingSlot_TOPIC "/mff/parking_fusion/self_selected_parking_slot"
+#define MAF_ParkingFusionSelfSelectedParkingSlot_QUEUE_SIZE 20
+#define MAF_ParkingFusionSelfSelectedParkingSlot_BLOCK_SIZE 10240
+#define MAF_ParkingFusionSelfSelectedParkingSlot_THREAD_TAG "mff_main_sub"
+#define MAF_ParkingFusionSelfSelectedParkingSlot_USE_SHM true
+
+#define MAF_ParkingFusionEventRequest_DATA_TYPE maf_std::Header
+#define MAF_ParkingFusionEventRequest_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MAF_ParkingFusionEventRequest_TOPIC_PUB_TAG "pub_parking_fusion_locked_slot_request"
+#define MAF_ParkingFusionEventRequest_TOPIC "/mff/parking_fusion/locked_slot_manual_set/request"
+#define MAF_ParkingFusionEventRequest_QUEUE_SIZE 20
+#define MAF_ParkingFusionEventRequest_BLOCK_SIZE 10240
+#define MAF_ParkingFusionEventRequest_THREAD_TAG "mff_main_sub"
+#define MAF_ParkingFusionEventRequest_USE_SHM true
+
+#define MAF_ParkingFusionResetEnvInfoResponse_DATA_TYPE maf_std::Header
+#define MAF_ParkingFusionResetEnvInfoResponse_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MAF_ParkingFusionResetEnvInfoResponse_TOPIC_SUB_TAG "sub_parking_fusion_reset_response"
+#define MAF_ParkingFusionResetEnvInfoResponse_TOPIC_PUB_TAG "pub_parking_fusion_reset_response"
+#define MAF_ParkingFusionResetEnvInfoResponse_TOPIC "/mff/parking_fusion/reset/response"
+#define MAF_ParkingFusionResetEnvInfoResponse_QUEUE_SIZE 20
+#define MAF_ParkingFusionResetEnvInfoResponse_BLOCK_SIZE 10240
+#define MAF_ParkingFusionResetEnvInfoResponse_THREAD_TAG "mff_main_sub"
+#define MAF_ParkingFusionResetEnvInfoResponse_USE_SHM true
+
+#define MAF_ParkingFusionResponse_DATA_TYPE maf_std::Header
+#define MAF_ParkingFusionResponse_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MAF_ParkingFusionResponse_TOPIC_SUB_TAG "sub_parking_fusion_response"
+#define MAF_ParkingFusionResponse_TOPIC "/mff/parking_fusion/response"
+#define MAF_ParkingFusionResponse_QUEUE_SIZE 20
+#define MAF_ParkingFusionResponse_BLOCK_SIZE 10240
+#define MAF_ParkingFusionResponse_THREAD_TAG "mff_main_sub"
+#define MAF_ParkingFusionResponse_USE_SHM true
+
+#define MAF_LPNPMappingReferencePoint_DATA_TYPE maf_mla_localization::MLALocalization
+#define MAF_LPNPMappingReferencePoint_MFR_TYPE \
+    mmessage::mla_localization_mfrmsgs::MFRMessageMLALocalization
+#define MAF_LPNPMappingReferencePoint_TOPIC_PUB_TAG "pub_lpnp_mapping_reference_point"
+#define MAF_LPNPMappingReferencePoint_TOPIC "/mff/lpnpmapping/reference_point"
+#define MAF_LPNPMappingReferencePoint_QUEUE_SIZE 20
+#define MAF_LPNPMappingReferencePoint_BLOCK_SIZE 10240
+#define MAF_LPNPMappingReferencePoint_THREAD_TAG "mff_main_sub"
+#define MAF_LPNPMappingReferencePoint_USE_SHM true
+
+// #define MAF_PnplocImagePerceptionControlRequest_DATA_TYPE
+//     maf_system_manager::ModuleControlCmdRequest
+// #define MAF_PnplocImagePerceptionControlRequest_MFR_TYPE
+//     mmessage::system_manager_mfrmsgs::MFRMessageModuleControlCmdRequest
+// #define MAF_PnplocImagePerceptionControlRequest_TOPIC_PUB_TAG
+//     "pub_pnploc_image_perception_cmd_request"
+// #define MAF_PnplocImagePerceptionControlRequest_TOPIC
+//     "/mff/pnploc_image_perception/control_cmd_request"
+// #define MAF_PnplocImagePerceptionControlRequest_QUEUE_SIZE 20
+// #define MAF_PnplocImagePerceptionControlRequest_BLOCK_SIZE 10240
+// #define MAF_PnplocImagePerceptionControlRequest_THREAD_TAG "mff_main_sub"
+// #define MAF_PnplocImagePerceptionControlRequest_USE_SHM true
+
+#define MAF_SUSPENSION_REPORT_DATA_TYPE maf_std::Header
+#define MAF_SUSPENSION_REPORT_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MAF_SUSPENSION_REPORT_TOPIC_PUB_TAG "pub_suspension_report"
+#define MAF_SUSPENSION_REPORT_TOPIC "/mff/info/SuspensionReport"
+#define MAF_SUSPENSION_REPORT_QUEUE_SIZE 20
+#define MAF_SUSPENSION_REPORT_BLOCK_SIZE 10240
+#define MAF_SUSPENSION_REPORT_THREAD_TAG "mff_main_sub"
+#define MAF_SUSPENSION_REPORT_USE_SHM true
+
+#define MFF_RTE_EGT_DATA_TYPE maf_std::Header
+#define MFF_RTE_EGT_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MFF_RTE_EGT_TOPIC_PUB_TAG "pub_rte_egt"
+#define MFF_RTE_EGT_TOPIC "/mff_rte/lidar_service/egt"
+#define MFF_RTE_EGT_QUEUE_SIZE 20
+#define MFF_RTE_EGT_BLOCK_SIZE 10240
+#define MFF_RTE_EGT_THREAD_TAG "mff_main_sub"
+#define MFF_RTE_EGT_USE_SHM true
+
+#define MFF_Debugger_DATA_TYPE maf_std::Header
+#define MFF_Debugger_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MFF_Debugger_TOPIC_SUB_TAG "sub_mff_debugger"
+#define MFF_Debugger_TOPIC "/mff/debugger"
+#define MFF_Debugger_QUEUE_SIZE 20
+#define MFF_Debugger_BLOCK_SIZE 10240
+#define MFF_Debugger_THREAD_TAG "mff_main_sub"
+#define MFF_Debugger_USE_SHM true
+
+// add for allow hands off button to HMI
+#define MFF_AdaptorSysInfo_DATA_TYPE maf_std::Header
+#define MFF_AdaptorSysInfo_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MFF_AdaptorSysInfo_TOPIC_PUB_TAG "pub_mff_adaptor_system_info"
+#define MFF_AdaptorSysInfo_TOPIC "/mff_adaptor/system_info"
+#define MFF_AdaptorSysInfo_QUEUE_SIZE 20
+#define MFF_AdaptorSysInfo_BLOCK_SIZE 10240
+#define MFF_AdaptorSysInfo_THREAD_TAG "mff_main_sub"
+#define MFF_AdaptorSysInfo_USE_SHM true
+
+#define MAF_ParkingFusionSaveEnvInfoRequest_DATA_TYPE maf_std::Header
+#define MAF_ParkingFusionSaveEnvInfoRequest_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MAF_ParkingFusionSaveEnvInfoRequest_TOPIC_PUB_TAG "pub_parking_fusion_save_env_info_request"
+#define MAF_ParkingFusionSaveEnvInfoRequest_TOPIC "/mff/parking_fusion/save_env_info/request"
+#define MAF_ParkingFusionSaveEnvInfoRequest_QUEUE_SIZE 20
+#define MAF_ParkingFusionSaveEnvInfoRequest_BLOCK_SIZE 10240
+#define MAF_ParkingFusionSaveEnvInfoRequest_THREAD_TAG "mff_main_sub"
+#define MAF_ParkingFusionSaveEnvInfoRequest_USE_SHM true
+
+#define MFF_RTE_AEBMonitor_Internal_DATA_TYPE TMAS::msf_hmi::AEBControlToMFFMonitor
+#define MFF_RTE_AEBMonitor_Internal_MFR_TYPE  mmessage::TMAS_hmi_mfrmsgs::MFRMessageAEBControlToMFFMonitor
+#define MFF_RTE_AEBMonitor_Internal_TOPIC_SUB_TAG "sub_aeb_monitor_internal"
+#define MFF_RTE_AEBMonitor_Internal_TOPIC "/hs_rte/mff_hmi/aeb_monitor/internal"
+#define MFF_RTE_AEBMonitor_Internal_QUEUE_SIZE 20
+#define MFF_RTE_AEBMonitor_Internal_BLOCK_SIZE 10240
+#define MFF_RTE_AEBMonitor_Internal_THREAD_TAG "mff_main_sub"
+#define MFF_RTE_AEBMonitor_Internal_USE_SHM false
+
+//for lpnp
+#define MAF_LPNPMappingControlResponse_DATA_TYPE maf_system_manager::ModuleControlCmdResponse
+#define MAF_LPNPMappingControlResponse_MFR_TYPE     mmessage::system_manager_mfrmsgs::MFRMessageModuleControlCmdResponse
+#define MAF_LPNPMappingControlResponse_TOPIC_SUB_TAG "sub_lpnp_mapping_cmd_response"
+#define MAF_LPNPMappingControlResponse_TOPIC "/mff/lpnpmapping/control_cmd_response"
+#define MAF_LPNPMappingControlResponse_QUEUE_SIZE 20
+#define MAF_LPNPMappingControlResponse_BLOCK_SIZE 10240
+#define MAF_LPNPMappingControlResponse_THREAD_TAG "mff_main_sub"
+#define MAF_LPNPMappingControlResponse_USE_SHM true
+
+#define MAF_LPNPMappingResponse_DATA_TYPE maf_system_manager::SysLPNPMappingResponse
+#define MAF_LPNPMappingResponse_MFR_TYPE     mmessage::system_manager_mfrmsgs::MFRMessageSysLPNPMappingResponse
+#define MAF_LPNPMappingResponse_TOPIC_SUB_TAG "sub_lpnp_mapping_response"
+#define MAF_LPNPMappingResponse_TOPIC "/mff/lpnpmapping/response"
+#define MAF_LPNPMappingResponse_QUEUE_SIZE 20
+#define MAF_LPNPMappingResponse_BLOCK_SIZE 10240
+#define MAF_LPNPMappingResponse_THREAD_TAG "mff_main_sub"
+#define MAF_LPNPMappingResponse_USE_SHM true
+
+#define MAF_LPNPMappingInfo_DATA_TYPE maf_system_manager::LPNPMappingInfo
+#define MAF_LPNPMappingInfo_MFR_TYPE mmessage::system_manager_mfrmsgs::MFRMessageLPNPMappingInfo
+#define MAF_LPNPMappingInfo_TOPIC_SUB_TAG "sub_lpnp_mapping_info"
+#define MAF_LPNPMappingInfo_TOPIC "/lpnpmapping/info"
+#define MAF_LPNPMappingInfo_QUEUE_SIZE 20
+#define MAF_LPNPMappingInfo_BLOCK_SIZE 10240
+#define MAF_LPNPMappingInfo_THREAD_TAG "mff_main_sub"
+#define MAF_LPNPMappingInfo_USE_SHM true
+
+#define MAF_MapProviderParkingResponse_DATA_TYPE maf_system_manager::SysMapProviderParkingResponse
+#define MAF_MapProviderParkingResponse_MFR_TYPE     mmessage::system_manager_mfrmsgs::MFRMessageSysMapProviderParkingResponse
+#define MAF_MapProviderParkingResponse_TOPIC_SUB_TAG "sub_map_provider_parking_response"
+#define MAF_MapProviderParkingResponse_TOPIC "/mff/map_provider/parking_response"
+#define MAF_MapProviderParkingResponse_QUEUE_SIZE 20
+#define MAF_MapProviderParkingResponse_BLOCK_SIZE 10240
+#define MAF_MapProviderParkingResponse_THREAD_TAG "mff_main_sub"
+#define MAF_MapProviderParkingResponse_USE_SHM true
+
+#define MAF_FusionParkingSlotMapping_DATA_TYPE maf_std::Header
+#define MAF_FusionParkingSlotMapping_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MAF_FusionParkingSlotMapping_TOPIC_SUB_TAG "sub_fusion_parking_slot_mapping"
+#define MAF_FusionParkingSlotMapping_TOPIC "/perception/fusion/parking_slot_mapping"
+#define MAF_FusionParkingSlotMapping_QUEUE_SIZE 20
+#define MAF_FusionParkingSlotMapping_BLOCK_SIZE 10240
+#define MAF_FusionParkingSlotMapping_THREAD_TAG "mff_main_sub"
+#define MAF_FusionParkingSlotMapping_USE_SHM true
+
+#define MAF_SensorGnssRtk_DATA_TYPE maf_gps_imu::MLAGnss
+#define MAF_SensorGnssRtk_MFR_TYPE mmessage::gps_imu_mfrmsgs::MFRMessageMLAGnss
+#define MAF_SensorGnssRtk_TOPIC_SUB_TAG "sub_sensor_gnss_rtk"
+#define MAF_SensorGnssRtk_TOPIC "/sensor/gnss_rtk"
+#define MAF_SensorGnssRtk_QUEUE_SIZE 20
+#define MAF_SensorGnssRtk_BLOCK_SIZE 10240
+#define MAF_SensorGnssRtk_THREAD_TAG "mff_main_sub"
+#define MAF_SensorGnssRtk_USE_SHM true
+#define MAF_ParkingFusionRequest_DATA_TYPE maf_std::Header
+#define MAF_ParkingFusionRequest_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MAF_ParkingFusionRequest_TOPIC_PUB_TAG "pub_parking_fusion_request"
+#define MAF_ParkingFusionRequest_TOPIC "/mff/parking_fusion/request"
+#define MAF_ParkingFusionRequest_QUEUE_SIZE 20
+#define MAF_ParkingFusionRequest_BLOCK_SIZE 10240
+#define MAF_ParkingFusionRequest_THREAD_TAG "mff_main_sub"
+#define MAF_ParkingFusionRequest_USE_SHM true
+
+#define MAF_MFFCMSRPlanningRequest_DATA_TYPE maf_std::Header
+#define MAF_MFFCMSRPlanningRequest_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MAF_MFFCMSRPlanningRequest_TOPIC_PUB_TAG "pub_mff_cmsr_planning_request"
+#define MAF_MFFCMSRPlanningRequest_TOPIC "/mff/adas_cmsr/request"
+#define MAF_MFFCMSRPlanningRequest_QUEUE_SIZE 20
+#define MAF_MFFCMSRPlanningRequest_BLOCK_SIZE 10240
+#define MAF_MFFCMSRPlanningRequest_THREAD_TAG "mff_main_sub"
+#define MAF_MFFCMSRPlanningRequest_USE_SHM false
+
+#define MAF_AESRequest_DATA_TYPE maf_std::Header
+#define MAF_AESRequest_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MAF_AESRequest_TOPIC_SUB_TAG "sub_aes_request"
+#define MAF_AESRequest_TOPIC_PUB_TAG "pub_aes_request"
+#define MAF_AESRequest_TOPIC "/mff/planning/aes_request"
+#define MAF_AESRequest_QUEUE_SIZE 20
+#define MAF_AESRequest_BLOCK_SIZE 10240
+#define MAF_AESRequest_THREAD_TAG "mff_main_sub"
+#define MAF_AESRequest_USE_SHM false
+
+#define MAF_MFFVRPPlanningRequest_DATA_TYPE maf_std::Header
+#define MAF_MFFVRPPlanningRequest_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MAF_MFFVRPPlanningRequest_TOPIC_PUB_TAG "pub_mff_vrp_planning_request"
+#define MAF_MFFVRPPlanningRequest_TOPIC "/mff/vrp_planning/request"
+#define MAF_MFFVRPPlanningRequest_QUEUE_SIZE 20
+#define MAF_MFFVRPPlanningRequest_BLOCK_SIZE 10240
+#define MAF_MFFVRPPlanningRequest_THREAD_TAG "mff_main_sub"
+#define MAF_MFFVRPPlanningRequest_USE_SHM false
+
+#define MAF_DisableCameraInferenceRequest_DATA_TYPE maf_std::Header
+#define MAF_DisableCameraInferenceRequest_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MAF_DisableCameraInferenceRequest_TOPIC_PUB_TAG "pub_disable_camera_inference_request"
+#define MAF_DisableCameraInferenceRequest_TOPIC "/mff/vision_perception/disable_camera_inference_request"
+#define MAF_DisableCameraInferenceRequest_QUEUE_SIZE 20
+#define MAF_DisableCameraInferenceRequest_BLOCK_SIZE 10240
+#define MAF_DisableCameraInferenceRequest_THREAD_TAG "mff_main_sub"
+#define MAF_DisableCameraInferenceRequest_USE_SHM false
+
+#define MAF_DisableCameraInferenceResponse_DATA_TYPE maf_std::Header
+#define MAF_DisableCameraInferenceResponse_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MAF_DisableCameraInferenceResponse_TOPIC_SUB_TAG "sub_disable_camera_inference_response"
+#define MAF_DisableCameraInferenceResponse_TOPIC "/mff/vision_perception/disable_camera_inference_response"
+#define MAF_DisableCameraInferenceResponse_QUEUE_SIZE 20
+#define MAF_DisableCameraInferenceResponse_BLOCK_SIZE 10240
+#define MAF_DisableCameraInferenceResponse_THREAD_TAG "mff_main_sub"
+#define MAF_DisableCameraInferenceResponse_USE_SHM false
+
+//pub sentry mode info
+#define MFF_SENTINEL_STATUS_DATA_TYPE maf_std::Header
+#define MFF_SENTINEL_STATUS_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MFF_SENTINEL_STATUS_TOPIC_PUB_TAG "pub_mff_sentinel_status"
+#define MFF_SENTINEL_STATUS_TOPIC "/mff/ssm/sentinel_status"
+#define MFF_SENTINEL_STATUS_QUEUE_SIZE 20
+#define MFF_SENTINEL_STATUS_BLOCK_SIZE 10240
+#define MFF_SENTINEL_STATUS_THREAD_TAG "mff_main_pub"
+#define MFF_SENTINEL_STATUS_USE_SHM true
+
+//suppress camera detection request
+#define MAF_SuppressCameraDetectionRequest_DATA_TYPE maf_std::Header
+#define MAF_SuppressCameraDetectionRequest_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MAF_SuppressCameraDetectionRequest_TOPIC_PUB_TAG "pub_suppress_camera_detection_request"
+#define MAF_SuppressCameraDetectionRequest_TOPIC "/mff/vision_perception/disable_camera_inference_request"
+#define MAF_SuppressCameraDetectionRequest_QUEUE_SIZE 20
+#define MAF_SuppressCameraDetectionRequest_BLOCK_SIZE 10240
+#define MAF_SuppressCameraDetectionRequest_THREAD_TAG "mff_main_pub"
+#define MAF_SuppressCameraDetectionRequest_USE_SHM true
+#define MAF_ConfigServiceRequest_DATA_TYPE maf_std::Header
+#define MAF_ConfigServiceRequest_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MAF_ConfigServiceRequest_TOPIC_SUB_TAG "sub_config_service_request"
+#define MAF_ConfigServiceRequest_TOPIC_PUB_TAG "pub_config_service_request"
+#define MAF_ConfigServiceRequest_TOPIC "/system_manager/config_service/request"
+#define MAF_ConfigServiceRequest_QUEUE_SIZE 20
+#define MAF_ConfigServiceRequest_BLOCK_SIZE 10240
+#define MAF_ConfigServiceRequest_THREAD_TAG "mff_main_sub"
+#define MAF_ConfigServiceRequest_USE_SHM true
+
+#define MAF_ConfigServiceResponse_DATA_TYPE maf_std::Header
+#define MAF_ConfigServiceResponse_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MAF_ConfigServiceResponse_TOPIC_SUB_TAG "sub_config_service_response"
+#define MAF_ConfigServiceResponse_TOPIC_PUB_TAG "pub_config_service_response"
+#define MAF_ConfigServiceResponse_TOPIC "/system_manager/config_service/response"
+#define MAF_ConfigServiceResponse_QUEUE_SIZE 20
+#define MAF_ConfigServiceResponse_BLOCK_SIZE 10240
+#define MAF_ConfigServiceResponse_THREAD_TAG "mff_main_sub"
+#define MAF_ConfigServiceResponse_USE_SHM true
+
+//sub MAF sentry state
+#define MAF_SSM_CURRENT_STATE_DATA_TYPE maf_system_manager::SsmCurrentState
+#define MAF_SSM_CURRENT_STATE_MFR_TYPE mmessage::system_manager_mfrmsgs::MFRMessageSsmCurrentState
+#define MAF_SSM_CURRENT_STATE_TOPIC_SUB_TAG "sub_ssm_current_state"
+#define MAF_SSM_CURRENT_STATE_TOPIC "/ssm/current_state"
+#define MAF_SSM_CURRENT_STATE_QUEUE_SIZE 20
+#define MAF_SSM_CURRENT_STATE_BLOCK_SIZE 10240
+#define MAF_SSM_CURRENT_STATE_THREAD_TAG "mff_main_sub"
+#define MAF_SSM_CURRENT_STATE_USE_SHM true
+
+//extreme related
+#define MAF_EgomotionResetRequest_DATA_TYPE maf_std::Header
+#define MAF_EgomotionResetRequest_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MAF_EgomotionResetRequest_TOPIC_PUB_TAG "pub_egomotion_reset_request"
+#define MAF_EgomotionResetRequest_TOPIC "/system_manager/egomotion/reset_request"
+#define MAF_EgomotionResetRequest_QUEUE_SIZE 20
+#define MAF_EgomotionResetRequest_BLOCK_SIZE 10240
+#define MAF_EgomotionResetRequest_THREAD_TAG "mff_main_pub"
+#define MAF_EgomotionResetRequest_USE_SHM true
+
+#define MAF_VisionPerceptionResetRequest_DATA_TYPE maf_std::Header
+#define MAF_VisionPerceptionResetRequest_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MAF_VisionPerceptionResetRequest_TOPIC_PUB_TAG "pub_vision_perception_reset_request"
+#define MAF_VisionPerceptionResetRequest_TOPIC "/system_manager/vision_perception/reset_request"
+#define MAF_VisionPerceptionResetRequest_QUEUE_SIZE 20
+#define MAF_VisionPerceptionResetRequest_BLOCK_SIZE 10240
+#define MAF_VisionPerceptionResetRequest_THREAD_TAG "mff_main_pub"
+#define MAF_VisionPerceptionResetRequest_USE_SHM true
+
+#define MAF_EgomotionResetResponse_DATA_TYPE maf_std::Header
+#define MAF_EgomotionResetResponse_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MAF_EgomotionResetResponse_TOPIC_SUB_TAG "sub_egomotion_reset_response"
+#define MAF_EgomotionResetResponse_TOPIC_PUB_TAG "pub_egomotion_reset_response"
+#define MAF_EgomotionResetResponse_TOPIC "/system_manager/egomotion/reset_response"
+#define MAF_EgomotionResetResponse_QUEUE_SIZE 20
+#define MAF_EgomotionResetResponse_BLOCK_SIZE 10240
+#define MAF_EgomotionResetResponse_THREAD_TAG "mff_main_sub"
+#define MAF_EgomotionResetResponse_USE_SHM true
+
+#define MAF_VisionPerceptionResetResponse_DATA_TYPE maf_std::Header
+#define MAF_VisionPerceptionResetResponse_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MAF_VisionPerceptionResetResponse_TOPIC_SUB_TAG "sub_vision_perception_reset_response"
+#define MAF_VisionPerceptionResetResponse_TOPIC_PUB_TAG "pub_vision_perception_reset_response"
+#define MAF_VisionPerceptionResetResponse_TOPIC "/system_manager/vision_perception/reset_response"
+#define MAF_VisionPerceptionResetResponse_QUEUE_SIZE 20
+#define MAF_VisionPerceptionResetResponse_BLOCK_SIZE 10240
+#define MAF_VisionPerceptionResetResponse_THREAD_TAG "mff_main_sub"
+#define MAF_VisionPerceptionResetResponse_USE_SHM true
+
+#define MFF_PARKING_STYLE_DATA_TYPE maf_std::Header
+#define MFF_PARKING_STYLE_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MFF_PARKING_STYLE_TOPIC_PUB_TAG "pub_mff_parking_style"
+#define MFF_PARKING_STYLE_TOPIC "/mff/config_service/set_param/request"
+#define MFF_PARKING_STYLE_QUEUE_SIZE 20
+#define MFF_PARKING_STYLE_BLOCK_SIZE 10240
+#define MFF_PARKING_STYLE_THREAD_TAG "mff_main_pub"
+#define MFF_PARKING_STYLE_USE_SHM true
+
+#define MAF_MafAdasResponse_DATA_TYPE maf_system_manager::SysAdasResponse
+#define MAF_MafAdasResponse_MFR_TYPE mmessage::system_manager_mfrmsgs::MFRMessageSysAdasResponse
+#define MAF_MafAdasResponse_TOPIC_SUB_TAG "sub_maf_adas_response"
+#define MAF_MafAdasResponse_TOPIC "/system_manager/maf_adas/response"
+#define MAF_MafAdasResponse_QUEUE_SIZE 20
+#define MAF_MafAdasResponse_BLOCK_SIZE 10240
+#define MAF_MafAdasResponse_THREAD_TAG "mff_main_sub"
+#define MAF_MafAdasResponse_USE_SHM false
+
+#define SSM_StateInfo_DATA_TYPE maf_system_manager::SsmCurrentState
+#define SSM_StateInfo_MFR_TYPE mmessage::system_manager_mfrmsgs::MFRMessageSsmCurrentState
+#define SSM_StateInfo_TOPIC_SUB_TAG "sub_ssm_state"
+#define SSM_StateInfo_TOPIC "/ssm/current_state"
+#define SSM_StateInfo_QUEUE_SIZE 20
+#define SSM_StateInfo_BLOCK_SIZE 10240
+#define SSM_StateInfo_THREAD_TAG "mff_main_sub"
+#define SSM_StateInfo_USE_SHM false
+
+#define MAF_AdasSentryModeStatus_DATA_TYPE maf_adas::SentryStatus
+#define MAF_AdasSentryModeStatus_MFR_TYPE mmessage::adas_mfrmsgs::MFRMessageSentryStatus
+#define MAF_AdasSentryModeStatus_TOPIC_SUB_TAG "sub_adas_sentry_status"
+#define MAF_AdasSentryModeStatus_TOPIC "/sentry/status"
+#define MAF_AdasSentryModeStatus_QUEUE_SIZE 20
+#define MAF_AdasSentryModeStatus_BLOCK_SIZE 10240
+#define MAF_AdasSentryModeStatus_THREAD_TAG "mff_main_sub"
+#define MAF_AdasSentryModeStatus_USE_SHM false
+
+#define MAF_MafAdasRequest_DATA_TYPE maf_system_manager::SysAdasRequest
+#define MAF_MafAdasRequest_MFR_TYPE mmessage::system_manager_mfrmsgs::MFRMessageSysAdasRequest
+#define MAF_MafAdasRequest_TOPIC_PUB_TAG "pub_maf_adas_request"
+#define MAF_MafAdasRequest_TOPIC "/system_manager/maf_adas/request"
+#define MAF_MafAdasRequest_QUEUE_SIZE 20
+#define MAF_MafAdasRequest_BLOCK_SIZE 10240
+#define MAF_MafAdasRequest_THREAD_TAG "mff_main_sub"
+#define MAF_MafAdasRequest_USE_SHM false
+
+#define MPF_ResetSystemRequest_DATA_TYPE maf_std::Header
+#define MPF_ResetSystemRequest_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MPF_ResetSystemRequest_TOPIC_PUB_TAG "pub_reset_system_request"
+#define MPF_ResetSystemRequest_TOPIC "/state_service/reset_machine"
+#define MPF_ResetSystemRequest_QUEUE_SIZE 20
+#define MPF_ResetSystemRequest_BLOCK_SIZE 10240
+#define MPF_ResetSystemRequest_THREAD_TAG "mff_main_sub"
+#define MPF_ResetSystemRequest_USE_SHM true
+
+#define MAF_DDPFControlRequest_DATA_TYPE maf_system_manager::ModuleControlCmdRequest
+#define MAF_DDPFControlRequest_MFR_TYPE mmessage::system_manager_mfrmsgs::MFRMessageModuleControlCmdRequest
+#define MAF_DDPFControlRequest_TOPIC_PUB_TAG "pub_ddpf_cmd_request"
+#define MAF_DDPFControlRequest_TOPIC "/mff/ddpf/control_cmd_request"
+#define MAF_DDPFControlRequest_QUEUE_SIZE 20
+#define MAF_DDPFControlRequest_BLOCK_SIZE 10240
+#define MAF_DDPFControlRequest_THREAD_TAG "mff_main_sub"
+#define MAF_DDPFControlRequest_USE_SHM false
+
+#define MAF_DDPFControlResponse_DATA_TYPE maf_system_manager::ModuleControlCmdResponse
+#define MAF_DDPFControlResponse_MFR_TYPE     mmessage::system_manager_mfrmsgs::MFRMessageModuleControlCmdResponse
+#define MAF_DDPFControlResponse_TOPIC_SUB_TAG "sub_ddpf_cmd_response"
+#define MAF_DDPFControlResponse_TOPIC "/mff/ddpf/control_cmd_response"
+#define MAF_DDPFControlResponse_QUEUE_SIZE 20
+#define MAF_DDPFControlResponse_BLOCK_SIZE 10240
+#define MAF_DDPFControlResponse_THREAD_TAG "mff_main_sub"
+#define MAF_DDPFControlResponse_USE_SHM false
+
+#define MAF_MFFVehicleServiceControlCommand_DATA_TYPE maf_endpoint::MffCommand
+#define MAF_MFFVehicleServiceControlCommand_MFR_TYPE mmessage::endpoint_mfrmsgs::MFRMessageMffCommand
+#define MAF_MFFVehicleServiceControlCommand_TOPIC_PUB_TAG "pub_mff_vehicleservice_control"
+#define MAF_MFFVehicleServiceControlCommand_TOPIC "/mff/vs/control_command"
+#define MAF_MFFVehicleServiceControlCommand_QUEUE_SIZE 20
+#define MAF_MFFVehicleServiceControlCommand_BLOCK_SIZE 10240
+#define MAF_MFFVehicleServiceControlCommand_THREAD_TAG "mff_main_pub"
+#define MAF_MFFVehicleServiceControlCommand_USE_SHM true
+
+#define MAF_SDRouteResponse_DATA_TYPE maf_sdroute::SDRouteResponse
+#define MAF_SDRouteResponse_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MAF_SDRouteResponse_TOPIC_PUB_TAG "pub_mff_sdroute_lite_response"
+#define MAF_SDRouteResponse_TOPIC "/sdroute/response"
+#define MAF_SDRouteResponse_QUEUE_SIZE 20
+#define MAF_SDRouteResponse_BLOCK_SIZE 10240
+#define MAF_SDRouteResponse_THREAD_TAG "mff_main_sub"
+#define MAF_SDRouteResponse_USE_SHM true
+//sub imadas result
+#define MFF_IM_ADAS_Result_DATA_TYPE maf_perception_interface::PerceptionFusionObjectResult
+#define MFF_IM_ADAS_Result_MFR_TYPE \
+    mmessage::perception_interface_mfrmsgs::MFRMessagePerceptionFusionObjectResult
+#define MFF_IM_ADAS_Result_TOPIC_SUB_TAG "sub_imadas_result"
+#define MFF_IM_ADAS_Result_TOPIC "/im_adas/res"
+#define MFF_IM_ADAS_Result_QUEUE_SIZE 20
+#define MFF_IM_ADAS_Result_BLOCK_SIZE 10240
+#define MFF_IM_ADAS_Result_THREAD_TAG "mff_main_sub"
+#define MFF_IM_ADAS_Result_USE_SHM true
+
+//pub imadas result
+#define MFF_RTE_MFFToCtlFunc_Internal_DATA_TYPE TMAS::msf_hmi::MFFToCtlFunc
+#define MFF_RTE_MFFToCtlFunc_Internal_MFR_TYPE mmessage::TMAS_hmi_mfrmsgs::MFRMessageMFFToCtlFunc
+#define MFF_RTE_MFFToCtlFunc_Internal_TOPIC_PUB_TAG "pub_rte_im_adas_res_internal"
+#define MFF_RTE_MFFToCtlFunc_Internal_TOPIC "/mff_main/mff_rte/im_adas_res/internal"
+#define MFF_RTE_MFFToCtlFunc_Internal_QUEUE_SIZE 20
+#define MFF_RTE_MFFToCtlFunc_Internal_BLOCK_SIZE 10240
+#define MFF_RTE_MFFToCtlFunc_Internal_THREAD_TAG "mff_main_pub"
+#define MFF_RTE_MFFToCtlFunc_Internal_USE_SHM true
+
+#define MAF_MapProviderNaviInfo_DATA_TYPE maf_std::Header
+#define MAF_MapProviderNaviInfo_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MAF_MapProviderNaviInfo_TOPIC_SUB_TAG "sub_map_provider_navi_info_Info"
+#define MAF_MapProviderNaviInfo_TOPIC "/navi/std_info_json"
+#define MAF_MapProviderNaviInfo_QUEUE_SIZE 20
+#define MAF_MapProviderNaviInfo_BLOCK_SIZE 10240
+#define MAF_MapProviderNaviInfo_THREAD_TAG "mff_main_sub"
+#define MAF_MapProviderNaviInfo_USE_SHM true
+
+#define MFF_RteServicReq_DATA_TYPE maf_std::Header
+#define MFF_RteServicReq_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MFF_RteServicReq_TOPIC_PUB_TAG "pub_mff_service_info"
+#define MFF_RteServicReq_TOPIC_SUB_TAG "sub_mff_service_info"
+#define MFF_RteServicReq_TOPIC "/mff/service_info"
+#define MFF_RteServicReq_QUEUE_SIZE 20
+#define MFF_RteServicReq_BLOCK_SIZE 10240
+#define MFF_RteServicReq_THREAD_TAG "mff_main_pub"
+#define MFF_RteServicReq_USE_SHM true 
+
+#define MFF_RteServicResp_DATA_TYPE maf_std::Header
+#define MFF_RteServicResp_MFR_TYPE mmessage::std_mfrmsgs::MFRMessageHeader
+#define MFF_RteServicResp_TOPIC_SUB_TAG "sub_mff_instance_info"
+#define MFF_RteServicResp_TOPIC_PUB_TAG "pub_mff_instance_info"
+#define MFF_RteServicResp_TOPIC "/mff/instance_info"
+#define MFF_RteServicResp_QUEUE_SIZE 20
+#define MFF_RteServicResp_BLOCK_SIZE 10240
+#define MFF_RteServicResp_THREAD_TAG "mff_main_sub"
+#define MFF_RteServicResp_USE_SHM true
+
+#define MAF_DMS_DATA_TYPE maf_dms::DMS
+#define MAF_DMS_MFR_TYPE mmessage::dms_mfrmsgs::MFRMessageDMS
+#define MAF_DMS_TOPIC_SUB_TAG "sub_dms"
+#define MAF_DMS_TOPIC "/perception/vision/dms"
+#define MAF_DMS_QUEUE_SIZE 20
+#define MAF_DMS_BLOCK_SIZE 10240
+#define MAF_DMS_THREAD_TAG "mff_main_sub"
+#define MAF_DMS_USE_SHM false
+
+
+#define MAF_DMSNodesStatus_DATA_TYPE maf_framework_status::NodesStatus
+#define MAF_DMSNodesStatus_MFR_TYPE mmessage::framework_status_mfrmsgs::MFRMessageNodesStatus
+#define MAF_DMSNodesStatus_TOPIC_SUB_TAG "sub_dms_node_status"
+#define MAF_DMSNodesStatus_TOPIC "/node_status/dms"
+#define MAF_DMSNodesStatus_QUEUE_SIZE 20
+#define MAF_DMSNodesStatus_BLOCK_SIZE 10240
+#define MAF_DMSNodesStatus_THREAD_TAG "mff_main_sub"
+#define MAF_DMSNodesStatus_USE_SHM true

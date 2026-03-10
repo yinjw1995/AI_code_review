@@ -1,0 +1,16 @@
+variable:
+  mff_resource_path: ${MFF_MD_RESOURCE_PATH}
+
+libraries:
+  - ${MFF_MD_LIBRARY}
+
+machine:
+  name: mff_md_machine
+  param: $(mff_resource_path)/mff_md_machine.yaml
+
+nodes:
+  - 
+    node_type: mff_md_node_type
+    node_name: mff_md_node
+    node_param: $(mff_resource_path)/mff_md_node.yaml
+

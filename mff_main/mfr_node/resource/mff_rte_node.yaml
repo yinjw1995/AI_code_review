@@ -1,0 +1,46 @@
+node_config:
+  memory:
+    total_virtual_memory_size_MB: 0
+    total_shared_memory_size_MB: 0
+mlog_config_file: ${MFF_RESOURCE_PATH}/mlog_config_rte.json
+fff_config_file: /opt/m/share/cfdi/fcl/config/MFF/mff.json
+vehicle_config_file: /opt/m/calib/this_car/VehicleConfiguration
+sub_queue_size: 50
+pub_queue_size: 10
+vin_file_path: /opt/m/calib/vin
+pub_rte_system_manager: /mff_rte/mff_main/system_manager_request
+pub_rte_diagnostic_manager: /mff_rte/mff_main/diagnostic_report
+pub_rte_vin: /vin
+pub_rte_low_frequency_can: /mff_rte/mff_main/low_frequency_can_pdu
+pub_rte_high_frequency_can: /mff_rte/mff_main/high_frequency_can_pdu
+pub_rte_icm_pdu52: /mff_rte/mff_main/rte_icm_pdu52
+pub_rte_dircn_ind_pdu: /mff_rte/mff_main/rte_dircn_ind_pdu
+pub_rte_plac_5a01: /mff_rte/mff_main/5a01_request
+pub_rte_plac_5a02: /mff_rte/mff_main/5a02_request
+pub_rte_plac_5a03: /mff_rte/mff_main/5a03_request
+pub_rte_plac_5a04: /mff_rte/mff_main/5a04_request
+pub_rte_aftersales_ac_6a01: /mff_rte/mff_main/6a01_request
+pub_rte_aftersales_ac_6a02: /mff_rte/mff_main/6a02_request
+pub_rte_camera_status: /mff_rte/mff_main/camera_status
+#new for lidar
+pub_rte_lidarplac_6a03: /mff_rte/mff_main/6a03_request
+sub_rte_lidarplac_6a03: /mff_main/mff_rte/6a03_response
+sub_rte_did_message_lidar: /mff_main/mff_rte/did_message_lidar
+pub_wlc_report:  /vehicle/wireless_charger_report
+
+sub_rte_system_manager: /mff_main/mff_rte/system_manager_response
+sub_rte_uss: /mff_main/mff_rte/uss_searching
+sub_rte_diagnostic_manager: /mff_main/mff_rte/diagnostic_status
+sub_rte_dlp: /mff_main/mff_rte/dlp_result
+sub_rte_function: /mff_main/mff_rte/function_result
+sub_rte_plac_5a01: /mff_main/mff_rte/5a01_response
+sub_rte_plac_5a02: /mff_main/mff_rte/5a02_response
+sub_rte_plac_5a03: /mff_main/mff_rte/5a03_response
+sub_rte_plac_5a04: /mff_main/mff_rte/5a04_response
+sub_rte_aftersales_ac_6a01: /mff_main/mff_rte/6a01_response
+sub_rte_aftersales_ac_6a02: /mff_main/mff_rte/6a02_response
+sub_rte_did_message: /mff_main/mff_rte/did_message
+sub_rte_soa_to_system_manager: /mff_soa/mff_rte/soa_to_system_manager
+sub_fusion_aeb: /perception/fusion/aeb_object
+sub_rte_degrade_control: /mff_main/mff_rte/degrade_control
+sub_perception_roadline: /perception/vision/lane

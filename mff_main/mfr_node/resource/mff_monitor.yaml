@@ -1,0 +1,22 @@
+sysmanager:
+  mode: 0
+  CT_Flag: 0
+  mff_main_CT_Flag: 0
+  PilotFucChoose: 0
+  PilotFucReq: 0
+  AvtSts: 0
+  APKCtlMode: 0
+  PrkingFucChoose: 0
+  PrkingFucReq: 0
+  APKdircnReq: 0
+  LDWLKADspCmd_SysM: 0
+  NOASw: 0
+  NOAQukSwSts: 0
+  EPACmd: 0
+  LPNPCmd: 0
+  hack_reserved: 0
+  reserved_8: 0
+  reserved_11: 0
+  reserved_12: 0
+  reserved_13: 0
+

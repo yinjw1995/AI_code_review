@@ -1,0 +1,22 @@
+cmake_minimum_required(VERSION 3.0)
+project(mff_test_node)
+set(CMAKE_CXX_STANDARD 14)
+set(CMAKE_BUILD_TYPE RelWithDebInfo)
+set(CMAKE_INSTALL_RPATH "$ORIGIN")
+
+add_library(${PROJECT_NAME} SHARED ${CMAKE_CURRENT_LIST_DIR}/mff_test_node.cpp)
+
+target_link_libraries(${PROJECT_NAME} PUBLIC
+  ${CONAN_LIBS_MF_MFRUNTIME}
+  ${CONAN_LIBS_MAF_INTERFACE}
+  ${CONAN_LIBS_MAF_INTERFACE_LITE}
+  ${CONAN_LIBS_MF_MLOG_CORE}
+  ${CONAN_LIBS_MF_MJSON}
+)
+
+target_include_directories(${PROJECT_NAME} PUBLIC
+  ${CONAN_INCLUDE_DIRS})
+
+install(TARGETS ${PROJECT_NAME} LIBRARY DESTINATION lib)
+install(DIRECTORY ${CMAKE_CURRENT_LIST_DIR}/script/ DESTINATION script)
+install(DIRECTORY ${CMAKE_CURRENT_LIST_DIR}/resource/ DESTINATION resource)

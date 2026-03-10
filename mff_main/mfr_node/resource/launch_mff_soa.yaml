@@ -1,0 +1,16 @@
+variable:
+  mff_resource_path: ${MFF_RESOURCE_PATH}
+
+libraries:
+  - ${MFF_SOA_LIBRARY}
+
+machine:
+  name: mff_machine_soa
+  param: $(mff_resource_path)/mff_machine_soa.yaml
+
+nodes:
+  - 
+    node_type: mff_soa_node_type
+    node_name: mff_soa_node
+    node_param: $(mff_resource_path)/mff_soa_node.yaml
+

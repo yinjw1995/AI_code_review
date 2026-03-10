@@ -1,0 +1,16 @@
+node_config:
+  memory:
+    total_virtual_memory_size_MB: 0
+    total_shared_memory_size_MB: 0
+mlog_config_file: ${MFF_RESOURCE_PATH}/mlog_config_soa.json
+soalib_mlog_config_file: ${MFF_RESOURCE_PATH}/mlog_config_soalib.json
+sub_queue_size: 50
+pub_queue_size: 10
+pub_soa_input: /mff_soa/mff_main/soa_input
+pub_soa_camera_status: /mff_soa/mff_main/camera_status
+pub_rte_soa_to_system_manager: /mff_soa/mff_rte/soa_to_system_manager
+pub_soa_cfdi_info: /mff_soa/camera_status
+
+sub_soa_output: /mff_main/mff_soa/soa_output
+sub_soa_dataupload_output: /mff_main/mff_soa/soa_dataupload_output
+sub_mff_to_soa_output: /mff_main/mff_soa/mff_to_soa

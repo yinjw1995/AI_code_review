@@ -1,0 +1,16 @@
+variable:
+  mff_resource_path: ${MFF_TEST_NODE_RESOURCE_PATH}
+
+libraries:
+  - ${MFF_TEST_NODE_LIBRARY}
+
+machine:
+  name: mff_test_node_machine
+  param: $(mff_resource_path)/mff_test_node_machine.yaml
+
+nodes:
+  - 
+    node_type: mff_test_node_type
+    node_name: mff_test_node
+    node_param: $(mff_resource_path)/mff_test_node.yaml
+

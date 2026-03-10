@@ -1,0 +1,124 @@
+{
+    "unicast": "172.31.48.9",
+    "diagnosis": "7",
+    "logging": {
+        "level": "warning",
+        "console": "false",
+        "file": {
+            "enable": "true",
+            "path": "/opt/other/vsomeip_48.log"
+        },
+        "dlt": "false"
+    },
+
+    "applications": [
+        {
+            "name": "routingmanagerd_48",
+            "id": "0x48"
+        },
+        {
+            "name": "IDPS_IPD_MPU",
+            "id": "0x1346"
+        },
+        {
+            "name": "IECU_FOTA_APP",
+            "id": "0x1377"
+        },
+        {
+            "name": "soa_server_48",
+            "id": "0x2013"
+        },
+        {
+            "name": "soa_client_48",
+            "id": "0x2014"
+        }
+    ],
+
+    "services": [
+        {
+            "_comment": "IDPSUpdRules Service",
+            "service": "0x1023",
+            "instance": "0x3",
+            "reliable": "30536",
+            "events": [
+                {
+                    "event": "0x0001",
+                    "is_field": "false",
+                    "is_reliable": "true"
+                }
+            ]
+        },
+        {
+            "_comment": "FOTAMPUUpdate Service",
+            "service": "0x1010",
+            "instance": "0x4",
+            "reliable": "30517"
+        },
+        {
+            "_comment": "NetworkRouteTable Service",
+            "service": "0x1005",
+            "instance": "0x002",
+            "unreliable": "30506"
+        }
+    ],
+
+    "clients": [
+        {
+            "_comment": "IDPSManager Service",
+            "service": "0x1022",
+            "instance": "0x0001",
+            "reliable": [
+                "30535"
+            ]
+        },
+        {
+            "_comment": "WifiStaService_IPD Service",
+            "service": "0xB0D0",
+            "instance": "0x0001",
+            "reliable": [
+                "57709"
+            ],
+            "unreliable": [
+                "57709"
+            ]
+        },
+        {
+            "_comment": "VehCertManager Service",
+            "service": "0x102a",
+            "instance": "0x0001",
+            "reliable": ["30543"]
+        },
+        {
+            "_comment": "LogDisPatch Service",
+            "service": "0x1066",
+            "instance": "0x0001",
+            "reliable": [
+                "30603"
+            ]
+        },
+        {
+            "_comment": "Scene Service",
+            "service": "0xB010",
+            "instance": "0x0001",
+            "reliable": [
+                "41517"
+            ]
+        }
+    ],
+
+    "network": "vlan48",
+    "routing": "routingmanagerd_48",
+    "service-discovery": {
+        "enable": "true",
+        "multicast": "239.127.3.1",
+        "port": "30490",
+        "protocol": "udp",
+        "initial_delay_min": "10",
+        "initial_delay_max": "50",
+        "repetitions_base_delay": "50",
+        "repetitions_max": "3",
+        "ttl": "3",
+        "cyclic_offer_delay": "1000",
+        "request_response_delay": "30"
+    }
+}
